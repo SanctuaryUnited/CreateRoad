@@ -1,0 +1,14 @@
+name: Feature request
+description: "Suggest something new for Create: Roads"
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why? What would it let you build?

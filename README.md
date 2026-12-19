@@ -254,3 +254,11 @@ Stuck cleanup waits 60 seconds of attempted movement without progress, with
 a reroute attempt halfway through. Intentional waits do not count. Occupied
 or loaded vehicles remain in the world. Server startup property
 `-Dcreate_roads.trafficStuckSeconds=60` sets the timeout in seconds (15–600).
+
+## Contributing and license
+
+Create: Roads is open source under the [MIT License](LICENSE). See
+[CONTRIBUTING.md](CONTRIBUTING.md) for building, the pull-request workflow and
+releases, and [SECURITY.md](SECURITY.md) to report vulnerabilities privately.
+The bundled Noto Sans JP font is under the SIL Open Font License; see
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

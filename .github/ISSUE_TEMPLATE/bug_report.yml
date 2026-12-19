@@ -1,0 +1,43 @@
+name: Bug report
+description: "Something in Create: Roads doesn't work as it should"
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: "Create: Roads version"
+      description: From the JAR name or the mods list, e.g. 3.0.0
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Server and loader
+      description: e.g. NeoForge 21.1.248 single player, dedicated NeoForge server, Youer build
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Place two anchors...
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or crash report
+      description: Paste latest.log or the crash report, or link a gist. Remove anything private first.
+      render: text
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other relevant mods and shaders
