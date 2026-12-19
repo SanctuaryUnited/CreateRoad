@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.VisualJoinRegressionTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-10-19T15:27:12.705Z" hostname="50f6201b4ae7" time="1.9">
+  <properties/>
+  <testcase name="[1] 15" classname="dev.jonny.createroads.VisualJoinRegressionTest" time="0.089"/>
+  <testcase name="[2] 45" classname="dev.jonny.createroads.VisualJoinRegressionTest" time="0.079"/>
+  <testcase name="[3] 90" classname="dev.jonny.createroads.VisualJoinRegressionTest" time="0.097"/>
+  <testcase name="[4] 225" classname="dev.jonny.createroads.VisualJoinRegressionTest" time="0.102"/>
+  <testcase name="[5] 270" classname="dev.jonny.createroads.VisualJoinRegressionTest" time="0.071"/>
+  <testcase name="[6] 315" classname="dev.jonny.createroads.VisualJoinRegressionTest" time="0.077"/>
+  <testcase name="neighbouringDeckPatchesDoNotDuplicateTheRampAtTheirPartition()" classname="dev.jonny.createroads.VisualJoinRegressionTest" time="0.4"/>
+  <testcase name="stackedCrossingConnectedByARampElsewhereKeepsTwoDecks()" classname="dev.jonny.createroads.VisualJoinRegressionTest" time="0.255"/>
+  <testcase name="[1] true" classname="dev.jonny.createroads.VisualJoinRegressionTest" time="0.174"/>
+  <testcase name="[2] false" classname="dev.jonny.createroads.VisualJoinRegressionTest" time="0.06"/>
+  <testcase name="partitionCacheTracksTheOtherDeckAttachment()" classname="dev.jonny.createroads.VisualJoinRegressionTest" time="0.421"/>
+  <testcase name="shortBranchDoesNotReceiveATransverseWhiteEndCap()" classname="dev.jonny.createroads.VisualJoinRegressionTest" time="0.059"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

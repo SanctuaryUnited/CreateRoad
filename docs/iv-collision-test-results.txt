@@ -1,0 +1,26 @@
+Historical 0.2.2-dev-iv1 record; current results are in VALIDATION.md.
+
+Create: Roads 0.2.2-dev-iv1 — collision verification
+2026-10-16 UTC
+Minecraft 1.21.1 / NeoForge 21.1.248 / JDK 21.0.12.1
+
+With published Immersive Vehicles 24.0.0 installed:
+  Gradle build runGameTestServer -PivTestJar=<published local JAR>
+  BUILD SUCCESSFUL in 44s
+  77 JUnit tests; 0 failures; 0 errors; 0 skipped.
+  All 16 dedicated-server GameTests passed.
+  No IV-specific checks skipped; all 3 ran against the real transformed IV wrapper.
+
+Without IV installed, final clean build runGameTestServer:
+  BUILD SUCCESSFUL in 20s
+  13 baseline server checks passed.
+  3 optional IV checks explicitly reported IV absent.
+
+Covered: flat and sloping overlay contact; signed axis depths; clamping;
+native contact preservation; stacked deck selection; overlap offsets;
+road creation/deletion despite IV air cache; synthetic contact protection;
+native hardness and liquid classification at matching coordinates.
+
+Not tested: full content-pack vehicle driving, trailers, braking, suspension,
+client prediction, high-speed tunneling, steep/banked/tight curves and crashes.
+See VALIDATION.md and IV_COLLISION_PATCH_NOTES.md.

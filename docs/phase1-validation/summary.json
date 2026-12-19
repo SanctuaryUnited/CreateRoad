@@ -1,0 +1,17 @@
+{
+  "version": "2.0.1-phase1",
+  "junit": {
+    "tests": 204,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "neoforge_with_iv_required_passed": 52,
+  "youer_with_iv_required_passed": 52,
+  "production_class_bytes_compared": 194,
+  "jar_sha256": "7e7e7682a56056c4913c991de282bd1826f4f12918cba362534c542bcf7054ca",
+  "native_status": "PASSED: actual Hammer parent A\u2192B/C/D and continuation B\u2192E/F; Child\u2192Parent and Parent\u2192Child ramp sections; Copy Road Settings; invalid-target/cancel/retry; real queued server commits; Wand duplicate/undo; Axe rotate/undo; normal join and dimension round trip. Nineteen segments form the proof area and four-ramp stacked highway demonstrator. Actual captures; vanilla rendering.",
+  "reopen_status": "PASSED: actual Minecraft world reopened; 19 road sections, saved parent identities, topology and retired sticker state preserved.",
+  "screenshots": 17,
+  "flyover_seconds": 20.0
+}

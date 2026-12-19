@@ -1,0 +1,1 @@
+PASSED: real client/server ramp create, off/on reconfiguration, deletion; preset IDs/parameters retained; support posts and exterior streetlights retained; no parent decoration migration onto ramp; original meshes restored after deletion; shader pipeline active when requested.

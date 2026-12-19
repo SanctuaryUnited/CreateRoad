@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.hybrid.HybridCoreTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-10-26T18:46:47.046Z" hostname="fefa5ce6ba24" time="0.048">
+  <properties/>
+  <testcase name="voxelMeshingDoesNotMoveTheUnderlyingSplineOrChangeCollision()" classname="dev.jonny.createroads.hybrid.HybridCoreTest" time="0.018"/>
+  <testcase name="materialDefaultsAreRealVanillaDyeColors()" classname="dev.jonny.createroads.hybrid.HybridCoreTest" time="0.001"/>
+  <testcase name="staticRoadAndSplineNeedAnExplicitAdapter()" classname="dev.jonny.createroads.hybrid.HybridCoreTest" time="0.006"/>
+  <testcase name="matchingRoadTilesDoNotGenerateInteriorVerticalFaces()" classname="dev.jonny.createroads.hybrid.HybridCoreTest" time="0.001"/>
+  <testcase name="paintFollowsTheSameSteppedSlopeHeightAsItsParentSurface()" classname="dev.jonny.createroads.hybrid.HybridCoreTest" time="0.005"/>
+  <testcase name="prefabDimensionsAndExplicitDyeChoiceRoundTrip()" classname="dev.jonny.createroads.hybrid.HybridCoreTest" time="0.005"/>
+  <testcase name="gradeSeparatedSplinesAreNotConnectedByVisualOverlap()" classname="dev.jonny.createroads.hybrid.HybridCoreTest" time="0.001"/>
+  <testcase name="actualCurvedRoadEdgesAreAxisAlignedAndVerticesAreOnTheVoxelGrid()" classname="dev.jonny.createroads.hybrid.HybridCoreTest" time="0.01"/>
+  <testcase name="oneWaySplineCannotBeRoutedBackwards()" classname="dev.jonny.createroads.hybrid.HybridCoreTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

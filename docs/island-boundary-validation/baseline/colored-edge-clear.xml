@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.JunctionBoundaryPatchTest" tests="5" skipped="0" failures="1" errors="0" timestamp="2026-10-20T19:08:31.906Z" hostname="7b4e16de3c92" time="2.678">
+  <properties/>
+  <testcase name="junctionShoulderBandIsContinuousWhereThereAreNoOriginalDrivingLanes()" classname="dev.jonny.createroads.JunctionBoundaryPatchTest" time="0.994"/>
+  <testcase name="replacementSurfaceConsumesAnArmFaceBeyondItsSampledRibbon()" classname="dev.jonny.createroads.JunctionBoundaryPatchTest" time="0.216"/>
+  <testcase name="matchingAsphaltColorsDoNotEraseTheSharedExteriorWhiteLine()" classname="dev.jonny.createroads.JunctionBoundaryPatchTest" time="0.629">
+    <failure message="org.opentest4j.AssertionFailedError: Matching lane colors may clear interior paint, never the shared exterior edge line ==&gt; expected: &lt;0.0&gt; but was: &lt;1.193680163741944&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: Matching lane colors may clear interior paint, never the shared exterior edge line ==&gt; expected: &lt;0.0&gt; but was: &lt;1.193680163741944&gt;
+	at app//org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at app//org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at app//org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at app//org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:86)
+	at app//org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1024)
+	at TRANSFORMER/create_roads@2.3.1-dev4/dev.jonny.createroads.JunctionBoundaryPatchTest.matchingAsphaltColorsDoNotEraseTheSharedExteriorWhiteLine(JunctionBoundaryPatchTest.java:39)
+	at java.base@21.0.9/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base@21.0.9/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base@21.0.9/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="splitAndRejoinedRoadsDoNotLeaveShoulderWedgesInTheDrivingSurface()" classname="dev.jonny.createroads.JunctionBoundaryPatchTest" time="0.43"/>
+  <testcase name="explicitlySavingTheDefaultSolidEdgesDoesNotEraseJunctionCurves()" classname="dev.jonny.createroads.JunctionBoundaryPatchTest" time="0.404"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.PhaseOneAnchorTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-10-19T14:48:12.926Z" hostname="50f6201b4ae7" time="0.357">
+  <properties/>
+  <testcase name="stickerMigrationPreservesEverythingElseAndRunsOnce()" classname="dev.jonny.createroads.PhaseOneAnchorTest" time="0.004"/>
+  <testcase name="unrelatedRoadAtSamePositionIsNotSilentlyConnected()" classname="dev.jonny.createroads.PhaseOneAnchorTest" time="0.001"/>
+  <testcase name="oldPairNodesCollapseWithoutDanglingReferencesOrUnrelatedConnections()" classname="dev.jonny.createroads.PhaseOneAnchorTest" time="0.002"/>
+  <testcase name="parentCanBranchAndContinueRepeatedlyThenReload()" classname="dev.jonny.createroads.PhaseOneAnchorTest" time="0.336"/>
+  <testcase name="constructionPresetCopiesValuesWithoutShapeIdentityPaintOrModules()" classname="dev.jonny.createroads.PhaseOneAnchorTest" time="0.005"/>
+  <testcase name="identicalRequestsAreIdempotentButDifferentDestinationsAreRejected()" classname="dev.jonny.createroads.PhaseOneAnchorTest" time="0.001"/>
+  <testcase name="arrowTransformMatchesMinecraftPlacementInEveryFifteenDegreeStep()" classname="dev.jonny.createroads.PhaseOneAnchorTest" time="0.001"/>
+  <testcase name="oldBlueprintPaintCannotReintroduceStickersOrLoseLaneSettings()" classname="dev.jonny.createroads.PhaseOneAnchorTest" time="0.002"/>
+  <testcase name="parentToChildAndChildToParentUseTheCorrectEndpointAndLane()" classname="dev.jonny.createroads.PhaseOneAnchorTest" time="0.002"/>
+  <testcase name="multipleRoadsAtOneParentAreOneValidConnectionPoint()" classname="dev.jonny.createroads.PhaseOneAnchorTest" time="0.001"/>
+  <testcase name="invalidTargetsGiveSpecificFeedbackWithoutConsumingAValidStart()" classname="dev.jonny.createroads.PhaseOneAnchorTest" time="0.0"/>
+  <system-out><![CDATA[[10:48:12] [Test worker/INFO] [de.jo.cr.CreateRoads/]: Retired legacy lane stickers in this dimension; road geometry, lane markings and modules preserved.
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

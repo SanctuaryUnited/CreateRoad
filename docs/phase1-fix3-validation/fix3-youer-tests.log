@@ -1,0 +1,676 @@
+
+ ██╗   ██╗ ██████╗ ██╗   ██╗███████╗██████╗
+ ╚██╗ ██╔╝██╔═══██╗██║   ██║██╔════╝██╔══██╗
+  ╚████╔╝ ██║   ██║██║   ██║█████╗  ██████╔╝
+   ╚██╔╝  ██║   ██║██║   ██║██╔══╝  ██╔══██╗
+    ██║   ╚██████╔╝╚██████╔╝███████╗██║  ██║
+    ╚═╝    ╚═════╝  ╚═════╝ ╚══════╝╚═╝  ╚═╝
+
+Thanks for using Youer - 1.21.1-e3158632, Java(65.0) 21.0.9 PID: 29
++------------------------------------------------------+
+|                                                      |
+| Patreon: https://www.patreon.com/c/mohistmc          |
+| 爱发电: https://ifdian.net/a/MohistMC                |
+|                                                      |
++------------------------------------------------------+
+Checking libraries, please wait...
+Percentage:
+
+ [                              ]   0% (0/130)
+ [                              ]   0% (1/130)
+ [                              ]   1% (2/130)
+ [                              ]   2% (3/130)
+ [                              ]   3% (4/130)
+ [=                             ]   3% (5/130)
+ [=                             ]   4% (6/130)
+ [=                             ]   5% (7/130)
+ [=                             ]   6% (8/130)
+ [==                            ]   6% (9/130)
+ [==                            ]   7% (10/130)
+ [==                            ]   8% (11/130)
+ [==                            ]   9% (12/130)
+ [===                           ]  10% (13/130)
+ [===                           ]  10% (14/130)
+ [===                           ]  11% (15/130)
+ [===                           ]  12% (16/130)
+ [===                           ]  13% (17/130)
+ [====                          ]  13% (18/130)
+ [====                          ]  14% (19/130)
+ [====                          ]  15% (20/130)
+ [====                          ]  16% (21/130)
+ [=====                         ]  16% (22/130)
+ [=====                         ]  17% (23/130)
+ [=====                         ]  18% (24/130)
+ [=====                         ]  19% (25/130)
+ [======                        ]  20% (26/130)
+ [======                        ]  20% (27/130)
+ [======                        ]  21% (28/130)
+ [======                        ]  22% (29/130)
+ [======                        ]  23% (30/130)
+ [=======                       ]  23% (31/130)
+ [=======                       ]  24% (32/130)
+ [=======                       ]  25% (33/130)
+ [=======                       ]  26% (34/130)
+ [========                      ]  26% (35/130)
+ [========                      ]  27% (36/130)
+ [========                      ]  28% (37/130)
+ [========                      ]  29% (38/130)
+ [=========                     ]  30% (39/130)
+ [=========                     ]  30% (40/130)
+ [=========                     ]  31% (41/130)
+ [=========                     ]  32% (42/130)
+ [=========                     ]  33% (43/130)
+ [==========                    ]  33% (44/130)
+ [==========                    ]  34% (45/130)
+ [==========                    ]  35% (46/130)
+ [==========                    ]  36% (47/130)
+ [===========                   ]  36% (48/130)
+ [===========                   ]  37% (49/130)
+ [===========                   ]  38% (50/130)
+ [===========                   ]  39% (51/130)
+ [============                  ]  40% (52/130)
+ [============                  ]  40% (53/130)
+ [============                  ]  41% (54/130)
+ [============                  ]  42% (55/130)
+ [============                  ]  43% (56/130)
+ [=============                 ]  43% (57/130)
+ [=============                 ]  44% (58/130)
+ [=============                 ]  45% (59/130)
+ [=============                 ]  46% (60/130)
+ [==============                ]  46% (61/130)
+ [==============                ]  47% (62/130)
+ [==============                ]  48% (63/130)
+ [==============                ]  49% (64/130)
+ [===============               ]  50% (65/130)
+ [===============               ]  50% (66/130)
+ [===============               ]  51% (67/130)
+ [===============               ]  52% (68/130)
+ [===============               ]  53% (69/130)
+ [================              ]  53% (70/130)
+ [================              ]  54% (71/130)
+ [================              ]  55% (72/130)
+ [================              ]  56% (73/130)
+ [=================             ]  56% (74/130)
+ [=================             ]  57% (75/130)
+ [=================             ]  58% (76/130)
+ [=================             ]  59% (77/130)
+ [==================            ]  60% (78/130)
+ [==================            ]  60% (79/130)
+ [==================            ]  61% (80/130)
+ [==================            ]  62% (81/130)
+ [==================            ]  63% (82/130)
+ [===================           ]  63% (83/130)
+ [===================           ]  64% (84/130)
+ [===================           ]  65% (85/130)
+ [===================           ]  66% (86/130)
+ [====================          ]  66% (87/130)
+ [====================          ]  67% (88/130)
+ [====================          ]  68% (89/130)
+ [====================          ]  69% (90/130)
+ [=====================         ]  70% (91/130)
+ [=====================         ]  70% (92/130)
+ [=====================         ]  71% (93/130)
+ [=====================         ]  72% (94/130)
+ [=====================         ]  73% (95/130)
+ [======================        ]  73% (96/130)
+ [======================        ]  74% (97/130)
+ [======================        ]  75% (98/130)
+ [======================        ]  76% (99/130)
+ [=======================       ]  76% (100/130)
+ [=======================       ]  77% (101/130)
+ [=======================       ]  78% (102/130)
+ [=======================       ]  79% (103/130)
+ [========================      ]  80% (104/130)
+ [========================      ]  80% (105/130)
+ [========================      ]  81% (106/130)
+ [========================      ]  82% (107/130)
+ [========================      ]  83% (108/130)
+ [=========================     ]  83% (109/130)
+ [=========================     ]  84% (110/130)
+ [=========================     ]  85% (111/130)
+ [=========================     ]  86% (112/130)
+ [==========================    ]  86% (113/130)
+ [==========================    ]  87% (114/130)
+ [==========================    ]  88% (115/130)
+ [==========================    ]  89% (116/130)
+ [===========================   ]  90% (117/130)
+ [===========================   ]  90% (118/130)
+ [===========================   ]  91% (119/130)
+ [===========================   ]  92% (120/130)
+ [===========================   ]  93% (121/130)
+ [============================  ]  93% (122/130)
+ [============================  ]  94% (123/130)
+ [============================  ]  95% (124/130)
+ [============================  ]  96% (125/130)
+ [============================= ]  96% (126/130)
+ [============================= ]  97% (127/130) 253.5/s ETA:00:00
+ [============================= ]  98% (128/130) 252.5/s ETA:00:00
+ [============================= ]  99% (129/130) 254.1/s ETA:00:00
+ [==============================] 100% (130/130) 254.5/s          
+ [==============================] 100% (130/130) 254.5/s          
+All libraries are nice ^_^
+Searching incompatible mods...
+[[36;1m11:28:23[39;0m [32;22mINFO[39;0m]: ModLauncher running: args [--launchTarget, forgeserver, --fml.neoForgeVersion, 21.1.252, --fml.fmlVersion, 4.0.45, --fml.mcVersion, 1.21.1, --fml.neoFormVersion, 20240808.144430]
+[[36;1m11:28:23[39;0m [32;22mINFO[39;0m]: JVM identified as Azul Systems, Inc. OpenJDK 64-Bit Server VM 21.0.9+10-LTS
+[[36;1m11:28:23[39;0m [32;22mINFO[39;0m]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.9 by Azul Systems, Inc.; OS Linux arch amd64 version 6.18.55
+[[36;1m11:28:23[39;0m [32;22mINFO[39;0m]: ImmediateWindowProvider not loading because launch target is forgeserver
+[[36;1m11:28:23[39;0m [32;22mINFO[39;0m]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/workspace/scratch/8c43096b0ca4/phase1-hotfix/youer-fix3-qa/libraries/net/fabricmc/sponge-mixin/0.15.2+mixin.0.8.7/sponge-mixin-0.15.2+mixin.0.8.7.jar%23139!/ Service=ModLauncher Env=SERVER
+[[36;1m11:28:24[39;0m [32;22mINFO[39;0m]: Found 4 dependencies adding them to mods collection
+[[36;1m11:28:24[39;0m [32;22mINFO[39;0m]: Compatibility level set to JAVA_21
+[[36;1m11:28:24[39;0m [32;22mINFO[39;0m]: Launching target 'forgeserver' with arguments []
+[[36;1m11:28:25[39;0m [33;1mWARN[39;0m]: [33;1mError loading class: com/simibubi/create/content/kinetics/base/BlockBreakingKineticBlockEntity (java.lang.ClassNotFoundException: com.simibubi.create.content.kinetics.base.BlockBreakingKineticBlockEntity)
+[m[[36;1m11:28:25[39;0m [33;1mWARN[39;0m]: [33;1m@Mixin target com.simibubi.create.content.kinetics.base.BlockBreakingKineticBlockEntity was not found youer.mixins.json:compat.create.MixinBlockBreakingKineticBlockEntity from mod neoforge
+[m[[36;1m11:28:25[39;0m [33;1mWARN[39;0m]: [33;1mError loading class: com/simibubi/create/content/fluids/transfer/GenericItemEmptying (java.lang.ClassNotFoundException: com.simibubi.create.content.fluids.transfer.GenericItemEmptying)
+[m[[36;1m11:28:25[39;0m [33;1mWARN[39;0m]: [33;1m@Mixin target com.simibubi.create.content.fluids.transfer.GenericItemEmptying was not found youer.mixins.json:compat.create.MixinGenericItemEmptying from mod neoforge
+[m[Roads QA] Enabled production GameTest registration only.
+[[36;1m11:28:25[39;0m [32;22mINFO[39;0m]: Initializing plugins...
+[[36;1m11:28:25[39;0m [32;22mINFO[39;0m]: Initialized 0 plugins
+[[36;1m11:28:25[39;0m [32;22mINFO[39;0m]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.3).
+[[36;1m11:28:31[39;0m [32;22mINFO[39;0m]: NeoForge mod loading, version 21.1.252, for MC 1.21.1
+[[36;1m11:28:31[39;0m [32;22mINFO[39;0m]: EventDispatcherRegistry initialized
+[[36;1m11:28:31[39;0m [31;1mERROR[39;0m]: [31;1mMTSERROR: Welcome to MTS VERSION: 24.0.0
+[m[[36;1m11:28:32[39;0m [32;22mINFO[39;0m]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[[36;1m11:28:32[39;0m [31;1mERROR[39;0m]: [31;1mFailed to request yggdrasil public key
+com.mojang.authlib.exceptions.MinecraftClientException: Failed to read from https://api.minecraftservices.com/publickeys due to api.minecraftservices.com
+	at MC-BOOTSTRAP/authlib@6.0.54/com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:108) ~[authlib-6.0.54.jar%23228!/:?]
+	at MC-BOOTSTRAP/authlib@6.0.54/com.mojang.authlib.minecraft.client.MinecraftClient.get(MinecraftClient.java:57) ~[authlib-6.0.54.jar%23228!/:?]
+	at MC-BOOTSTRAP/authlib@6.0.54/com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo.fetch(YggdrasilServicesKeyInfo.java:114) ~[authlib-6.0.54.jar%23228!/:?]
+	at MC-BOOTSTRAP/authlib@6.0.54/com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo$1.run(YggdrasilServicesKeyInfo.java:89) ~[authlib-6.0.54.jar%23228!/:?]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572) ~[?:?]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[?:?]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: java.net.UnknownHostException: api.minecraftservices.com
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:567) ~[?:?]
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327) ~[?:?]
+	at java.base/java.net.Socket.connect(Socket.java:757) ~[?:?]
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(SSLSocketImpl.java:304) ~[?:?]
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:178) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:531) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:636) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(HttpsClient.java:264) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(HttpsClient.java:377) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(AbstractDelegateHttpsURLConnection.java:193) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1305) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1146) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:179) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1708) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1632) ~[?:?]
+	at java.base/java.net.HttpURLConnection.getResponseCode(HttpURLConnection.java:531) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getResponseCode(HttpsURLConnectionImpl.java:307) ~[?:?]
+	at MC-BOOTSTRAP/authlib@6.0.54/com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:84) ~[authlib-6.0.54.jar%23228!/:?]
+	... 9 more
+[m[[36;1m11:28:33[39;0m [32;22mINFO[39;0m]: Loaded 1314 recipes
+[[36;1m11:28:33[39;0m [32;22mINFO[39;0m]: Loaded 1421 advancements
+[[36;1m11:28:34[39;0m [32;22mINFO[39;0m]: Starting minecraft server version 1.21.1
+[[36;1m11:28:34[39;0m [33;1mWARN[39;0m]: [33;1m****************************
+[m[[36;1m11:28:34[39;0m [33;1mWARN[39;0m]: [33;1mYOU ARE RUNNING THIS SERVER AS AN ADMINISTRATIVE OR ROOT USER. THIS IS NOT ADVISED.
+[m[[36;1m11:28:34[39;0m [33;1mWARN[39;0m]: [33;1mYOU ARE OPENING YOURSELF UP TO POTENTIAL RISKS WHEN DOING THIS.
+[m[[36;1m11:28:34[39;0m [33;1mWARN[39;0m]: [33;1mFOR MORE INFORMATION, SEE https://madelinemiller.dev/blog/root-minecraft-server/
+[m[[36;1m11:28:34[39;0m [33;1mWARN[39;0m]: [33;1m****************************
+[m[[36;1m11:28:34[39;0m [32;22mINFO[39;0m]: Loading properties
+[[36;1m11:28:34[39;0m [32;22mINFO[39;0m]: This server is running Youer version 1.21.1-e3158632 (2026-09-28T08:27:33Z) (Implementing API version 1.21.1-R0.1-SNAPSHOT, NeoForge version 21.1.252)
+[[36;1m11:28:36[39;0m [32;22mINFO[39;0m]: Server Ping Player Sample Count: 12
+[[36;1m11:28:36[39;0m [32;22mINFO[39;0m]: Using 4 threads for Netty based IO
+> 
+  
+[[36;1m11:28:37[39;0m [33;1mWARN[39;0m]: [33;1mSIMD operations are available for your server, but are not configured!
+[m> 
+  
+[[36;1m11:28:37[39;0m [33;1mWARN[39;0m]: [33;1mTo enable additional optimizations, add "--add-modules=jdk.incubator.vector" to your startup flags, BEFORE the "-jar".
+[m> 
+  
+[[36;1m11:28:37[39;0m [33;1mWARN[39;0m]: [33;1mIf you have already added this flag, then SIMD operations are not supported on your JVM or CPU.
+[m> 
+  
+[[36;1m11:28:37[39;0m [33;1mWARN[39;0m]: [33;1mDebug: Java: 21.0.9, test run: true
+[m> 
+  
+[[36;1m11:28:37[39;0m [32;22mINFO[39;0m]: Default game type: SURVIVAL
+> 
+  
+[[36;1m11:28:37[39;0m [32;22mINFO[39;0m]: Generating keypair
+> 
+  
+[[36;1m11:28:37[39;0m [32;22mINFO[39;0m]: Starting Minecraft server on 127.0.0.1:25579
+> 
+  
+[[36;1m11:28:37[39;0m [32;22mINFO[39;0m]: Using epoll channel type
+> 
+  
+[[36;1m11:28:37[39;0m [32;22mINFO[39;0m]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+> 
+  
+[[36;1m11:28:37[39;0m [32;22mINFO[39;0m]: Paper: Using OpenSSL 3.x.x (Linux x86_64) cipher from Velocity.
+> 
+  
+[[36;1m11:28:37[39;0m [33;1mWARN[39;0m]: [33;1mFailed to find a usable hardware address from the network interfaces; using random bytes: 99:c1:1f:2f:07:75:d1:c2
+[m> 
+  
+[[36;1m11:28:37[39;0m [33;1mWARN[39;0m]: [33;1m**** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[m> 
+  
+[[36;1m11:28:37[39;0m [33;1mWARN[39;0m]: [33;1mThe server will make no attempt to authenticate usernames. Beware.
+[m> 
+  
+[[36;1m11:28:37[39;0m [33;1mWARN[39;0m]: [33;1mWhile this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[m> 
+  
+[[36;1m11:28:37[39;0m [33;1mWARN[39;0m]: [33;1mTo change this, set "online-mode" to "true" in the server.properties file.
+[m> 
+  
+[[36;1m11:28:37[39;0m [32;22mINFO[39;0m]: Preparing level "qa-world"
+> 
+  
+[[36;1m11:28:38[39;0m [32;22mINFO[39;0m]: Preparing start region for dimension minecraft:overworld
+> 
+  
+[[36;1m11:28:38[39;0m [32;22mINFO[39;0m]: Time elapsed: 430 ms
+> 
+  
+[[36;1m11:28:38[39;0m [32;22mINFO[39;0m]: Done preparing level "qa-world" (0.903s)
+> 
+  
+[[36;1m11:28:38[39;0m [33;1mWARN[39;0m]: [33;1mLanServerPinger: Network is unreachable
+[m> 
+  
+[[36;1m11:28:38[39;0m [32;22mINFO[39;0m]: Enabled Gametest Namespaces: [create_roads]
+> 
+  
+[[36;1m11:28:38[39;0m [32;22mINFO[39;0m]: Successfully initialized permission handler neoforge:default_handler
+> 
+  
+[[36;1m11:28:38[39;0m [32;22mINFO[39;0m]: Forwarding neoforge permission[neoforge:default_handler] to bukkit[youer:permission]
+> 
+  
+[[36;1m11:28:38[39;0m [32;22mINFO[39;0m]: Create: Roads 2.0.4-phase1-fix3: overlay world collision enabled; server=Youer, Youer=1.21.1
+> 
+  
+[[36;1m11:28:38[39;0m [32;22mINFO[39;0m]: Running delayed init tasks
+> 
+  
+[[36;1m11:28:38[39;0m [32;22mINFO[39;0m]: Done (13.184s)! For help, type "help"
+> > 
+  
+[[36;1m11:28:38[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Running 53 tests...
+> 
+  
+[[36;1m11:28:38[39;0m [32;22mINFO[39;0m]: Running 53 tests...
+> 
+  
+[[36;1m11:28:39[39;0m [32;22mINFO[39;0m]: Running test batch 'four_tools_anchor_delete:0' (1 tests)...
+> 
+  
+[[36;1m11:28:39[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: four_tools_anchor_delete:0
+> 
+  
+[[36;1m11:28:39[39;0m [32;22mINFO[39;0m]: Starting batch: four_tools_anchor_delete:0
+> 
+  
+[[36;1m11:28:40[39;0m [32;22mINFO[39;0m]: Running test batch 'four_tools_wand:0' (1 tests)...
+> 
+  
+[[36;1m11:28:40[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: four_tools_wand:0
+> 
+  
+[[36;1m11:28:40[39;0m [32;22mINFO[39;0m]: Starting batch: four_tools_wand:0
+> 
+  
+[[36;1m11:28:42[39;0m [32;22mINFO[39;0m]: Running test batch 'roads_async_sharedlightnodecleanup:0' (1 tests)...
+> 
+  
+[[36;1m11:28:42[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: roads_async_sharedlightnodecleanup:0
+> 
+  
+[[36;1m11:28:42[39;0m [32;22mINFO[39;0m]: Starting batch: roads_async_sharedlightnodecleanup:0
+> 
+  
+[[36;1m11:28:45[39;0m [32;22mINFO[39;0m]: Running test batch 'anchor_vegetation:0' (1 tests)...
+> 
+  
+[[36;1m11:28:45[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: anchor_vegetation:0
+> 
+  
+[[36;1m11:28:45[39;0m [32;22mINFO[39;0m]: Starting batch: anchor_vegetation:0
+> 
+  
+[[36;1m11:28:46[39;0m [32;22mINFO[39;0m]: Running test batch 'roads_async_conversioncontinuesafterswitchingitems:0' (1 tests)...
+> 
+  
+[[36;1m11:28:46[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: roads_async_conversioncontinuesafterswitchingitems:0
+> 
+  
+[[36;1m11:28:46[39;0m [32;22mINFO[39;0m]: Starting batch: roads_async_conversioncontinuesafterswitchingitems:0
+> 
+  
+[[36;1m11:28:47[39;0m [32;22mINFO[39;0m]: Running test batch 'roads_async_rollercommitsindependentmarkingsandjapanesetext:0' (1 tests)...
+> 
+  
+[[36;1m11:28:47[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: roads_async_rollercommitsindependentmarkingsandjapanesetext:0
+> 
+  
+[[36;1m11:28:47[39;0m [32;22mINFO[39;0m]: Starting batch: roads_async_rollercommitsindependentmarkingsandjapanesetext:0
+> 
+  
+[[36;1m11:28:48[39;0m [32;22mINFO[39;0m]: Running test batch 'anchor_junction_markings:0' (1 tests)...
+> 
+  
+[[36;1m11:28:48[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: anchor_junction_markings:0
+> 
+  
+[[36;1m11:28:48[39;0m [32;22mINFO[39;0m]: Starting batch: anchor_junction_markings:0
+> 
+  
+[[36;1m11:28:51[39;0m [32;22mINFO[39;0m]: Running test batch 'roads_async_attachmentgallerylightscommit:0' (1 tests)...
+> 
+  
+[[36;1m11:28:51[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: roads_async_attachmentgallerylightscommit:0
+> 
+  
+[[36;1m11:28:51[39;0m [32;22mINFO[39;0m]: Starting batch: roads_async_attachmentgallerylightscommit:0
+> 
+  
+[[36;1m11:28:52[39;0m [32;22mINFO[39;0m]: Running test batch 'roads_world_collision_packets:0' (1 tests)...
+> 
+  
+[[36;1m11:28:52[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: roads_world_collision_packets:0
+> 
+  
+[[36;1m11:28:52[39;0m [32;22mINFO[39;0m]: Starting batch: roads_world_collision_packets:0
+> 
+  
+[[36;1m11:28:53[39;0m [32;22mINFO[39;0m]: Running test batch 'roads_async_rollercannotpaintordecorateanotherplayersroad:0' (1 tests)...
+> 
+  
+[[36;1m11:28:53[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: roads_async_rollercannotpaintordecorateanotherplayersroad:0
+> 
+  
+[[36;1m11:28:53[39;0m [32;22mINFO[39;0m]: Starting batch: roads_async_rollercannotpaintordecorateanotherplayersroad:0
+> 
+  
+[[36;1m11:28:54[39;0m [32;22mINFO[39;0m]: Running test batch 'tunnelExitRegular:0' (1 tests)...
+> 
+  
+[[36;1m11:28:54[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: tunnelExitRegular:0
+> 
+  
+[[36;1m11:28:54[39;0m [32;22mINFO[39;0m]: Starting batch: tunnelExitRegular:0
+> 
+  
+[[36;1m11:28:56[39;0m [32;22mINFO[39;0m]: Running test batch 'tunnelExitOn:0' (1 tests)...
+> 
+  
+[[36;1m11:28:56[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: tunnelExitOn:0
+> 
+  
+[[36;1m11:28:56[39;0m [32;22mINFO[39;0m]: Starting batch: tunnelExitOn:0
+> 
+  
+[[36;1m11:28:57[39;0m [32;22mINFO[39;0m]: Running test batch 'roads_async_paintrollersavescolorandjapanesestencil:0' (1 tests)...
+> 
+  
+[[36;1m11:28:57[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: roads_async_paintrollersavescolorandjapanesestencil:0
+> 
+  
+[[36;1m11:28:57[39;0m [32;22mINFO[39;0m]: Starting batch: roads_async_paintrollersavescolorandjapanesestencil:0
+> 
+  
+[[36;1m11:28:58[39;0m [32;22mINFO[39;0m]: Running test batch 'anchor_create_slope:0' (1 tests)...
+> 
+  
+[[36;1m11:28:58[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: anchor_create_slope:0
+> 
+  
+[[36;1m11:28:58[39;0m [32;22mINFO[39;0m]: Starting batch: anchor_create_slope:0
+> 
+  
+[[36;1m11:29:00[39;0m [32;22mINFO[39;0m]: Running test batch 'visual_join_decks:0' (1 tests)...
+> 
+  
+[[36;1m11:29:00[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: visual_join_decks:0
+> 
+  
+[[36;1m11:29:00[39;0m [32;22mINFO[39;0m]: Starting batch: visual_join_decks:0
+> 
+  
+[[36;1m11:29:02[39;0m [32;22mINFO[39;0m]: Running test batch 'tunnelExitOff:0' (1 tests)...
+> 
+  
+[[36;1m11:29:02[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: tunnelExitOff:0
+> 
+  
+[[36;1m11:29:02[39;0m [32;22mINFO[39;0m]: Starting batch: tunnelExitOff:0
+> 
+  
+[[36;1m11:29:03[39;0m [32;22mINFO[39;0m]: Running test batch 'roads_world_collision_deck:0' (1 tests)...
+> 
+  
+[[36;1m11:29:03[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: roads_world_collision_deck:0
+> 
+  
+[[36;1m11:29:03[39;0m [32;22mINFO[39;0m]: Starting batch: roads_world_collision_deck:0
+> 
+  
+[[36;1m11:29:04[39;0m [32;22mINFO[39;0m]: Collision diagnostic for CosmeticQA: Create: Roads 2.0.4-phase1-fix3 | server=Youer | Youer=1.21.1 | dimension=minecraft:overworld | roads=1 modules=6 | position=0.50,-54.99,53.50 | overlay body=2 nearby=4 world=4 | noPhysics=false flying=false mode=CREATIVE
+> 
+  
+[[36;1m11:29:04[39;0m [32;22mINFO[39;0m]: Running test batch 'roads_async_nearbytrafficrunsinbatchesandskipsotherowners:0' (1 tests)...
+> 
+  
+[[36;1m11:29:04[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: roads_async_nearbytrafficrunsinbatchesandskipsotherowners:0
+> 
+  
+[[36;1m11:29:04[39;0m [32;22mINFO[39;0m]: Starting batch: roads_async_nearbytrafficrunsinbatchesandskipsotherowners:0
+> 
+  
+[[36;1m11:29:06[39;0m [32;22mINFO[39;0m]: Running test batch 'four_tools_roller:0' (1 tests)...
+> 
+  
+[[36;1m11:29:06[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: four_tools_roller:0
+> 
+  
+[[36;1m11:29:06[39;0m [32;22mINFO[39;0m]: Starting batch: four_tools_roller:0
+> 
+  
+[[36;1m11:29:07[39;0m [32;22mINFO[39;0m]: Running test batch 'roads_async_structuralsettingsapplypreservesmanualdecorations:0' (1 tests)...
+> 
+  
+[[36;1m11:29:07[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: roads_async_structuralsettingsapplypreservesmanualdecorations:0
+> 
+  
+[[36;1m11:29:07[39;0m [32;22mINFO[39;0m]: Starting batch: roads_async_structuralsettingsapplypreservesmanualdecorations:0
+> 
+  
+[[36;1m11:29:08[39;0m [32;22mINFO[39;0m]: Running test batch 'roads_async_conversionsurvivessettingsapplyandqueuededit:0' (1 tests)...
+> 
+  
+[[36;1m11:29:08[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: roads_async_conversionsurvivessettingsapplyandqueuededit:0
+> 
+  
+[[36;1m11:29:08[39;0m [32;22mINFO[39;0m]: Starting batch: roads_async_conversionsurvivessettingsapplyandqueuededit:0
+> 
+  
+[[36;1m11:29:09[39;0m [32;22mINFO[39;0m]: Running test batch 'anchor_convert:0' (1 tests)...
+> 
+  
+[[36;1m11:29:09[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: anchor_convert:0
+> 
+  
+[[36;1m11:29:09[39;0m [32;22mINFO[39;0m]: Starting batch: anchor_convert:0
+> 
+  
+[[36;1m11:29:10[39;0m [32;22mINFO[39;0m]: Running test batch 'tunnelExitJoined:0' (1 tests)...
+> 
+  
+[[36;1m11:29:10[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: tunnelExitJoined:0
+> 
+  
+[[36;1m11:29:10[39;0m [32;22mINFO[39;0m]: Starting batch: tunnelExitJoined:0
+> 
+  
+[[36;1m11:29:12[39;0m [32;22mINFO[39;0m]: Running test batch 'roads_async_deletingmanualsectionsremovestheirservercollision:0' (1 tests)...
+> 
+  
+[[36;1m11:29:12[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: roads_async_deletingmanualsectionsremovestheirservercollision:0
+> 
+  
+[[36;1m11:29:12[39;0m [32;22mINFO[39;0m]: Starting batch: roads_async_deletingmanualsectionsremovestheirservercollision:0
+> 
+  
+[[36;1m11:29:13[39;0m [32;22mINFO[39;0m]: Running test batch 'roads_world_collision_rail:0' (1 tests)...
+> 
+  
+[[36;1m11:29:13[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: roads_world_collision_rail:0
+> 
+  
+[[36;1m11:29:13[39;0m [32;22mINFO[39;0m]: Starting batch: roads_world_collision_rail:0
+> 
+  
+[[36;1m11:29:14[39;0m [32;22mINFO[39;0m]: Running test batch 'phase1_shared_parents:0' (1 tests)...
+> 
+  
+[[36;1m11:29:14[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: phase1_shared_parents:0
+> 
+  
+[[36;1m11:29:14[39;0m [32;22mINFO[39;0m]: Starting batch: phase1_shared_parents:0
+> 
+  
+[[36;1m11:29:18[39;0m [32;22mINFO[39;0m]: Running test batch 'defaultBatch:0' (17 tests)...
+> 
+  
+[[36;1m11:29:18[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: defaultBatch:0
+> 
+  
+[[36;1m11:29:18[39;0m [32;22mINFO[39;0m]: Starting batch: defaultBatch:0
+> 
+  
+[[36;1m11:29:19[39;0m [32;22mINFO[39;0m]: Running test batch 'roads_async_manualdecorationscommitandremainindependentofasphalt:0' (1 tests)...
+> 
+  
+[[36;1m11:29:19[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: roads_async_manualdecorationscommitandremainindependentofasphalt:0
+> 
+  
+[[36;1m11:29:19[39;0m [32;22mINFO[39;0m]: Starting batch: roads_async_manualdecorationscommitandremainindependentofasphalt:0
+> 
+  
+[[36;1m11:29:20[39;0m [32;22mINFO[39;0m]: Running test batch 'phase1_placement:0' (1 tests)...
+> 
+  
+[[36;1m11:29:20[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: phase1_placement:0
+> 
+  
+[[36;1m11:29:20[39;0m [32;22mINFO[39;0m]: Starting batch: phase1_placement:0
+> 
+  
+[[36;1m11:29:21[39;0m [32;22mINFO[39;0m]: Running test batch 'roads_async_lightsneverreplaceplayerblocks:0' (1 tests)...
+> 
+  
+[[36;1m11:29:21[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: roads_async_lightsneverreplaceplayerblocks:0
+> 
+  
+[[36;1m11:29:21[39;0m [32;22mINFO[39;0m]: Starting batch: roads_async_lightsneverreplaceplayerblocks:0
+> 
+  
+[[36;1m11:29:23[39;0m [32;22mINFO[39;0m]: Running test batch 'roads_async_staledecorationrevisionandforeignmoduleidentityarerejected:0' (1 tests)...
+> 
+  
+[[36;1m11:29:23[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: roads_async_staledecorationrevisionandforeignmoduleidentityarerejected:0
+> 
+  
+[[36;1m11:29:23[39;0m [32;22mINFO[39;0m]: Starting batch: roads_async_staledecorationrevisionandforeignmoduleidentityarerejected:0
+> 
+  
+[[36;1m11:29:24[39;0m [32;22mINFO[39;0m]: Running test batch 'phase1_child_ports:0' (1 tests)...
+> 
+  
+[[36;1m11:29:24[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: phase1_child_ports:0
+> 
+  
+[[36;1m11:29:24[39;0m [32;22mINFO[39;0m]: Starting batch: phase1_child_ports:0
+> 
+  
+[[36;1m11:29:26[39;0m [32;22mINFO[39;0m]: Running test batch 'roads_async_onrampbranchesfromchildandtravelstowardhighway:0' (1 tests)...
+> 
+  
+[[36;1m11:29:26[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: roads_async_onrampbranchesfromchildandtravelstowardhighway:0
+> 
+  
+[[36;1m11:29:26[39;0m [32;22mINFO[39;0m]: Starting batch: roads_async_onrampbranchesfromchildandtravelstowardhighway:0
+> 
+  
+[[36;1m11:29:28[39;0m [32;22mINFO[39;0m]: Running test batch 'four_tools_axe:0' (1 tests)...
+> 
+  
+[[36;1m11:29:28[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: four_tools_axe:0
+> 
+  
+[[36;1m11:29:28[39;0m [32;22mINFO[39;0m]: Starting batch: four_tools_axe:0
+> 
+  
+[[36;1m11:29:29[39;0m [32;22mINFO[39;0m]: Running test batch 'roads_async_cancelqueuedbulkandrejectinvalidradiuswithoutchanges:0' (1 tests)...
+> 
+  
+[[36;1m11:29:29[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: roads_async_cancelqueuedbulkandrejectinvalidradiuswithoutchanges:0
+> 
+  
+[[36;1m11:29:29[39;0m [32;22mINFO[39;0m]: Starting batch: roads_async_cancelqueuedbulkandrejectinvalidradiuswithoutchanges:0
+> 
+  
+[[36;1m11:29:30[39;0m [32;22mINFO[39;0m]: Running test batch 'roads_async_newroadattachmentswithtool:0' (1 tests)...
+> 
+  
+[[36;1m11:29:30[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: roads_async_newroadattachmentswithtool:0
+> 
+  
+[[36;1m11:29:30[39;0m [32;22mINFO[39;0m]: Starting batch: roads_async_newroadattachmentswithtool:0
+> 
+  
+[[36;1m11:29:31[39;0m [32;22mINFO[39;0m]: Running test batch 'roads_async_queuedintersectioncreationanddeletioncommitcollisiontogether:0' (1 tests)...
+> 
+  
+[[36;1m11:29:31[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: roads_async_queuedintersectioncreationanddeletioncommitcollisiontogether:0
+> 
+  
+[[36;1m11:29:31[39;0m [32;22mINFO[39;0m]: Starting batch: roads_async_queuedintersectioncreationanddeletioncommitcollisiontogether:0
+> 
+  
+[[36;1m11:29:32[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] GameTest done! 53 tests were run
+> 
+  
+[[36;1m11:29:32[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] All required tests passed :)
+> > 
+  
+[[36;1m11:29:32[39;0m [32;22mINFO[39;0m]: Stopping the server
+> 
+  
+[[36;1m11:29:32[39;0m [32;22mINFO[39;0m]: Stopping server
+> 
+  
+[[36;1m11:29:32[39;0m [32;22mINFO[39;0m]: Saving players
+> 
+  
+[[36;1m11:29:33[39;0m [32;22mINFO[39;0m]: Saving worlds
+> 
+  
+[[36;1m11:29:33[39;0m [32;22mINFO[39;0m]: Saving chunks for level 'ServerLevel[qa-world]'/minecraft:overworld
+> 
+  
+[[36;1m11:29:33[39;0m [32;22mINFO[39;0m]: Saving chunks for level 'ServerLevel[qa-world/DIM1]'/minecraft:the_end
+> 
+  
+[[36;1m11:29:33[39;0m [32;22mINFO[39;0m]: Saving chunks for level 'ServerLevel[qa-world/DIM-1]'/minecraft:the_nether
+> 
+  
+[[36;1m11:29:33[39;0m [32;22mINFO[39;0m]: ThreadedAnvilChunkStorage (qa-world): All chunks are saved
+> 
+  
+[[36;1m11:29:33[39;0m [32;22mINFO[39;0m]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+> 
+  
+[[36;1m11:29:33[39;0m [32;22mINFO[39;0m]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+> 
+  
+[[36;1m11:29:33[39;0m [32;22mINFO[39;0m]: ThreadedAnvilChunkStorage: All dimensions are saved
+> 

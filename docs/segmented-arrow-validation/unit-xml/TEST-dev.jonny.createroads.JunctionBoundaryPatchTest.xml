@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.JunctionBoundaryPatchTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-10-26T17:44:20.521Z" hostname="fefa5ce6ba24" time="1.553">
+  <properties/>
+  <testcase name="junctionShoulderBandIsContinuousWhereThereAreNoOriginalDrivingLanes()" classname="dev.jonny.createroads.JunctionBoundaryPatchTest" time="0.28"/>
+  <testcase name="replacementSurfaceConsumesAnArmFaceBeyondItsSampledRibbon()" classname="dev.jonny.createroads.JunctionBoundaryPatchTest" time="0.093"/>
+  <testcase name="matchingAsphaltColorsDoNotEraseTheSharedExteriorWhiteLine()" classname="dev.jonny.createroads.JunctionBoundaryPatchTest" time="0.467"/>
+  <testcase name="splitAndRejoinedRoadsDoNotLeaveShoulderWedgesInTheDrivingSurface()" classname="dev.jonny.createroads.JunctionBoundaryPatchTest" time="0.32"/>
+  <testcase name="explicitlySavingTheDefaultSolidEdgesDoesNotEraseJunctionCurves()" classname="dev.jonny.createroads.JunctionBoundaryPatchTest" time="0.386"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

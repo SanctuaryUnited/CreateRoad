@@ -1,0 +1,28 @@
+{
+  "ambientocclusion": false,
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "mark": "create_roads:block/mark_zebra",
+    "particle": "create_roads:block/concrete"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0.02,
+        0
+      ],
+      "to": [
+        16,
+        0.02,
+        16
+      ],
+      "faces": {
+        "up": {
+          "texture": "#mark",
+          "tintindex": 0
+        }
+      }
+    }
+  ]
+}

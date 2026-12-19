@@ -1,0 +1,12 @@
+{
+  "junit": {
+    "tests": 198,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "neoforge_with_iv": 51,
+  "youer_with_iv": 51,
+  "jar_sha256": "2d45add519b3590dd8fe36c41f7e7a7921d69938e8e37aebb8a31c480d45c4b7",
+  "native": "PASSED: native Hammer parent-to-parent and parent-to-child / 5 lanes / 3+2 traffic; Roller lane color and left-only guardrail; Wand duplication; Axe yaw and undo; parent decor preserved after branch; normal integrated-server join and round-trip dimension synchronization; actual captures."
+}

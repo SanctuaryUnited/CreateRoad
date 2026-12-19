@@ -1,0 +1,15 @@
+{
+  "jar": "/workspace/scratch/8c43096b0ca4/crossing-work/Create-Roads-2.3.0-dev1/build/libs/create_roads-2.3.1-dev1.jar",
+  "sha256": "12ad7ae019dec94f946a7e433a12506b0b9761f73e410cd67ee888b38749bf5f",
+  "bytes": 7929190,
+  "compiled_classes_byte_identical": 270,
+  "archive_crc": "pass",
+  "nested_archive_crc": "pass",
+  "create_not_bundled": true,
+  "qa_agent_not_bundled": true,
+  "version": "2.3.1-dev1",
+  "save_schema": 16,
+  "protocol": 19,
+  "java": 21,
+  "neoforge_target": "21.1.248"
+}

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.FourToolTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-10-20T12:17:57.286Z" hostname="d52ed9ab91d2" time="0.135">
+  <properties/>
+  <testcase name="duplicateRemapsAnchorsAndModulesAndPreservesGeometryAndAppearance()" classname="dev.jonny.createroads.FourToolTest" time="0.011"/>
+  <testcase name="axeRotationKeepsParentPositionsAndElevation()" classname="dev.jonny.createroads.FourToolTest" time="0.002"/>
+  <testcase name="deletionRetainsOtherParticipantsInAMultiRoadJunction()" classname="dev.jonny.createroads.FourToolTest" time="0.002"/>
+  <testcase name="verticalRailFacesAndCollisionDoNotSurviveAcrossAnOpenJunction()" classname="dev.jonny.createroads.FourToolTest" time="0.109"/>
+  <testcase name="undoRedoKeepsUnrelatedEditsAndSupportsMultipleSteps()" classname="dev.jonny.createroads.FourToolTest" time="0.001"/>
+  <testcase name="sideEditingNeverChangesTheOtherEdgeOrManualGap()" classname="dev.jonny.createroads.FourToolTest" time="0.001"/>
+  <testcase name="laneAndShoulderPaintRemainIndependentThroughStencilAndBoundaryChanges()" classname="dev.jonny.createroads.FourToolTest" time="0.002"/>
+  <testcase name="everyLaneCountAndTrafficSplitSurvivesCodecAndBuilds()" classname="dev.jonny.createroads.FourToolTest" time="0.004"/>
+  <testcase name="undoRejectsAConflictingAppearanceEdit()" classname="dev.jonny.createroads.FourToolTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

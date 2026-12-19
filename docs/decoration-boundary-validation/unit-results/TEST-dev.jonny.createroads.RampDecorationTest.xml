@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.RampDecorationTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-10-20T13:07:37.543Z" hostname="d52ed9ab91d2" time="2.29">
+  <properties/>
+  <testcase name="aParentPresetMustNotGrowRailsAlongAnUndecoratedRamp()" classname="dev.jonny.createroads.RampDecorationTest" time="0.199"/>
+  <testcase name="rampMouthHasNoBarrierOrInvisibleDecorationCollision()" classname="dev.jonny.createroads.RampDecorationTest" time="0.247"/>
+  <testcase name="roadsideBollardsAndStreetlightsSurviveTheUnaffectedSide()" classname="dev.jonny.createroads.RampDecorationTest" time="0.207"/>
+  <testcase name="streetlightsRemainOnExteriorRoadEdgesAfterAddingARamp()" classname="dev.jonny.createroads.RampDecorationTest" time="0.236"/>
+  <testcase name="rampConnectionAndReloadKeepPresetIdentitiesAndParameters()" classname="dev.jonny.createroads.RampDecorationTest" time="0.511"/>
+  <testcase name="rampKeepsTheOriginalSteelPostsOnTheUnaffectedSide()" classname="dev.jonny.createroads.RampDecorationTest" time="0.4"/>
+  <testcase name="curvedSlopedRampKeepsManualRangeSideAndSteelStyle()" classname="dev.jonny.createroads.RampDecorationTest" time="0.476"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

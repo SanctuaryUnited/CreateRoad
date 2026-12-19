@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "create_roads:road_marking",
+          "functions": [
+            {
+              "function": "minecraft:copy_state",
+              "block": "create_roads:road_marking",
+              "properties": [
+                "color",
+                "facing",
+                "pattern"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

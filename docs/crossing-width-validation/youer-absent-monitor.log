@@ -1,0 +1,15 @@
+absent-tests: ready; starting GameTests
+absent-tests: test summary detected
+absent-tests: exit 0
+[[36;1m12:21:36[39;0m [32;22mINFO[39;0m]: This server is running Youer version 1.21.1-e3158632 (2026-09-28T08:27:33Z) (Implementing API version 1.21.1-R0.1-SNAPSHOT, NeoForge version 21.1.252)
+[[36;1m12:21:40[39;0m [32;22mINFO[39;0m]: Done (13.750s)! For help, type "help"
+[[36;1m12:22:52[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] GameTest done! 68 tests were run
+[[36;1m12:22:52[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] All required tests passed :)
+[12:21:36] [Server thread/INFO]: This server is running Youer version 1.21.1-e3158632 (2026-09-28T08:27:33Z) (Implementing API version 1.21.1-R0.1-SNAPSHOT, NeoForge version 21.1.252)
+[12:21:40] [Server thread/INFO]: Done (13.750s)! For help, type "help"
+[12:22:52] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] GameTest done! 68 tests were run
+[12:22:52] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] All required tests passed :)
+[12:21:36] [Server thread/INFO]: This server is running Youer version 1.21.1-e3158632 (2026-09-28T08:27:33Z) (Implementing API version 1.21.1-R0.1-SNAPSHOT, NeoForge version 21.1.252)
+[12:21:40] [Server thread/INFO]: Done (13.750s)! For help, type "help"
+[12:22:52] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] GameTest done! 68 tests were run
+[12:22:52] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] All required tests passed :)

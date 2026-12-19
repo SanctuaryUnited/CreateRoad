@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.DecorationBoundaryRegressionTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-10-26T18:46:21.013Z" hostname="fefa5ce6ba24" time="2.622">
+  <properties/>
+  <testcase name="matchingFlatIntersectionRailsFormFourContinuousExteriorRuns()" classname="dev.jonny.createroads.DecorationBoundaryRegressionTest" time="0.385"/>
+  <testcase name="clippedUndersidesKeepTheirDownwardFacingNormal()" classname="dev.jonny.createroads.DecorationBoundaryRegressionTest" time="0.138"/>
+  <testcase name="clippedWoodPostsRemainVerticalOnBankedCurvedRamp()" classname="dev.jonny.createroads.DecorationBoundaryRegressionTest" time="0.583"/>
+  <testcase name="matchingCurvedRampRailsStayOnTheMergedExterior()" classname="dev.jonny.createroads.DecorationBoundaryRegressionTest" time="1.512"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

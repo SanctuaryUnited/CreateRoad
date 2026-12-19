@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.TunnelExitTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-10-19T15:27:08.615Z" hostname="50f6201b4ae7" time="3.853">
+  <properties/>
+  <testcase name="unconnectedStackedRoadCannotPunchHolesInATunnel()" classname="dev.jonny.createroads.TunnelExitTest" time="0.279"/>
+  <testcase name="attachingAndRemovingAChildTunnelInvalidatesOnlyTheNecessaryShellCache()" classname="dev.jonny.createroads.TunnelExitTest" time="0.401"/>
+  <testcase name="regularCrossingRetainsVaultedRoofsAndOpenConnectedLanes()" classname="dev.jonny.createroads.TunnelExitTest" time="0.118"/>
+  <testcase name="uncoveredOnAndOffRampsNeverGrowABoxChamberOrInheritATunnel()" classname="dev.jonny.createroads.TunnelExitTest" time="1.363"/>
+  <testcase name="partialSpanAndCurvedBankedSlopedExitKeepAuthoredShellExtent()" classname="dev.jonny.createroads.TunnelExitTest" time="0.681"/>
+  <testcase name="reloadPreservesModulesAndRebuildsTheSameExitGeometry()" classname="dev.jonny.createroads.TunnelExitTest" time="0.602"/>
+  <testcase name="exitAperturesRemoveActualShellCollisionAtBothSkins()" classname="dev.jonny.createroads.TunnelExitTest" time="0.399"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

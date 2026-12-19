@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.CrossingTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-10-16T20:46:13.010Z" hostname="1b2e616efe3f" time="0.384">
+  <properties/>
+  <testcase name="fourWayMeshHasOneSurfaceOpenedMarkingsAndCornerCollision()" classname="dev.jonny.createroads.CrossingTest" time="0.124"/>
+  <testcase name="existingAndNewGridConnectionsAreNotDuplicatedByCrossings()" classname="dev.jonny.createroads.CrossingTest" time="0.001"/>
+  <testcase name="crossingAtSharedSampleAndSegmentEndpointsIsDeduplicated()" classname="dev.jonny.createroads.CrossingTest" time="0.001"/>
+  <testcase name="curvedRoadCanCrossAnotherSplineTwice()" classname="dev.jonny.createroads.CrossingTest" time="0.0"/>
+  <testcase name="smallHeightDifferenceBlendsWithoutChangingSplineElevation()" classname="dev.jonny.createroads.CrossingTest" time="0.103"/>
+  <testcase name="overpassesNearbyRibbonsAndParallelOverlapsStayIndependent()" classname="dev.jonny.createroads.CrossingTest" time="0.001"/>
+  <testcase name="largeNegativeCoordinatesRefineAgainstActualCurves()" classname="dev.jonny.createroads.CrossingTest" time="0.001"/>
+  <testcase name="existingInteriorIntersectionIsNotCreatedTwice()" classname="dev.jonny.createroads.CrossingTest" time="0.001"/>
+  <testcase name="tangentialTouchDoesNotCreateManyAmbiguousNodes()" classname="dev.jonny.createroads.CrossingTest" time="0.007"/>
+  <testcase name="excessiveCrossingsRejectWithoutMutatingInputs()" classname="dev.jonny.createroads.CrossingTest" time="0.007"/>
+  <testcase name="searchCacheUpdatesOnMovementAndRemovalAndExcludesSelf()" classname="dev.jonny.createroads.CrossingTest" time="0.001"/>
+  <testcase name="graphRoundTripsWithNoExtraNodesOnReload()" classname="dev.jonny.createroads.CrossingTest" time="0.129"/>
+  <testcase name="crossingBetweenControlPointsCreatesTwoExactInteriorAttachments()" classname="dev.jonny.createroads.CrossingTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shapeless", "ingredients": [{"item": "minecraft:iron_ingot"}, {"item": "minecraft:stone_slab"}, {"item": "minecraft:redstone"}], "result": {"id": "create_roads:crossing_pole_base", "count": 1}}

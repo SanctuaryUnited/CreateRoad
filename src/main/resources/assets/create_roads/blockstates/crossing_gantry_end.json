@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"create_roads:block/crossing_gantry_end","y":0},"facing=east":{"model":"create_roads:block/crossing_gantry_end","y":90},"facing=south":{"model":"create_roads:block/crossing_gantry_end","y":180},"facing=west":{"model":"create_roads:block/crossing_gantry_end","y":270}}}

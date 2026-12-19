@@ -1,0 +1,45 @@
+Picked up JAVA_TOOL_OPTIONS: --add-exports=java.base/jdk.internal.org.objectweb.asm=ALL-UNNAMED -javaagent:/workspace/scratch/8c43096b0ca4/anchor-update/toolchain/host-java-command-agent.jar -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Dhttp.proxyHost=127.0.0.1 -Dhttp.proxyPort=38385 -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=38385
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.2.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+Invalid Java installation found at '/usr/lib/jvm/java-17-openjdk-amd64' (Common Linux Locations) auto-detected. It will be re-checked in the next build. This might have performance impact if it keeps failing. Run the 'javaToolchains' task for more details.
+> Task :createMinecraftArtifacts UP-TO-DATE
+> Task :compileJava FROM-CACHE
+> Task :generateModMetadata UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+> Task :compileTestJava
+> Task :downloadAssets UP-TO-DATE
+> Task :writeNeoForgeTestClasspath UP-TO-DATE
+> Task :prepareNeoForgeTestFiles UP-TO-DATE
+> Task :processTestResources
+> Task :testClasses
+
+> Task :test
+Picked up JAVA_TOOL_OPTIONS: --add-exports=java.base/jdk.internal.org.objectweb.asm=ALL-UNNAMED -javaagent:/workspace/scratch/8c43096b0ca4/anchor-update/toolchain/host-java-command-agent.jar -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Dhttp.proxyHost=127.0.0.1 -Dhttp.proxyPort=38385 -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=38385
+
+AnchorSystemTest > childLaneBranchCanJoinAnExistingFoldedCrossing() FAILED
+    org.locationtech.jts.geom.TopologyException at AnchorSystemTest.java:234
+
+1 test completed, 1 failed
+
+> Task :test FAILED
+
+[Incubating] Problems report is available at: file:///workspace/scratch/8c43096b0ca4/anchor-update/Create-Roads-0.4.0-dev1-Anchors/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':test'.
+> There were failing tests. See the report at: file:///workspace/scratch/8c43096b0ca4/anchor-update/Create-Roads-0.4.0-dev1-Anchors/build/reports/tests/test/index.html
+
+* Try:
+> Run with --scan to generate a Build Scan (powered by Develocity).
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.2.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 14s
+10 actionable tasks: 3 executed, 1 from cache, 6 up-to-date

@@ -1,0 +1,111 @@
+[13:12:50] [main/INFO] [cpw.mods.modlauncher.Launcher]: ModLauncher running: args [--launchTarget, forgeserver, --fml.neoForgeVersion, 21.1.252, --fml.fmlVersion, 4.0.45, --fml.mcVersion, 1.21.1, --fml.neoFormVersion, 20240808.144430]
+[13:12:50] [main/INFO] [cpw.mods.modlauncher.Launcher]: JVM identified as Azul Systems, Inc. OpenJDK 64-Bit Server VM 21.0.9+10-LTS
+[13:12:50] [main/INFO] [cpw.mods.modlauncher.Launcher]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.9 by Azul Systems, Inc.; OS Linux arch amd64 version 6.18.55
+[13:12:50] [main/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler]: ImmediateWindowProvider not loading because launch target is forgeserver
+[13:12:50] [main/INFO] [mixin]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/workspace/scratch/8c43096b0ca4/crossing-fix/tools/youer-qa/server/libraries/net/fabricmc/sponge-mixin/0.15.2+mixin.0.8.7/sponge-mixin-0.15.2+mixin.0.8.7.jar%23139!/ Service=ModLauncher Env=SERVER
+[13:12:51] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator]: Found 4 dependencies adding them to mods collection
+[13:12:51] [main/INFO] [mixin]: Compatibility level set to JAVA_21
+[13:12:51] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler]: Launching target 'forgeserver' with arguments []
+[13:12:51] [main/WARN] [mixin]: Error loading class: com/simibubi/create/content/kinetics/base/BlockBreakingKineticBlockEntity (java.lang.ClassNotFoundException: com.simibubi.create.content.kinetics.base.BlockBreakingKineticBlockEntity)
+[13:12:51] [main/WARN] [mixin]: @Mixin target com.simibubi.create.content.kinetics.base.BlockBreakingKineticBlockEntity was not found youer.mixins.json:compat.create.MixinBlockBreakingKineticBlockEntity from mod neoforge
+[13:12:51] [main/WARN] [mixin]: Error loading class: com/simibubi/create/content/fluids/transfer/GenericItemEmptying (java.lang.ClassNotFoundException: com.simibubi.create.content.fluids.transfer.GenericItemEmptying)
+[13:12:51] [main/WARN] [mixin]: @Mixin target com.simibubi.create.content.fluids.transfer.GenericItemEmptying was not found youer.mixins.json:compat.create.MixinGenericItemEmptying from mod neoforge
+[13:12:52] [main/INFO] [io.papermc.paper.plugin.PluginInitializerManager]: Initializing plugins...
+[13:12:52] [main/INFO] [io.papermc.paper.plugin.PluginInitializerManager]: Initialized 0 plugins
+[13:12:52] [main/INFO] [MixinExtras|Service]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.3).
+[13:12:52] [Paper Plugin Remapper Thread - 0/INFO] [io.papermc.paper.pluginremap.ReobfServer]: Remapping server...
+[13:12:57] [modloading-worker-0/INFO] [net.neoforged.neoforge.common.NeoForgeMod]: NeoForge mod loading, version 21.1.252, for MC 1.21.1
+[13:12:57] [modloading-worker-0/INFO] [com.mohistmc.youer.Youer]: EventDispatcherRegistry initialized
+[13:12:58] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[13:12:58] [main/WARN] [net.neoforged.neoforge.common.CommonHooks]: The following mods have version differences that were not resolved:
+create (version 6.0.10 -> MISSING)
+flywheel (version 1.0.6 -> MISSING)
+ponder (version 1.0.82+mc1.21.1 -> MISSING)
+Things may not work well.
+[13:12:58] [Yggdrasil Key Fetcher/ERROR]: Failed to request yggdrasil public key
+com.mojang.authlib.exceptions.MinecraftClientException: Failed to read from https://api.minecraftservices.com/publickeys due to api.minecraftservices.com
+	at MC-BOOTSTRAP/authlib@6.0.54/com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:108) ~[authlib-6.0.54.jar%23228!/:?]
+	at MC-BOOTSTRAP/authlib@6.0.54/com.mojang.authlib.minecraft.client.MinecraftClient.get(MinecraftClient.java:57) ~[authlib-6.0.54.jar%23228!/:?]
+	at MC-BOOTSTRAP/authlib@6.0.54/com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo.fetch(YggdrasilServicesKeyInfo.java:114) ~[authlib-6.0.54.jar%23228!/:?]
+	at MC-BOOTSTRAP/authlib@6.0.54/com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo$1.run(YggdrasilServicesKeyInfo.java:89) ~[authlib-6.0.54.jar%23228!/:?]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572) ~[?:?]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[?:?]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: java.net.UnknownHostException: api.minecraftservices.com
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:567) ~[?:?]
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327) ~[?:?]
+	at java.base/java.net.Socket.connect(Socket.java:757) ~[?:?]
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(SSLSocketImpl.java:304) ~[?:?]
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:178) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:531) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:636) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(HttpsClient.java:264) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(HttpsClient.java:377) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(AbstractDelegateHttpsURLConnection.java:193) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1305) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1146) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:179) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1708) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1632) ~[?:?]
+	at java.base/java.net.HttpURLConnection.getResponseCode(HttpURLConnection.java:531) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getResponseCode(HttpsURLConnectionImpl.java:307) ~[?:?]
+	at MC-BOOTSTRAP/authlib@6.0.54/com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:84) ~[authlib-6.0.54.jar%23228!/:?]
+	... 9 more
+[13:12:58] [main/WARN]: Missing data pack create:dynamic_data
+[13:12:59] [main/INFO]: Loaded 1290 recipes
+[13:12:59] [main/INFO]: Loaded 1399 advancements
+[13:13:00] [Server thread/INFO]: Starting minecraft server version 1.21.1
+[13:13:00] [Server thread/WARN]: ****************************
+[13:13:00] [Server thread/WARN]: YOU ARE RUNNING THIS SERVER AS AN ADMINISTRATIVE OR ROOT USER. THIS IS NOT ADVISED.
+[13:13:00] [Server thread/WARN]: YOU ARE OPENING YOURSELF UP TO POTENTIAL RISKS WHEN DOING THIS.
+[13:13:00] [Server thread/WARN]: FOR MORE INFORMATION, SEE https://madelinemiller.dev/blog/root-minecraft-server/
+[13:13:00] [Server thread/WARN]: ****************************
+[13:13:00] [Server thread/INFO]: Loading properties
+[13:13:00] [Server thread/INFO]: This server is running Youer version 1.21.1-e3158632 (2026-09-28T08:27:33Z) (Implementing API version 1.21.1-R0.1-SNAPSHOT, NeoForge version 21.1.252)
+[13:13:01] [Server thread/INFO] [Bukkit]: Server Ping Player Sample Count: 12
+[13:13:01] [Server thread/INFO] [Bukkit]: Using 4 threads for Netty based IO
+[13:13:03] [Server thread/WARN] [Pufferfish]: SIMD operations are available for your server, but are not configured!
+[13:13:03] [Server thread/WARN] [Pufferfish]: To enable additional optimizations, add "--add-modules=jdk.incubator.vector" to your startup flags, BEFORE the "-jar".
+[13:13:03] [Server thread/WARN] [Pufferfish]: If you have already added this flag, then SIMD operations are not supported on your JVM or CPU.
+[13:13:03] [Server thread/WARN] [Pufferfish]: Debug: Java: 21.0.9, test run: true
+[13:13:03] [Server thread/INFO]: Default game type: SURVIVAL
+[13:13:03] [Server thread/INFO]: Generating keypair
+[13:13:03] [Server thread/INFO]: Starting Minecraft server on 127.0.0.1:25577
+[13:13:03] [Server thread/INFO]: Using epoll channel type
+[13:13:03] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+[13:13:03] [Server thread/INFO]: Paper: Using OpenSSL 3.x.x (Linux x86_64) cipher from Velocity.
+[13:13:03] [Server thread/WARN] [io.netty.util.internal.MacAddressUtil]: Failed to find a usable hardware address from the network interfaces; using random bytes: 97:89:a8:23:89:64:63:61
+[13:13:03] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[13:13:03] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[13:13:03] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[13:13:03] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[13:13:03] [Server thread/INFO]: Preparing level "crossings-absent-tests-1792501869"
+[13:13:03] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[13:13:04] [Server thread/INFO]: Time elapsed: 329 ms
+[13:13:04] [Server thread/INFO]: Done preparing level "crossings-absent-tests-1792501869" (0.895s)
+[13:13:04] [LanServerPinger #1/WARN]: LanServerPinger: Network is unreachable
+[13:13:04] [Server thread/INFO] [net.neoforged.neoforge.server.permission.PermissionAPI]: Successfully initialized permission handler neoforge:default_handler
+[13:13:04] [Server thread/INFO] [net.neoforged.neoforge.server.permission.PermissionAPI]: Forwarding neoforge permission[neoforge:default_handler] to bukkit[youer:permission]
+[13:13:04] [Server thread/INFO] [dev.jonny.createroads.CreateRoads]: Create: Roads 2.3.1-dev3: overlay world collision enabled; server=Youer, Youer=1.21.1
+[13:13:04] [Server thread/INFO]: Running delayed init tasks
+[13:13:04] [Server thread/INFO]: Done (12.216s)! For help, type "help"
+[13:13:04] [Server thread/INFO]: Saving the game (this may take a moment!)
+[13:13:04] [Server thread/INFO]: ThreadedAnvilChunkStorage (crossings-absent-tests-1792501869): All chunks are saved
+[13:13:04] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[13:13:04] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[13:13:04] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[13:13:04] [Server thread/INFO]: Saved the game
+[13:13:04] [Server thread/INFO]: Stopping the server
+[13:13:04] [Server thread/INFO]: Stopping server
+[13:13:04] [Server thread/INFO]: Saving players
+[13:13:04] [Server thread/INFO]: Saving worlds
+[13:13:04] [Server thread/INFO]: Saving chunks for level 'ServerLevel[crossings-absent-tests-1792501869]'/minecraft:overworld
+[13:13:04] [Server thread/INFO]: Saving chunks for level 'ServerLevel[crossings-absent-tests-1792501869/DIM1]'/minecraft:the_end
+[13:13:04] [Server thread/INFO]: Saving chunks for level 'ServerLevel[crossings-absent-tests-1792501869/DIM-1]'/minecraft:the_nether
+[13:13:04] [Server thread/INFO]: ThreadedAnvilChunkStorage (crossings-absent-tests-1792501869): All chunks are saved
+[13:13:04] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[13:13:04] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[13:13:04] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.ParkingExpansionTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-10-20T05:09:18.914Z" hostname="f7d13a31c2fa" time="0.068">
+  <properties/>
+  <testcase name="deletingAnyAisleDeletesWholeLot()" classname="dev.jonny.createroads.ParkingExpansionTest" time="0.019"/>
+  <testcase name="generationRejectsForeignRoadAndModuleIdentityCollisions()" classname="dev.jonny.createroads.ParkingExpansionTest" time="0.002"/>
+  <testcase name="layoutEditPreservesAnEntranceAtAnInternalColumnSeam()" classname="dev.jonny.createroads.ParkingExpansionTest" time="0.016"/>
+  <testcase name="journalNeverUndoesUnrelatedChangesBetweenBatches()" classname="dev.jonny.createroads.ParkingExpansionTest" time="0.002"/>
+  <testcase name="cellsStayBoundedAndTileTheEntirePavementOnEitherSide()" classname="dev.jonny.createroads.ParkingExpansionTest" time="0.022"/>
+  <testcase name="oneBlockMinimumAndNoFixedFrontageOrDepthCap()" classname="dev.jonny.createroads.ParkingExpansionTest" time="0.001"/>
+  <testcase name="parkingAccessResolvesRelativeToEitherConnectionEnd()" classname="dev.jonny.createroads.ParkingExpansionTest" time="0.001"/>
+  <testcase name="multiAislesAndStableColumnConnections()" classname="dev.jonny.createroads.ParkingExpansionTest" time="0.004"/>
+  <testcase name="updatePreservesPaintAndPartialGenerationCanBeUndone()" classname="dev.jonny.createroads.ParkingExpansionTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

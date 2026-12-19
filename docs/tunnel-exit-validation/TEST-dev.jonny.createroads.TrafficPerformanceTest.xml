@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.TrafficPerformanceTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-10-16T22:22:30.307Z" hostname="1b2e616efe3f" time="0.029">
+  <properties/>
+  <testcase name="largeMeshSectionsAreBoundedWithoutDroppingQuads()" classname="dev.jonny.createroads.TrafficPerformanceTest" time="0.004"/>
+  <testcase name="oldSavesRemainLeftHandWhileNewSettingsDefaultRightHand()" classname="dev.jonny.createroads.TrafficPerformanceTest" time="0.001"/>
+  <testcase name="convertingTrafficPreservesSplineGeometryAndLaneIds()" classname="dev.jonny.createroads.TrafficPerformanceTest" time="0.001"/>
+  <testcase name="rightHandTrafficIsOnPhysicalRightForEveryCompassHeadingAndLaneCount()" classname="dev.jonny.createroads.TrafficPerformanceTest" time="0.015"/>
+  <testcase name="obsoleteGeometryIsCoalescedAndNeverPublished()" classname="dev.jonny.createroads.TrafficPerformanceTest" time="0.004"/>
+  <testcase name="preparedConversionRetainsColliderObjectsAndDoesNotMutatePublishedState()" classname="dev.jonny.createroads.TrafficPerformanceTest" time="0.002"/>
+  <testcase name="renderPassesShareBothTimeAndQuadBudgets()" classname="dev.jonny.createroads.TrafficPerformanceTest" time="0.001"/>
+  <testcase name="oneWayLaneDoesNotReverseAndInvalidLanesAreRejected()" classname="dev.jonny.createroads.TrafficPerformanceTest" time="0.0"/>
+  <testcase name="intersectionLeftAndRightArePhysicalMinecraftDirections()" classname="dev.jonny.createroads.TrafficPerformanceTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

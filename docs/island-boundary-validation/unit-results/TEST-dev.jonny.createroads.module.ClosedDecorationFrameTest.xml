@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.module.ClosedDecorationFrameTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-10-20T19:13:23.239Z" hostname="7b4e16de3c92" time="0.076">
+  <properties/>
+  <testcase name="aClosedIslandRunHasOneSharedFrameAtItsClosingVertex()" classname="dev.jonny.createroads.module.ClosedDecorationFrameTest" time="0.076"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

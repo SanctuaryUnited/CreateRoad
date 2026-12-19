@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.CosmeticUpdateTest" tests="16" skipped="0" failures="0" errors="0" timestamp="2026-10-18T04:55:24.090Z" hostname="9c7e53b33138" time="0.975">
+  <properties/>
+  <testcase name="physicalGuardrailSideUsesDriverCoordinates()" classname="dev.jonny.createroads.CosmeticUpdateTest" time="0.008"/>
+  <testcase name="coloredJunctionApproachesKeepTheirPaintLayer()" classname="dev.jonny.createroads.CosmeticUpdateTest" time="0.122"/>
+  <testcase name="childLaneBranchRetainsGridAndGraph()" classname="dev.jonny.createroads.CosmeticUpdateTest" time="0.001"/>
+  <testcase name="glyphsIncludeJapaneseAndRejectUnsupportedText()" classname="dev.jonny.createroads.CosmeticUpdateTest" time="0.205"/>
+  <testcase name="stackedAlignedRoadsKeepIndependentDecks()" classname="dev.jonny.createroads.CosmeticUpdateTest" time="0.003"/>
+  <testcase name="junctionBarrierCollisionLeavesCenterOpen()" classname="dev.jonny.createroads.CosmeticUpdateTest" time="0.138"/>
+  <testcase name="rebuildingAfterDisconnectRestoresStraightRoadBarriers()" classname="dev.jonny.createroads.CosmeticUpdateTest" time="0.12"/>
+  <testcase name="tintAndStripeSettingsChangeActualMesh()" classname="dev.jonny.createroads.CosmeticUpdateTest" time="0.003"/>
+  <testcase name="rampDepartureHandlePointsTowardChosenOutsideEdge()" classname="dev.jonny.createroads.CosmeticUpdateTest" time="0.003"/>
+  <testcase name="rampModesChangeSeedAndPreserveEntryTravelDirection()" classname="dev.jonny.createroads.CosmeticUpdateTest" time="0.0"/>
+  <testcase name="invalidPaintAndModuleSettingsAreRejected()" classname="dev.jonny.createroads.CosmeticUpdateTest" time="0.001"/>
+  <testcase name="openTunnelJunctionRemovesItsSharedRoof()" classname="dev.jonny.createroads.CosmeticUpdateTest" time="0.179"/>
+  <testcase name="paintAndLaneAttachmentsSurviveCodec()" classname="dev.jonny.createroads.CosmeticUpdateTest" time="0.005"/>
+  <testcase name="enclosedTunnelHasRoofAndClearBore()" classname="dev.jonny.createroads.CosmeticUpdateTest" time="0.173"/>
+  <testcase name="allStencilsGenerateUpwardFacesFollowingSlopes()" classname="dev.jonny.createroads.CosmeticUpdateTest" time="0.007"/>
+  <testcase name="twoLaneRoadsHaveStableChildSplines()" classname="dev.jonny.createroads.CosmeticUpdateTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

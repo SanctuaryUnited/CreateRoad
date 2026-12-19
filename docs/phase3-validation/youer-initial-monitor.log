@@ -1,0 +1,6 @@
+Youer ready; starting GameTests
+QA timeout; requesting shutdown
+Youer exit 0 log /workspace/scratch/8c43096b0ca4/phase3-tools/youer-qa/youer-tests.log
+[[36;1m04:04:17[39;0m [33;1mWARN[39;0m]: [33;1mError loading class: com/simibubi/create/content/kinetics/base/BlockBreakingKineticBlockEntity (java.lang.ClassNotFoundException: com.simibubi.create.content.kinetics.base.BlockBreakingKineticBlockEntity)
+[m[[36;1m04:04:17[39;0m [33;1mWARN[39;0m]: [33;1mError loading class: com/simibubi/create/content/fluids/transfer/GenericItemEmptying (java.lang.ClassNotFoundException: com.simibubi.create.content.fluids.transfer.GenericItemEmptying)
+[04:04:29] [Server thread/INFO]: Done (12.419s)! For help, type "help"

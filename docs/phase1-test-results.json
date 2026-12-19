@@ -1,0 +1,25 @@
+{
+  "junit": {
+    "tests": 116,
+    "failures": 0
+  },
+  "gametests": {
+    "standalone": {
+      "passed": 25,
+      "build_successful": true
+    },
+    "iv": {
+      "passed": 25,
+      "build_successful": true
+    }
+  },
+  "native": {
+    "shaders-verified": "PASSED: native world loaded; GPU meshes published; Merge/Split preview, cancel and server Apply verified.",
+    "vanilla-edge-check": "PASSED: native world loaded; GPU meshes published; Merge/Split preview, cancel and server Apply verified."
+  },
+  "artifact_checks": {
+    "qa_classes_present": false,
+    "external_mod_classes_present": false
+  },
+  "iv_sha256": "1d2f7512604636265703b29fdf13d7f8ef2323694b6435f4392973da6e78d251"
+}

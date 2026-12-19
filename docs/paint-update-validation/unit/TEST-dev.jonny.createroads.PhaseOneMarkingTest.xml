@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.PhaseOneMarkingTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-10-19T10:51:02.420Z" hostname="4efd656599b0" time="0.553">
+  <properties/>
+  <testcase name="legacyPairwiseThreeArmNodesClearPaintWithoutRewritingSavedSplines()" classname="dev.jonny.createroads.PhaseOneMarkingTest" time="0.154"/>
+  <testcase name="convergingEndpointRoadsDoNotDrawTwoCenterlinesThroughTheirOverlap()" classname="dev.jonny.createroads.PhaseOneMarkingTest" time="0.398"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

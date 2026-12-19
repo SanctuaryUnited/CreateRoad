@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.RenderGeometryTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-10-20T05:09:24.938Z" hostname="f7d13a31c2fa" time="0.098">
+  <properties/>
+  <testcase name="slopedBankedRoadAndPaintNormalsFollowTheSurface()" classname="dev.jonny.createroads.RenderGeometryTest" time="0.002"/>
+  <testcase name="bothRoadShoulderWallsFaceOutward()" classname="dev.jonny.createroads.RenderGeometryTest" time="0.001"/>
+  <testcase name="zeroAreaFaceStillHasFiniteUpNormal()" classname="dev.jonny.createroads.RenderGeometryTest" time="0.001"/>
+  <testcase name="triangulatedJunctionAsphaltAndPaintFaceUpAtLargeCoordinates()" classname="dev.jonny.createroads.RenderGeometryTest" time="0.09"/>
+  <testcase name="tunnelInnerAndOuterFacesPointTowardTheirVisibleSides()" classname="dev.jonny.createroads.RenderGeometryTest" time="0.004"/>
+  <testcase name="overpassDeckTopAndUndersideFaceOutward()" classname="dev.jonny.createroads.RenderGeometryTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

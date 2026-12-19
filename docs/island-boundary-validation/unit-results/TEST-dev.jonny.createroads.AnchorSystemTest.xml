@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.AnchorSystemTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-10-20T19:12:55.626Z" hostname="7b4e16de3c92" time="2.703">
+  <properties/>
+  <testcase name="defaultsAndFifteenDegreeSnappingRemainIndependentOfGrid()" classname="dev.jonny.createroads.AnchorSystemTest" time="0.016"/>
+  <testcase name="tensionAffectsOnlyVerticalShapeAndRoundTrips()" classname="dev.jonny.createroads.AnchorSystemTest" time="0.039"/>
+  <testcase name="vegetationFootprintIsElevationAwareAndWhitelistExcludesCrops()" classname="dev.jonny.createroads.AnchorSystemTest" time="0.011"/>
+  <testcase name="paintedConnectedRoadAndItsShoulderStillCollide()" classname="dev.jonny.createroads.AnchorSystemTest" time="0.789"/>
+  <testcase name="laneChildrenAreAutomaticIncludingSingleLane()" classname="dev.jonny.createroads.AnchorSystemTest" time="0.004"/>
+  <testcase name="slopeHasExactLevelEndsNoUndershootAndSteadyMiddle()" classname="dev.jonny.createroads.AnchorSystemTest" time="0.001"/>
+  <testcase name="legacyConversionPreservesEveryCubicAndIndependentDecorations()" classname="dev.jonny.createroads.AnchorSystemTest" time="0.294"/>
+  <testcase name="childLaneBranchCanJoinAnExistingFoldedCrossing()" classname="dev.jonny.createroads.AnchorSystemTest" time="1.299"/>
+  <testcase name="manualJunctionOffsetsPersistAndDoNotChangePhysicalBoundary()" classname="dev.jonny.createroads.AnchorSystemTest" time="0.242"/>
+  <testcase name="legacyConversionRejectsRampTopologyWithoutChangingInput()" classname="dev.jonny.createroads.AnchorSystemTest" time="0.002"/>
+  <system-out><![CDATA[[13:12:56] [Test worker/INFO] [de.jo.cr.CreateRoads/]: Retired legacy lane stickers in this dimension; road geometry, lane markings and modules preserved.
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

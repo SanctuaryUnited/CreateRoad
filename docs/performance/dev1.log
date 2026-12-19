@@ -1,0 +1,15 @@
+two_lane_junction median_ms=124.490 min_ms=115.062 max_ms=151.641
+two_lane_road_mesh median_ms=102.726 min_ms=91.277 max_ms=122.007
+two_lane_traffic_change median_ms=92.525 min_ms=89.546 max_ms=112.173
+highway_junction median_ms=539.804 min_ms=497.681 max_ms=551.455
+highway_road_mesh median_ms=500.361 min_ms=488.718 max_ms=547.367
+highway_modules median_ms=314.641 min_ms=309.152 max_ms=484.711
+highway_traffic_change median_ms=827.757 min_ms=816.448 max_ms=901.523
+tunnel_junction median_ms=241.572 min_ms=235.270 max_ms=248.432
+tunnel_road_mesh median_ms=235.680 min_ms=213.900 max_ms=245.709
+tunnel_modules median_ms=195.730 min_ms=141.921 max_ms=243.778
+tunnel_traffic_change median_ms=377.118 min_ms=365.079 max_ms=414.944
+lettering_junction median_ms=529.218 min_ms=466.700 max_ms=549.758
+lettering_road_mesh median_ms=134.763 min_ms=129.615 max_ms=158.882
+lettering_traffic_change median_ms=492.719 min_ms=472.150 max_ms=524.425
+checksum=978060

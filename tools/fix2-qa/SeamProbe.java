@@ -1,0 +1,6 @@
+import dev.jonny.createroads.road.*;import dev.jonny.createroads.math.*;import java.util.*;
+public class SeamProbe {
+ static RoadSpline r(V3 a,double ya,V3 b,double yb){return new RoadSpline(UUID.randomUUID(),UUID.randomUUID(),1,List.of(new RoadControlPoint(a,ya),new RoadControlPoint(b,yb)),RoadSettings.defaults(),List.of());}
+ static RoadJunction j(V3 at,RoadSpline a,double ta,RoadSpline b,double tb){return new RoadJunction(UUID.randomUUID(),at,List.of(new RoadJunction.Attachment(a.id(),0,ta),new RoadJunction.Attachment(b.id(),0,tb)),"ANCHOR",Set.of(),"");}
+ public static void main(String[]args){for(double t: new double[]{.25,.375,.4}){var lo=r(new V3(-63.5,64,.5),270,new V3(64.5,64,.5),270);var hi=r(new V3(.5,72,-63.5),0,new V3(.5,72,64.5),0);var ramp=r(lo.at(0,t),270,hi.at(0,t),0);var roads=Map.of(lo.id(),lo,hi.id(),hi,ramp.id(),ramp);var ps=JunctionMeshBuilder.build(roads,List.of(j(ramp.at(0,0),lo,t,ramp,0),j(ramp.at(0,1),hi,t,ramp,1)),List.of());var path=new RoadPath(ramp);var m=path.at(path.length/2).position();for(double side: new double[]{-4.5,0,4.5}){var q=m.add(path.at(path.length/2).right().mul(side));System.out.println("t="+t+" side="+side+" heights="+ps.stream().map(p->p.height(q.x(),q.z())).toList());}}}
+}

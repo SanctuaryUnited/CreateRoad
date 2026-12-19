@@ -1,0 +1,132 @@
+{
+  "variants": {
+    "aspect=dark,facing=north": {
+      "model": "create_roads:block/traffic_light_dark",
+      "y": 0
+    },
+    "aspect=red,facing=north": {
+      "model": "create_roads:block/traffic_light_red",
+      "y": 0
+    },
+    "aspect=amber,facing=north": {
+      "model": "create_roads:block/traffic_light_amber",
+      "y": 0
+    },
+    "aspect=green,facing=north": {
+      "model": "create_roads:block/traffic_light_green",
+      "y": 0
+    },
+    "aspect=warn_left,facing=north": {
+      "model": "create_roads:block/traffic_light_dark",
+      "y": 0
+    },
+    "aspect=warn_right,facing=north": {
+      "model": "create_roads:block/traffic_light_dark",
+      "y": 0
+    },
+    "aspect=down_left,facing=north": {
+      "model": "create_roads:block/traffic_light_dark",
+      "y": 0
+    },
+    "aspect=down_right,facing=north": {
+      "model": "create_roads:block/traffic_light_dark",
+      "y": 0
+    },
+    "aspect=dark,facing=east": {
+      "model": "create_roads:block/traffic_light_dark",
+      "y": 90
+    },
+    "aspect=red,facing=east": {
+      "model": "create_roads:block/traffic_light_red",
+      "y": 90
+    },
+    "aspect=amber,facing=east": {
+      "model": "create_roads:block/traffic_light_amber",
+      "y": 90
+    },
+    "aspect=green,facing=east": {
+      "model": "create_roads:block/traffic_light_green",
+      "y": 90
+    },
+    "aspect=warn_left,facing=east": {
+      "model": "create_roads:block/traffic_light_dark",
+      "y": 90
+    },
+    "aspect=warn_right,facing=east": {
+      "model": "create_roads:block/traffic_light_dark",
+      "y": 90
+    },
+    "aspect=down_left,facing=east": {
+      "model": "create_roads:block/traffic_light_dark",
+      "y": 90
+    },
+    "aspect=down_right,facing=east": {
+      "model": "create_roads:block/traffic_light_dark",
+      "y": 90
+    },
+    "aspect=dark,facing=south": {
+      "model": "create_roads:block/traffic_light_dark",
+      "y": 180
+    },
+    "aspect=red,facing=south": {
+      "model": "create_roads:block/traffic_light_red",
+      "y": 180
+    },
+    "aspect=amber,facing=south": {
+      "model": "create_roads:block/traffic_light_amber",
+      "y": 180
+    },
+    "aspect=green,facing=south": {
+      "model": "create_roads:block/traffic_light_green",
+      "y": 180
+    },
+    "aspect=warn_left,facing=south": {
+      "model": "create_roads:block/traffic_light_dark",
+      "y": 180
+    },
+    "aspect=warn_right,facing=south": {
+      "model": "create_roads:block/traffic_light_dark",
+      "y": 180
+    },
+    "aspect=down_left,facing=south": {
+      "model": "create_roads:block/traffic_light_dark",
+      "y": 180
+    },
+    "aspect=down_right,facing=south": {
+      "model": "create_roads:block/traffic_light_dark",
+      "y": 180
+    },
+    "aspect=dark,facing=west": {
+      "model": "create_roads:block/traffic_light_dark",
+      "y": 270
+    },
+    "aspect=red,facing=west": {
+      "model": "create_roads:block/traffic_light_red",
+      "y": 270
+    },
+    "aspect=amber,facing=west": {
+      "model": "create_roads:block/traffic_light_amber",
+      "y": 270
+    },
+    "aspect=green,facing=west": {
+      "model": "create_roads:block/traffic_light_green",
+      "y": 270
+    },
+    "aspect=warn_left,facing=west": {
+      "model": "create_roads:block/traffic_light_dark",
+      "y": 270
+    },
+    "aspect=warn_right,facing=west": {
+      "model": "create_roads:block/traffic_light_dark",
+      "y": 270
+    },
+    "aspect=down_left,facing=west": {
+      "model": "create_roads:block/traffic_light_dark",
+      "y": 270
+    },
+    "aspect=down_right,facing=west": {
+      "model": "create_roads:block/traffic_light_dark",
+      "y": 270
+    }
+  }
+}

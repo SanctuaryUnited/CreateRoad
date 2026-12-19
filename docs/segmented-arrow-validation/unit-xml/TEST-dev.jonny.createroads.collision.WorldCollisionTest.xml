@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.collision.WorldCollisionTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-10-26T17:44:40.154Z" hostname="fefa5ce6ba24" time="0.001">
+  <properties/>
+  <testcase name="existingOverlapAllowsLeavingAndDistantDeckIsNotNewCollision()" classname="dev.jonny.createroads.collision.WorldCollisionTest" time="0.001"/>
+  <testcase name="enteringRailIsNewButTouchingItIsNotPenetration()" classname="dev.jonny.createroads.collision.WorldCollisionTest" time="0.0"/>
+  <testcase name="deckEntryIsRejectedAndSeparateSideRemainsOpen()" classname="dev.jonny.createroads.collision.WorldCollisionTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,10 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.jonny.createroads.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "dev.jonny.createroads.mixin.CreateRoadsMixinPlugin",
+  "mixins": ["CreateTrackGraphMixin", "CreateRailwayManagerMixin", "WorldCollisionMixin", "VehiclePlayerCollisionMixin", "MagneticPlayerTravel", "MagneticPlayerPackets", "ServerRoadSupportMixin", "YouerMovementMixin", "ImmersiveVehiclesWorldMixin"],
+  "client": ["client.MagneticCamera", "client.TunnelSoundPhysicsMixin", "client.RaceDaylight"],
+  "injectors": {"defaultRequire": 1}
+}

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.GalleryLayoutTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-10-26T17:23:55.956Z" hostname="fefa5ce6ba24" time="0.01">
+  <properties/>
+  <testcase name="reported1080pScaleFourPreviouslyHidEveryCard()" classname="dev.jonny.createroads.GalleryLayoutTest" time="0.003"/>
+  <testcase name="emptySearchStillHasAValidPagerAndResizeKeepsAllChoicesReachable()" classname="dev.jonny.createroads.GalleryLayoutTest" time="0.0"/>
+  <testcase name="[1] 240" classname="dev.jonny.createroads.GalleryLayoutTest" time="0.001"/>
+  <testcase name="[2] 270" classname="dev.jonny.createroads.GalleryLayoutTest" time="0.0"/>
+  <testcase name="[3] 300" classname="dev.jonny.createroads.GalleryLayoutTest" time="0.001"/>
+  <testcase name="[4] 320" classname="dev.jonny.createroads.GalleryLayoutTest" time="0.0"/>
+  <testcase name="[5] 338" classname="dev.jonny.createroads.GalleryLayoutTest" time="0.001"/>
+  <testcase name="[6] 360" classname="dev.jonny.createroads.GalleryLayoutTest" time="0.0"/>
+  <testcase name="[7] 400" classname="dev.jonny.createroads.GalleryLayoutTest" time="0.0"/>
+  <testcase name="[8] 540" classname="dev.jonny.createroads.GalleryLayoutTest" time="0.0"/>
+  <testcase name="[9] 720" classname="dev.jonny.createroads.GalleryLayoutTest" time="0.0"/>
+  <testcase name="[10] 1080" classname="dev.jonny.createroads.GalleryLayoutTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

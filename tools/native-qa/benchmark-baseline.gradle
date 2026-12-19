@@ -1,0 +1,10 @@
+// Optional classpath comparison. Supply a separately compiled, unchanged baseline checkout.
+allprojects {
+  afterEvaluate {
+    if (providers.gradleProperty('baselineClasses').isPresent()) {
+      tasks.named('meshBenchmark', JavaExec) {
+        classpath = files(providers.gradleProperty('baselineClasses').get()) + classpath
+      }
+    }
+  }
+}

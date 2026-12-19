@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.ConnectionTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-10-19T03:04:53.784Z" hostname="20aa0d488979" time="0.187">
+  <properties/>
+  <testcase name="bothEndsCanConnectAndEachParticipantIsRevisedOnlyOnce()" classname="dev.jonny.createroads.ConnectionTest" time="0.003"/>
+  <testcase name="offsetGraphRoundTripsAndRebuildsItsCollision()" classname="dev.jonny.createroads.ConnectionTest" time="0.098"/>
+  <testcase name="distantAndDifferentElevationConnectionsAreRejected()" classname="dev.jonny.createroads.ConnectionTest" time="0.002"/>
+  <testcase name="newAndMovedPointsSnapButUnchangedLegacyPointsDoNotMove()" classname="dev.jonny.createroads.ConnectionTest" time="0.001"/>
+  <testcase name="staleOrMalformedRequestsCannotPartiallyChangeTheNetwork()" classname="dev.jonny.createroads.ConnectionTest" time="0.001"/>
+  <testcase name="nearbySearchFiltersOverpassesOwnershipAndSelf()" classname="dev.jonny.createroads.ConnectionTest" time="0.002"/>
+  <testcase name="disabledAutomaticConnectionsLeaveNearbyCrossingsSeparate()" classname="dev.jonny.createroads.ConnectionTest" time="0.001"/>
+  <testcase name="gridAnchorConnectsToOffGridCurveWithoutMovingEitherRoad()" classname="dev.jonny.createroads.ConnectionTest" time="0.076"/>
+  <testcase name="freeformConstructionRemainsAvailable()" classname="dev.jonny.createroads.ConnectionTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

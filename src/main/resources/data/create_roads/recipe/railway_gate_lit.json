@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shapeless", "ingredients": [{"item": "minecraft:iron_ingot"}, {"item": "minecraft:red_dye"}, {"item": "minecraft:redstone_torch"}], "result": {"id": "create_roads:railway_gate_lit", "count": 1}}

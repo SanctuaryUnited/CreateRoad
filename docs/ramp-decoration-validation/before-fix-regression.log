@@ -1,0 +1,102 @@
+Picked up JAVA_TOOL_OPTIONS: -javaagent:/workspace/scratch/8c43096b0ca4/lighting-update/toolchain/process-command-agent.jar
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.2.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+Invalid Java installation found at '/usr/lib/jvm/java-17-openjdk-amd64' (Common Linux Locations) auto-detected. It will be re-checked in the next build. This might have performance impact if it keeps failing. Run the 'javaToolchains' task for more details.
+
+> Task :createMinecraftArtifacts
+Picked up JAVA_TOOL_OPTIONS: -javaagent:/workspace/scratch/8c43096b0ca4/lighting-update/toolchain/process-command-agent.jar
+Loaded 131 artifacts from /workspace/scratch/8c43096b0ca4/ramp-decoration-fix/Create-Roads-0.3.0-dev2-Decor-Lighting/build/tmp/createMinecraftArtifacts/nfrt_artifact_manifest.properties
+*** Started working on downloadJson
+ ✓ Completed downloadJson in 0.03s
+*** Started working on downloadServer
+*** Started working on downloadClientMappings
+*** Started working on downloadClient
+ ✓ Completed downloadServer in 0.04s
+ ✓ Completed downloadClient in 0.04s
+ ✓ Completed downloadClientMappings in 0.04s
+*** Started working on mergeMappings
+ ♻ Used cache of mergeMappings in 0.00s
+*** Started working on stripClient
+ ♻ Used cache of stripClient in 0.00s
+*** Started working on extractServer
+ ♻ Used cache of extractServer in 0.00s
+*** Started working on stripServer
+ ♻ Used cache of stripServer in 0.00s
+*** Started working on merge
+ ♻ Used cache of merge in 0.00s
+*** Started working on rename
+ ♻ Used cache of rename in 0.00s
+*** Started working on decompile
+ ♻ Used cache of decompile in 0.00s
+*** Started working on inject
+ ♻ Used cache of inject in 0.00s
+*** Started working on patch
+ ♻ Used cache of patch in 0.00s
+*** Started working on applyNeoforgePatches
+ ♻ Used cache of applyNeoforgePatches in 0.00s
+*** Started working on transformSources
+ ♻ Used cache of transformSources in 0.00s
+*** Started working on recompile
+ ♻ Used cache of recompile in 0.00s
+*** Started working on sourcesWithNeoForge
+ ♻ Used cache of sourcesWithNeoForge in 0.00s
+*** Started working on compiledWithNeoForge
+ ♻ Used cache of compiledWithNeoForge in 0.00s
+*** Started working on sourcesAndCompiledWithNeoForge
+ ♻ Used cache of sourcesAndCompiledWithNeoForge in 0.00s
+Total runtime: 2.04s
+
+
+> Task :compileJava FROM-CACHE
+> Task :generateModMetadata
+> Task :processResources
+> Task :classes
+> Task :compileTestJava
+
+> Task :downloadAssets
+Picked up JAVA_TOOL_OPTIONS: -javaagent:/workspace/scratch/8c43096b0ca4/lighting-update/toolchain/process-command-agent.jar
+Loaded 131 artifacts from /workspace/scratch/8c43096b0ca4/ramp-decoration-fix/Create-Roads-0.3.0-dev2-Decor-Lighting/build/tmp/downloadAssets/nfrt_artifact_manifest.properties
+Downloading asset index 17
+Using Minecraft asset root: /workspace/scratch/8c43096b0ca4/lighting-update/toolchain/gradle-home/caches/neoformruntime/assets
+  ↓ https://piston-meta.mojang.com/v1/packages/15200809663f45954c2c9a33ce88849e61aaaecc/17.json
+
+> Task :writeNeoForgeTestClasspath
+> Task :prepareNeoForgeTestFiles
+> Task :processTestResources NO-SOURCE
+> Task :testClasses
+
+> Task :test
+Picked up JAVA_TOOL_OPTIONS: -javaagent:/workspace/scratch/8c43096b0ca4/lighting-update/toolchain/process-command-agent.jar
+
+RampDecorationTest > aParentPresetMustNotGrowRailsAlongAnUndecoratedRamp() FAILED
+    org.opentest4j.AssertionFailedError at RampDecorationTest.java:37
+
+RampDecorationTest > roadsideBollardsAndStreetlightsSurviveTheUnaffectedSide() FAILED
+    org.opentest4j.AssertionFailedError at RampDecorationTest.java:41
+
+RampDecorationTest > rampKeepsTheOriginalSteelPostsOnTheUnaffectedSide() FAILED
+    org.opentest4j.AssertionFailedError at RampDecorationTest.java:32
+
+4 tests completed, 3 failed
+
+> Task :test FAILED
+
+[Incubating] Problems report is available at: file:///workspace/scratch/8c43096b0ca4/ramp-decoration-fix/Create-Roads-0.3.0-dev2-Decor-Lighting/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':test'.
+> There were failing tests. See the report at: file:///workspace/scratch/8c43096b0ca4/ramp-decoration-fix/Create-Roads-0.3.0-dev2-Decor-Lighting/build/reports/tests/test/index.html
+
+* Try:
+> Run with --scan to generate a Build Scan (powered by Develocity).
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.2.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 25s
+9 actionable tasks: 8 executed, 1 from cache

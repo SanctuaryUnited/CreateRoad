@@ -1,0 +1,47 @@
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  libxfont2 libxkbfile1 libxmuu1 x11-xkb-utils xfonts-base xserver-common
+The following NEW packages will be installed:
+  libxfont2 libxkbfile1 libxmuu1 x11-xkb-utils xauth xfonts-base
+  xserver-common xvfb
+0 upgraded, 8 newly installed, 0 to remove and 88 not upgraded.
+Need to get 7222 kB of archives.
+After this operation, 10.7 MB of additional disk space will be used.
+Err:1 https://snapshot.ubuntu.com/ubuntu/20260828T000000Z noble/main amd64 libxmuu1 amd64 2:1.1.3-3build2
+  503  Service Unavailable [IP: 127.0.0.1 44573]
+Err:2 https://snapshot.ubuntu.com/ubuntu/20260828T000000Z noble/main amd64 xauth amd64 1:1.1.2-1build1
+  503  Service Unavailable [IP: 127.0.0.1 44573]
+Ign:3 https://snapshot.ubuntu.com/ubuntu/20260828T000000Z noble-updates/main amd64 libxfont2 amd64 1:2.0.6-1+deb13u1build0.24.04.2
+Err:4 https://snapshot.ubuntu.com/ubuntu/20260828T000000Z noble/main amd64 libxkbfile1 amd64 1:1.1.0-1build4
+  503  Service Unavailable [IP: 127.0.0.1 44573]
+Err:5 https://snapshot.ubuntu.com/ubuntu/20260828T000000Z noble/main amd64 x11-xkb-utils amd64 7.7+8build2
+  503  Service Unavailable [IP: 127.0.0.1 44573]
+Err:6 https://snapshot.ubuntu.com/ubuntu/20260828T000000Z noble/main amd64 xfonts-base all 1:1.0.5+nmu1
+  503  Service Unavailable [IP: 127.0.0.1 44573]
+Err:7 https://snapshot.ubuntu.com/ubuntu/20260828T000000Z noble-updates/main amd64 xserver-common all 2:21.1.12-1ubuntu1.6
+  503  Service Unavailable [IP: 127.0.0.1 44573]
+Err:8 https://snapshot.ubuntu.com/ubuntu/20260828T000000Z noble-updates/universe amd64 xvfb amd64 2:21.1.12-1ubuntu1.6
+  503  Service Unavailable [IP: 127.0.0.1 44573]
+Err:3 https://snapshot.ubuntu.com/ubuntu/20260828T000000Z noble-updates/main amd64 libxfont2 amd64 1:2.0.6-1+deb13u1build0.24.04.2
+  503  Service Unavailable [IP: 127.0.0.1 44573]
+W: chmod 0700 of directory /var/cache/apt/archives/partial failed - SetupAPTPartialDirectory (1: Operation not permitted)
+W: Problem unlinking the file /var/cache/apt/archives/partial/libxmuu1_2%3a1.1.3-3build2_amd64.deb - PrepareFiles (13: Permission denied)
+W: Problem unlinking the file /var/cache/apt/archives/partial/xauth_1%3a1.1.2-1build1_amd64.deb - PrepareFiles (13: Permission denied)
+W: Problem unlinking the file /var/cache/apt/archives/partial/libxfont2_1%3a2.0.6-1+deb13u1build0.24.04.2_amd64.deb - PrepareFiles (13: Permission denied)
+W: Problem unlinking the file /var/cache/apt/archives/partial/libxkbfile1_1%3a1.1.0-1build4_amd64.deb - PrepareFiles (13: Permission denied)
+W: Problem unlinking the file /var/cache/apt/archives/partial/x11-xkb-utils_7.7+8build2_amd64.deb - PrepareFiles (13: Permission denied)
+W: Problem unlinking the file /var/cache/apt/archives/partial/xfonts-base_1%3a1.0.5+nmu1_all.deb - PrepareFiles (13: Permission denied)
+W: Problem unlinking the file /var/cache/apt/archives/partial/xserver-common_2%3a21.1.12-1ubuntu1.6_all.deb - PrepareFiles (13: Permission denied)
+W: Problem unlinking the file /var/cache/apt/archives/partial/xvfb_2%3a21.1.12-1ubuntu1.6_amd64.deb - PrepareFiles (13: Permission denied)
+W: Problem unlinking the file /var/cache/apt/archives/partial/libxfont2_1%3a2.0.6-1+deb13u1build0.24.04.2_amd64.deb - PrepareFiles (13: Permission denied)
+E: Failed to fetch https://snapshot.ubuntu.com/ubuntu/20260828T000000Z/pool/main/libx/libxmu/libxmuu1_1.1.3-3build2_amd64.deb  503  Service Unavailable [IP: 127.0.0.1 44573]
+E: Failed to fetch https://snapshot.ubuntu.com/ubuntu/20260828T000000Z/pool/main/x/xauth/xauth_1.1.2-1build1_amd64.deb  503  Service Unavailable [IP: 127.0.0.1 44573]
+E: Failed to fetch https://snapshot.ubuntu.com/ubuntu/20260828T000000Z/pool/main/libx/libxfont/libxfont2_2.0.6-1%2bdeb13u1build0.24.04.2_amd64.deb  503  Service Unavailable [IP: 127.0.0.1 44573]
+E: Failed to fetch https://snapshot.ubuntu.com/ubuntu/20260828T000000Z/pool/main/libx/libxkbfile/libxkbfile1_1.1.0-1build4_amd64.deb  503  Service Unavailable [IP: 127.0.0.1 44573]
+E: Failed to fetch https://snapshot.ubuntu.com/ubuntu/20260828T000000Z/pool/main/x/x11-xkb-utils/x11-xkb-utils_7.7%2b8build2_amd64.deb  503  Service Unavailable [IP: 127.0.0.1 44573]
+E: Failed to fetch https://snapshot.ubuntu.com/ubuntu/20260828T000000Z/pool/main/x/xfonts-base/xfonts-base_1.0.5%2bnmu1_all.deb  503  Service Unavailable [IP: 127.0.0.1 44573]
+E: Failed to fetch https://snapshot.ubuntu.com/ubuntu/20260828T000000Z/pool/main/x/xorg-server/xserver-common_21.1.12-1ubuntu1.6_all.deb  503  Service Unavailable [IP: 127.0.0.1 44573]
+E: Failed to fetch https://snapshot.ubuntu.com/ubuntu/20260828T000000Z/pool/universe/x/xorg-server/xvfb_21.1.12-1ubuntu1.6_amd64.deb  503  Service Unavailable [IP: 127.0.0.1 44573]
+E: Unable to fetch some archives, maybe run apt-get update or try with --fix-missing?

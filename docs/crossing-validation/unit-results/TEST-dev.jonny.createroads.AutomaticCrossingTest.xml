@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.AutomaticCrossingTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-10-20T05:09:10.836Z" hostname="f7d13a31c2fa" time="0.073">
+  <properties/>
+  <testcase name="curvedTrackAndMultipleRailwaysShareOneStableModule()" classname="dev.jonny.createroads.AutomaticCrossingTest" time="0.007"/>
+  <testcase name="multipleDecksKeepCrossingsAtOnlyTheRailElevation()" classname="dev.jonny.createroads.AutomaticCrossingTest" time="0.001"/>
+  <testcase name="panelMeshHasRaisedRubberAndRecessedRailChannels()" classname="dev.jonny.createroads.AutomaticCrossingTest" time="0.011"/>
+  <testcase name="overpassesUnderpassesParallelAndNearMissesDoNotGenerate()" classname="dev.jonny.createroads.AutomaticCrossingTest" time="0.001"/>
+  <testcase name="straightAndAngledAtGradeTracksGenerateWithoutChangingRoad()" classname="dev.jonny.createroads.AutomaticCrossingTest" time="0.001"/>
+  <testcase name="farWorldCoordinatesRemainFiniteAndClippedToRoad()" classname="dev.jonny.createroads.AutomaticCrossingTest" time="0.008"/>
+  <testcase name="shallowAngledCrossingsAreNotRestrictedToHeadingSnapIncrements()" classname="dev.jonny.createroads.AutomaticCrossingTest" time="0.0"/>
+  <testcase name="adjacentAndParallelRailSegmentsDoNotDuplicatePanelArea()" classname="dev.jonny.createroads.AutomaticCrossingTest" time="0.01"/>
+  <testcase name="roadOrRailRemovalRemovesOnlyDerivedPanels()" classname="dev.jonny.createroads.AutomaticCrossingTest" time="0.002"/>
+  <testcase name="nativeTrackBoundaryAndMixedDimensionContactsGenerateFinitePanels()" classname="dev.jonny.createroads.AutomaticCrossingTest" time="0.021"/>
+  <testcase name="derivedRefreshDoesNotBlockUserPaintUndoAndExportsExcludeCrossings()" classname="dev.jonny.createroads.AutomaticCrossingTest" time="0.005"/>
+  <testcase name="invalidDataAndOversizeCrossingsAreRejected()" classname="dev.jonny.createroads.AutomaticCrossingTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

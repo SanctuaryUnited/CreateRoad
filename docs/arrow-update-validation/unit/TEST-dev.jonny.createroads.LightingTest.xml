@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.LightingTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-10-19T11:18:00.048Z" hostname="4efd656599b0" time="0.115">
+  <properties/>
+  <testcase name="tunnelCacheIncludesOwnShellButReusesPaintOnlyRevisions()" classname="dev.jonny.createroads.LightingTest" time="0.007"/>
+  <testcase name="invalidLightValuesAreRejected()" classname="dev.jonny.createroads.LightingTest" time="0.001"/>
+  <testcase name="newTypesRoundTripAndDraftRemapsToIndependentRoads()" classname="dev.jonny.createroads.LightingTest" time="0.003"/>
+  <testcase name="tunnelLightsRequireShellAndRespectPartialSpan()" classname="dev.jonny.createroads.LightingTest" time="0.001"/>
+  <testcase name="galleryPreservesIndependentPartialManualSections()" classname="dev.jonny.createroads.LightingTest" time="0.001"/>
+  <testcase name="arrowsToggleIndependentlyAndCancelStateIsIsolated()" classname="dev.jonny.createroads.LightingTest" time="0.001"/>
+  <testcase name="attachmentValidationPreventsForeignAndReservedIdentities()" classname="dev.jonny.createroads.LightingTest" time="0.001"/>
+  <testcase name="everyLightStyleBuildsFiniteDistinctGeometryAndEmission()" classname="dev.jonny.createroads.LightingTest" time="0.003"/>
+  <testcase name="physicalSidesAreIndependentOfTraffic()" classname="dev.jonny.createroads.LightingTest" time="0.0"/>
+  <testcase name="junctionLightSourcesLeaveOpeningsClear()" classname="dev.jonny.createroads.LightingTest" time="0.096"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

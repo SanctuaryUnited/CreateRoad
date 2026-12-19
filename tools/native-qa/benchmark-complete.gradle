@@ -1,0 +1,6 @@
+// Opt-in exact CPU fixture; not a timing assertion or an FPS test.
+allprojects {
+  afterEvaluate {
+    tasks.named('meshBenchmark', JavaExec) { args '--complete-only' }
+  }
+}

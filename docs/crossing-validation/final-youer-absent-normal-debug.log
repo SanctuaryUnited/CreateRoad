@@ -1,0 +1,861 @@
+[16:16:53] [main/INFO] [cpw.mods.modlauncher.Launcher]: ModLauncher running: args [--launchTarget, forgeserver, --fml.neoForgeVersion, 21.1.252, --fml.fmlVersion, 4.0.45, --fml.mcVersion, 1.21.1, --fml.neoFormVersion, 20240808.144430]
+[16:16:53] [main/INFO] [cpw.mods.modlauncher.Launcher]: JVM identified as Azul Systems, Inc. OpenJDK 64-Bit Server VM 21.0.9+10-LTS
+[16:16:53] [main/INFO] [cpw.mods.modlauncher.Launcher]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.9 by Azul Systems, Inc.; OS Linux arch amd64 version 6.18.55
+[16:16:53] [main/DEBUG] [cpw.mods.modlauncher.LaunchServiceHandler]: Found launch services [forgeclient,minecraft,forgedatauserdev,testharness,forgeserverdev,forgeserveruserdev,forgejunitdev,forgeclientdev,forgeclientuserdev,forgeserver,forgejunituserdev,forgedatadev]
+[16:16:53] [main/DEBUG] [cpw.mods.modlauncher.LaunchPluginHandler]: Found launch plugins: [mixin,slf4jfixer,runtime_enum_extender,accesstransformer,runtimedistcleaner]
+[16:16:53] [main/DEBUG] [cpw.mods.modlauncher.TransformationServicesHandler]: Discovering transformation services
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.FMLPaths]: Path GAMEDIR is /workspace/scratch/8c43096b0ca4/crossing-tools/youer-qa/server
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.FMLPaths]: Path MODSDIR is /workspace/scratch/8c43096b0ca4/crossing-tools/youer-qa/server/mods
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.FMLPaths]: Path CONFIGDIR is /workspace/scratch/8c43096b0ca4/crossing-tools/youer-qa/server/config
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.FMLPaths]: Path FMLCONFIG is /workspace/scratch/8c43096b0ca4/crossing-tools/youer-qa/server/config/fml.toml
+[16:16:53] [main/DEBUG] [cpw.mods.modlauncher.TransformationServicesHandler]: Found additional transformation services from discovery services: 
+[16:16:53] [main/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler]: ImmediateWindowProvider not loading because launch target is forgeserver
+[16:16:53] [main/DEBUG] [cpw.mods.modlauncher.TransformationServicesHandler]: Found transformer services : [mixin,fml]
+[16:16:53] [main/DEBUG] [cpw.mods.modlauncher.TransformationServicesHandler]: Transformation services loading
+[16:16:53] [main/DEBUG] [cpw.mods.modlauncher.TransformationServiceDecorator]: Loading service mixin
+[16:16:53] [main/DEBUG] [cpw.mods.modlauncher.TransformationServiceDecorator]: Loaded service mixin
+[16:16:53] [main/DEBUG] [cpw.mods.modlauncher.TransformationServiceDecorator]: Loading service fml
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.FMLLoader]: FML 4.0.45 loading
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.FMLLoader]: FML found ModLauncher version : 11.0.5+main.901c6ea8
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.FMLLoader]: FML found AccessTransformer version : 10.0.1+139da711
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.FMLLoader]: FML found EventBus version : null
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.FMLLoader]: Found Runtime Dist Cleaner
+[16:16:53] [main/DEBUG] [cpw.mods.modlauncher.TransformationServiceDecorator]: Loaded service fml
+[16:16:53] [main/DEBUG] [cpw.mods.modlauncher.TransformationServicesHandler]: Configuring option handling for services
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.FMLServiceProvider]: Received command line version data  : VersionInfo[neoForgeVersion=21.1.252, fmlVersion=4.0.45, mcVersion=1.21.1, neoFormVersion=20240808.144430]
+[16:16:53] [main/DEBUG] [cpw.mods.modlauncher.TransformationServicesHandler]: Transformation services initializing
+[16:16:53] [main/DEBUG] [cpw.mods.modlauncher.TransformationServiceDecorator]: Initializing transformation service mixin
+[16:16:53] [main/DEBUG] [mixin]: MixinService [ModLauncher] was successfully booted in cpw.mods.cl.ModuleClassLoader@73ee04c8
+[16:16:53] [main/INFO] [mixin]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/workspace/scratch/8c43096b0ca4/crossing-tools/youer-qa/server/libraries/net/fabricmc/sponge-mixin/0.15.2+mixin.0.8.7/sponge-mixin-0.15.2+mixin.0.8.7.jar%23139!/ Service=ModLauncher Env=SERVER
+[16:16:53] [main/DEBUG] [mixin]: Initialising Mixin Platform Manager
+[16:16:53] [main/DEBUG] [mixin]: Adding mixin platform agents for container ModLauncher Root Container(ModLauncher:4f56a0a2)
+[16:16:53] [main/DEBUG] [mixin]: Instancing new MixinPlatformAgentMinecraftForge for ModLauncher Root Container(ModLauncher:4f56a0a2)
+[16:16:53] [main/DEBUG] [mixin]: MixinPlatformAgentMinecraftForge rejected container ModLauncher Root Container(ModLauncher:4f56a0a2)
+[16:16:53] [main/DEBUG] [mixin]: Instancing new MixinPlatformAgentDefault for ModLauncher Root Container(ModLauncher:4f56a0a2)
+[16:16:53] [main/DEBUG] [mixin]: MixinPlatformAgentDefault accepted container ModLauncher Root Container(ModLauncher:4f56a0a2)
+[16:16:53] [main/DEBUG] [cpw.mods.modlauncher.TransformationServiceDecorator]: Initialized transformation service mixin
+[16:16:53] [main/DEBUG] [cpw.mods.modlauncher.TransformationServiceDecorator]: Initializing transformation service fml
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.FMLServiceProvider]: Setting up basic FML game directories
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.FMLPaths]: Path GAMEDIR is /workspace/scratch/8c43096b0ca4/crossing-tools/youer-qa/server
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.FMLPaths]: Path MODSDIR is /workspace/scratch/8c43096b0ca4/crossing-tools/youer-qa/server/mods
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.FMLPaths]: Path CONFIGDIR is /workspace/scratch/8c43096b0ca4/crossing-tools/youer-qa/server/config
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.FMLPaths]: Path FMLCONFIG is /workspace/scratch/8c43096b0ca4/crossing-tools/youer-qa/server/config/fml.toml
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.FMLServiceProvider]: Loading configuration
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.FMLServiceProvider]: Preparing launch handler
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.FMLLoader]: Using forgeserver as launch service
+[16:16:53] [main/DEBUG] [cpw.mods.modlauncher.TransformationServiceDecorator]: Initialized transformation service fml
+[16:16:53] [main/DEBUG] [cpw.mods.modlauncher.TransformationServicesHandler]: Transformation services begin scanning
+[16:16:53] [main/DEBUG] [cpw.mods.modlauncher.TransformationServiceDecorator]: Beginning scan trigger - transformation service mixin
+[16:16:53] [main/DEBUG] [cpw.mods.modlauncher.TransformationServiceDecorator]: End scan trigger - transformation service mixin
+[16:16:53] [main/DEBUG] [cpw.mods.modlauncher.TransformationServiceDecorator]: Beginning scan trigger - transformation service fml
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.FMLServiceProvider]: Initiating mod scan
+[16:16:53] [main/DEBUG] [net.neoforged.fml.util.ServiceLoaderUtil]: Found 4 implementations of IModFileCandidateLocator:
+[16:16:53] [main/DEBUG] [net.neoforged.fml.util.ServiceLoaderUtil]: 	    1000 - [built-in] net.neoforged.fml.loading.moddiscovery.locators.ProductionServerProvider from loader-4.0.45.jar
+[16:16:53] [main/DEBUG] [net.neoforged.fml.util.ServiceLoaderUtil]: 	    1000 - [built-in] net.neoforged.fml.loading.moddiscovery.locators.PathBasedLocator from loader-4.0.45.jar
+[16:16:53] [main/DEBUG] [net.neoforged.fml.util.ServiceLoaderUtil]: 	       0 - net.neoforged.fml.loading.moddiscovery.locators.ModsFolderLocator from loader-4.0.45.jar
+[16:16:53] [main/DEBUG] [net.neoforged.fml.util.ServiceLoaderUtil]: 	       0 - net.neoforged.fml.loading.moddiscovery.locators.MavenDirectoryLocator from loader-4.0.45.jar
+[16:16:53] [main/DEBUG] [net.neoforged.fml.util.ServiceLoaderUtil]: Found 2 implementations of IModFileReader:
+[16:16:53] [main/DEBUG] [net.neoforged.fml.util.ServiceLoaderUtil]: 	       0 - net.neoforged.fml.loading.moddiscovery.readers.JarModsDotTomlModFileReader from loader-4.0.45.jar
+[16:16:53] [main/DEBUG] [net.neoforged.fml.util.ServiceLoaderUtil]: 	   -1000 - net.neoforged.fml.loading.moddiscovery.readers.NestedLibraryModReader from loader-4.0.45.jar
+[16:16:53] [main/DEBUG] [net.neoforged.fml.util.ServiceLoaderUtil]: Found 1 implementations of IDependencyLocator:
+[16:16:53] [main/DEBUG] [net.neoforged.fml.util.ServiceLoaderUtil]: 	       0 - net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator from loader-4.0.45.jar
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.moddiscovery.ModFileInfo]: Found valid mod file server-1.21.1-20240808.144430-srg.jar with {minecraft} mods - versions {1.21.1}
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.moddiscovery.ModFileParser]: Considering mod file candidate /workspace/scratch/8c43096b0ca4/crossing-tools/youer-qa/server/libraries/net/neoforged/neoforge/21.1.252/neoforge-21.1.252-universal.jar
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.moddiscovery.ModFileInfo]: Found valid mod file neoforge-21.1.252-universal.jar with {neoforge,youer} mods - versions {21.1.252,1.21.1}
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.moddiscovery.ModFileParser]: Considering mod file candidate /workspace/scratch/8c43096b0ca4/crossing-tools/youer-qa/server/mods/Create-Roads-2.3.1-dev1.jar
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.moddiscovery.ModFileInfo]: Found valid mod file Create-Roads-2.3.1-dev1.jar with {create_roads} mods - versions {2.3.1-dev1}
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.moddiscovery.ModListHandler]: Found mod coordinates from lists: []
+[16:16:53] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator]: Found 4 dependencies adding them to mods collection
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Create: Roads 2.3.1-dev1 (create_roads)
+		Minecraft 1.21.1 (minecraft)
+		NeoForge 21.1.252 (neoforge)
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.moddiscovery.ModFileInfo]: Found valid mod file server-1.21.1-20240808.144430-srg.jar with {minecraft} mods - versions {1.21.1}
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.moddiscovery.ModFile]: Loading mod file /workspace/scratch/8c43096b0ca4/crossing-tools/youer-qa/server/libraries/net/minecraft/server/1.21.1-20240808.144430/server-1.21.1-20240808.144430-srg.jar with languages [LanguageSpec[languageName=minecraft, acceptedVersions=1]]
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.moddiscovery.ModFileParser]: Considering mod file candidate /workspace/scratch/8c43096b0ca4/crossing-tools/youer-qa/server/mods/Create-Roads-2.3.1-dev1.jar
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.moddiscovery.ModFileInfo]: Found valid mod file Create-Roads-2.3.1-dev1.jar with {create_roads} mods - versions {2.3.1-dev1}
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.moddiscovery.ModFile]: Loading mod file /workspace/scratch/8c43096b0ca4/crossing-tools/youer-qa/server/mods/Create-Roads-2.3.1-dev1.jar with languages [LanguageSpec[languageName=javafml, acceptedVersions=[4,)]]
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.moddiscovery.ModFile]: Found mixin config MixinConfig[config=create_roads.mixins.json, requiredMods=[]]
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.moddiscovery.ModFileParser]: Considering mod file candidate /workspace/scratch/8c43096b0ca4/crossing-tools/youer-qa/server/libraries/net/neoforged/neoforge/21.1.252/neoforge-21.1.252-universal.jar
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.moddiscovery.ModFileInfo]: Found valid mod file neoforge-21.1.252-universal.jar with {neoforge,youer} mods - versions {21.1.252,1.21.1}
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.moddiscovery.ModFile]: Loading mod file /workspace/scratch/8c43096b0ca4/crossing-tools/youer-qa/server/libraries/net/neoforged/neoforge/21.1.252/neoforge-21.1.252-universal.jar with languages [LanguageSpec[languageName=javafml, acceptedVersions=[3,]]]
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.moddiscovery.ModFile]: Found mixin config MixinConfig[config=neoforge.mixins.json, requiredMods=[]]
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.moddiscovery.ModFile]: Found mixin config MixinConfig[config=youer.mixins.json, requiredMods=[]]
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.moddiscovery.ModFile]: Loading mod file  with languages []
+[16:16:53] [main/DEBUG] [cpw.mods.modlauncher.TransformationServiceDecorator]: End scan trigger - transformation service fml
+[16:16:53] [main/DEBUG] [net.neoforged.fml.util.ServiceLoaderUtil]: Found 3 implementations of IModLanguageLoader:
+[16:16:53] [main/DEBUG] [net.neoforged.fml.util.ServiceLoaderUtil]: 	net.neoforged.fml.javafmlmod.FMLJavaModLanguageProvider from loader-4.0.45.jar
+[16:16:53] [main/DEBUG] [net.neoforged.fml.util.ServiceLoaderUtil]: 	net.neoforged.fml.lowcodemod.LowCodeModLanguageProvider from loader-4.0.45.jar
+[16:16:53] [main/DEBUG] [net.neoforged.fml.util.ServiceLoaderUtil]: 	net.neoforged.fml.mclanguageprovider.MinecraftModLanguageProvider from loader-4.0.45.jar
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.LanguageProviderLoader]: Found language provider javafml, version 4.0.45
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.LanguageProviderLoader]: Found language provider lowcodefml, version 4.0.45
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.LanguageProviderLoader]: Found language provider minecraft, version 4.0.45
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.ModSorter]: Configured system mods: [minecraft, neoforge]
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.ModSorter]: Found system mod: minecraft
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.ModSorter]: Found system mod: neoforge
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.ModSorter]: Found 2 mod requirements (2 mandatory, 0 optional)
+[16:16:53] [main/DEBUG] [net.neoforged.fml.loading.ModSorter]: Found 0 mod requirements missing (0 mandatory, 0 optional)
+[16:16:54] [main/DEBUG] [mixin]: Adding mixin platform agents for container net.neoforged.fml.loading.mixin.FMLMixinContainerHandle@42714a7
+[16:16:54] [main/DEBUG] [mixin]: Instancing new MixinPlatformAgentMinecraftForge for net.neoforged.fml.loading.mixin.FMLMixinContainerHandle@42714a7
+[16:16:54] [main/DEBUG] [mixin]: MixinPlatformAgentMinecraftForge rejected container net.neoforged.fml.loading.mixin.FMLMixinContainerHandle@42714a7
+[16:16:54] [main/DEBUG] [mixin]: Instancing new MixinPlatformAgentDefault for net.neoforged.fml.loading.mixin.FMLMixinContainerHandle@42714a7
+[16:16:54] [main/DEBUG] [mixin]: MixinPlatformAgentDefault accepted container net.neoforged.fml.loading.mixin.FMLMixinContainerHandle@42714a7
+[16:16:54] [main/DEBUG] [mixin]: Instancing new FMLMixinPlatformAgent for net.neoforged.fml.loading.mixin.FMLMixinContainerHandle@42714a7
+[16:16:54] [main/DEBUG] [mixin]: FMLMixinPlatformAgent accepted container net.neoforged.fml.loading.mixin.FMLMixinContainerHandle@42714a7
+[16:16:54] [main/DEBUG] [cpw.mods.modlauncher.TransformationServicesHandler]: Transformation services loading transformers
+[16:16:54] [main/DEBUG] [cpw.mods.modlauncher.TransformationServiceDecorator]: Initializing transformers for transformation service mixin
+[16:16:54] [main/DEBUG] [cpw.mods.modlauncher.TransformationServiceDecorator]: Initialized transformers for transformation service mixin
+[16:16:54] [main/DEBUG] [cpw.mods.modlauncher.TransformationServiceDecorator]: Initializing transformers for transformation service fml
+[16:16:54] [main/DEBUG] [net.neoforged.fml.loading.FMLServiceProvider]: Loading coremod transformers
+[16:16:54] [main/DEBUG] [net.neoforged.fml.loading.FMLServiceProvider]: Not loading coremod script-engine since no mod requested it
+[16:16:54] [main/DEBUG] [net.neoforged.fml.util.ServiceLoaderUtil]: Found 1 implementations of ICoreMod:
+[16:16:54] [main/DEBUG] [net.neoforged.fml.util.ServiceLoaderUtil]: 	net.neoforged.neoforge.coremods.NeoForgeCoreMod from neoforge-21.1.252-universal.jar > net.neoforged.neoforge-coremods-21.1.252.jar
+[16:16:54] [main/DEBUG] [net.neoforged.fml.loading.FMLServiceProvider]: Adding [Target[className=net.minecraft.world.level.biome.Biome, elementName=, elementDescriptor=, targetType=cpw.mods.modlauncher.api.TargetType@6b9267b]] transformer from core-mod net.neoforged.neoforge.coremods.NeoForgeCoreMod@45e1aa48 in neoforge-21.1.252-universal.jar > net.neoforged.neoforge-coremods-21.1.252.jar
+[16:16:54] [main/DEBUG] [net.neoforged.fml.loading.FMLServiceProvider]: Adding [Target[className=net.minecraft.world.level.levelgen.structure.Structure, elementName=, elementDescriptor=, targetType=cpw.mods.modlauncher.api.TargetType@6b9267b]] transformer from core-mod net.neoforged.neoforge.coremods.NeoForgeCoreMod@45e1aa48 in neoforge-21.1.252-universal.jar > net.neoforged.neoforge-coremods-21.1.252.jar
+[16:16:54] [main/DEBUG] [net.neoforged.fml.loading.FMLServiceProvider]: Adding [Target[className=net.minecraft.world.level.block.FlowerPotBlock, elementName=, elementDescriptor=, targetType=cpw.mods.modlauncher.api.TargetType@6b9267b]] transformer from core-mod net.neoforged.neoforge.coremods.NeoForgeCoreMod@45e1aa48 in neoforge-21.1.252-universal.jar > net.neoforged.neoforge-coremods-21.1.252.jar
+[16:16:54] [main/DEBUG] [net.neoforged.fml.loading.FMLServiceProvider]: Adding [Target[className=net/minecraft/server/commands/RaidCommand, elementName=, elementDescriptor=, targetType=cpw.mods.modlauncher.api.TargetType@6b9267b], Target[className=net/minecraft/world/entity/monster/Evoker$EvokerSummonSpellGoal, elementName=, elementDescriptor=, targetType=cpw.mods.modlauncher.api.TargetType@6b9267b], Target[className=net/minecraft/world/level/levelgen/structure/structures/SwampHutPiece, elementName=, elementDescriptor=, targetType=cpw.mods.modlauncher.api.TargetType@6b9267b], Target[className=net/minecraft/world/entity/ai/village/VillageSiege, elementName=, elementDescriptor=, targetType=cpw.mods.modlauncher.api.TargetType@6b9267b], Target[className=net/minecraft/world/level/levelgen/PatrolSpawner, elementName=, elementDescriptor=, targetType=cpw.mods.modlauncher.api.TargetType@6b9267b], Target[className=net/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplate, elementName=, elementDescriptor=, targetType=cpw.mods.modlauncher.api.TargetType@6b9267b], Target[className=net/minecraft/world/entity/npc/Villager, elementName=, elementDescriptor=, targetType=cpw.mods.modlauncher.api.TargetType@6b9267b], Target[className=net/minecraft/world/level/levelgen/structure/structures/OceanRuinPieces$OceanRuinPiece, elementName=, elementDescriptor=, targetType=cpw.mods.modlauncher.api.TargetType@6b9267b], Target[className=net/minecraft/world/entity/monster/Spider, elementName=, elementDescriptor=, targetType=cpw.mods.modlauncher.api.TargetType@6b9267b], Target[className=net/minecraft/world/entity/EntityType, elementName=, elementDescriptor=, targetType=cpw.mods.modlauncher.api.TargetType@6b9267b], Target[className=net/minecraft/world/entity/monster/Strider, elementName=, elementDescriptor=, targetType=cpw.mods.modlauncher.api.TargetType@6b9267b], Target[className=net/minecraft/world/entity/monster/Zombie, elementName=, elementDescriptor=, targetType=cpw.mods.modlauncher.api.TargetType@6b9267b], Target[className=net/minecraft/world/entity/raid/Raid, elementName=, elementDescriptor=, targetType=cpw.mods.modlauncher.api.TargetType@6b9267b], Target[className=net/minecraft/world/entity/animal/horse/SkeletonTrapGoal, elementName=, elementDescriptor=, targetType=cpw.mods.modlauncher.api.TargetType@6b9267b], Target[className=net/minecraft/world/entity/npc/CatSpawner, elementName=, elementDescriptor=, targetType=cpw.mods.modlauncher.api.TargetType@6b9267b], Target[className=net/minecraft/server/commands/SummonCommand, elementName=, elementDescriptor=, targetType=cpw.mods.modlauncher.api.TargetType@6b9267b], Target[className=net/minecraft/world/level/levelgen/PhantomSpawner, elementName=, elementDescriptor=, targetType=cpw.mods.modlauncher.api.TargetType@6b9267b], Target[className=net/minecraft/world/level/levelgen/structure/structures/WoodlandMansionPieces$WoodlandMansionPiece, elementName=, elementDescriptor=, targetType=cpw.mods.modlauncher.api.TargetType@6b9267b], Target[className=net/minecraft/world/entity/animal/frog/Tadpole, elementName=, elementDescriptor=, targetType=cpw.mods.modlauncher.api.TargetType@6b9267b], Target[className=net/minecraft/world/level/NaturalSpawner, elementName=, elementDescriptor=, targetType=cpw.mods.modlauncher.api.TargetType@6b9267b], Target[className=net/minecraft/world/entity/monster/ZombieVillager, elementName=, elementDescriptor=, targetType=cpw.mods.modlauncher.api.TargetType@6b9267b], Target[className=net/minecraft/world/level/levelgen/structure/structures/OceanMonumentPieces$OceanMonumentPiece, elementName=, elementDescriptor=, targetType=cpw.mods.modlauncher.api.TargetType@6b9267b]] transformer from core-mod net.neoforged.neoforge.coremods.NeoForgeCoreMod@45e1aa48 in neoforge-21.1.252-universal.jar > net.neoforged.neoforge-coremods-21.1.252.jar
+[16:16:54] [main/DEBUG] [cpw.mods.modlauncher.TransformStore]: Adding transformer net.neoforged.neoforge.coremods.ReplaceFieldWithGetterAccess@79316f3a to Target : cpw.mods.modlauncher.api.TargetType@6b9267b {Lnet/minecraft/world/level/biome/Biome;} {} {V}
+[16:16:54] [main/DEBUG] [cpw.mods.modlauncher.TransformStore]: Adding transformer net.neoforged.neoforge.coremods.ReplaceFieldWithGetterAccess@a565cbd to Target : cpw.mods.modlauncher.api.TargetType@6b9267b {Lnet/minecraft/world/level/levelgen/structure/Structure;} {} {V}
+[16:16:54] [main/DEBUG] [cpw.mods.modlauncher.TransformStore]: Adding transformer net.neoforged.neoforge.coremods.ReplaceFieldWithGetterAccess@6fc29daa to Target : cpw.mods.modlauncher.api.TargetType@6b9267b {Lnet/minecraft/world/level/block/FlowerPotBlock;} {} {V}
+[16:16:54] [main/DEBUG] [cpw.mods.modlauncher.TransformStore]: Adding transformer net.neoforged.neoforge.coremods.MethodRedirector@2f66f0d0 to Target : cpw.mods.modlauncher.api.TargetType@6b9267b {Lnet/minecraft/server/commands/RaidCommand;} {} {V}
+[16:16:54] [main/DEBUG] [cpw.mods.modlauncher.TransformStore]: Adding transformer net.neoforged.neoforge.coremods.MethodRedirector@2f66f0d0 to Target : cpw.mods.modlauncher.api.TargetType@6b9267b {Lnet/minecraft/world/entity/monster/Evoker$EvokerSummonSpellGoal;} {} {V}
+[16:16:54] [main/DEBUG] [cpw.mods.modlauncher.TransformStore]: Adding transformer net.neoforged.neoforge.coremods.MethodRedirector@2f66f0d0 to Target : cpw.mods.modlauncher.api.TargetType@6b9267b {Lnet/minecraft/world/level/levelgen/structure/structures/SwampHutPiece;} {} {V}
+[16:16:54] [main/DEBUG] [cpw.mods.modlauncher.TransformStore]: Adding transformer net.neoforged.neoforge.coremods.MethodRedirector@2f66f0d0 to Target : cpw.mods.modlauncher.api.TargetType@6b9267b {Lnet/minecraft/world/entity/ai/village/VillageSiege;} {} {V}
+[16:16:54] [main/DEBUG] [cpw.mods.modlauncher.TransformStore]: Adding transformer net.neoforged.neoforge.coremods.MethodRedirector@2f66f0d0 to Target : cpw.mods.modlauncher.api.TargetType@6b9267b {Lnet/minecraft/world/level/levelgen/PatrolSpawner;} {} {V}
+[16:16:54] [main/DEBUG] [cpw.mods.modlauncher.TransformStore]: Adding transformer net.neoforged.neoforge.coremods.MethodRedirector@2f66f0d0 to Target : cpw.mods.modlauncher.api.TargetType@6b9267b {Lnet/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplate;} {} {V}
+[16:16:54] [main/DEBUG] [cpw.mods.modlauncher.TransformStore]: Adding transformer net.neoforged.neoforge.coremods.MethodRedirector@2f66f0d0 to Target : cpw.mods.modlauncher.api.TargetType@6b9267b {Lnet/minecraft/world/entity/npc/Villager;} {} {V}
+[16:16:54] [main/DEBUG] [cpw.mods.modlauncher.TransformStore]: Adding transformer net.neoforged.neoforge.coremods.MethodRedirector@2f66f0d0 to Target : cpw.mods.modlauncher.api.TargetType@6b9267b {Lnet/minecraft/world/level/levelgen/structure/structures/OceanRuinPieces$OceanRuinPiece;} {} {V}
+[16:16:54] [main/DEBUG] [cpw.mods.modlauncher.TransformStore]: Adding transformer net.neoforged.neoforge.coremods.MethodRedirector@2f66f0d0 to Target : cpw.mods.modlauncher.api.TargetType@6b9267b {Lnet/minecraft/world/entity/monster/Spider;} {} {V}
+[16:16:54] [main/DEBUG] [cpw.mods.modlauncher.TransformStore]: Adding transformer net.neoforged.neoforge.coremods.MethodRedirector@2f66f0d0 to Target : cpw.mods.modlauncher.api.TargetType@6b9267b {Lnet/minecraft/world/entity/EntityType;} {} {V}
+[16:16:54] [main/DEBUG] [cpw.mods.modlauncher.TransformStore]: Adding transformer net.neoforged.neoforge.coremods.MethodRedirector@2f66f0d0 to Target : cpw.mods.modlauncher.api.TargetType@6b9267b {Lnet/minecraft/world/entity/monster/Strider;} {} {V}
+[16:16:54] [main/DEBUG] [cpw.mods.modlauncher.TransformStore]: Adding transformer net.neoforged.neoforge.coremods.MethodRedirector@2f66f0d0 to Target : cpw.mods.modlauncher.api.TargetType@6b9267b {Lnet/minecraft/world/entity/monster/Zombie;} {} {V}
+[16:16:54] [main/DEBUG] [cpw.mods.modlauncher.TransformStore]: Adding transformer net.neoforged.neoforge.coremods.MethodRedirector@2f66f0d0 to Target : cpw.mods.modlauncher.api.TargetType@6b9267b {Lnet/minecraft/world/entity/raid/Raid;} {} {V}
+[16:16:54] [main/DEBUG] [cpw.mods.modlauncher.TransformStore]: Adding transformer net.neoforged.neoforge.coremods.MethodRedirector@2f66f0d0 to Target : cpw.mods.modlauncher.api.TargetType@6b9267b {Lnet/minecraft/world/entity/animal/horse/SkeletonTrapGoal;} {} {V}
+[16:16:54] [main/DEBUG] [cpw.mods.modlauncher.TransformStore]: Adding transformer net.neoforged.neoforge.coremods.MethodRedirector@2f66f0d0 to Target : cpw.mods.modlauncher.api.TargetType@6b9267b {Lnet/minecraft/world/entity/npc/CatSpawner;} {} {V}
+[16:16:54] [main/DEBUG] [cpw.mods.modlauncher.TransformStore]: Adding transformer net.neoforged.neoforge.coremods.MethodRedirector@2f66f0d0 to Target : cpw.mods.modlauncher.api.TargetType@6b9267b {Lnet/minecraft/server/commands/SummonCommand;} {} {V}
+[16:16:54] [main/DEBUG] [cpw.mods.modlauncher.TransformStore]: Adding transformer net.neoforged.neoforge.coremods.MethodRedirector@2f66f0d0 to Target : cpw.mods.modlauncher.api.TargetType@6b9267b {Lnet/minecraft/world/level/levelgen/PhantomSpawner;} {} {V}
+[16:16:54] [main/DEBUG] [cpw.mods.modlauncher.TransformStore]: Adding transformer net.neoforged.neoforge.coremods.MethodRedirector@2f66f0d0 to Target : cpw.mods.modlauncher.api.TargetType@6b9267b {Lnet/minecraft/world/level/levelgen/structure/structures/WoodlandMansionPieces$WoodlandMansionPiece;} {} {V}
+[16:16:54] [main/DEBUG] [cpw.mods.modlauncher.TransformStore]: Adding transformer net.neoforged.neoforge.coremods.MethodRedirector@2f66f0d0 to Target : cpw.mods.modlauncher.api.TargetType@6b9267b {Lnet/minecraft/world/entity/animal/frog/Tadpole;} {} {V}
+[16:16:54] [main/DEBUG] [cpw.mods.modlauncher.TransformStore]: Adding transformer net.neoforged.neoforge.coremods.MethodRedirector@2f66f0d0 to Target : cpw.mods.modlauncher.api.TargetType@6b9267b {Lnet/minecraft/world/level/NaturalSpawner;} {} {V}
+[16:16:54] [main/DEBUG] [cpw.mods.modlauncher.TransformStore]: Adding transformer net.neoforged.neoforge.coremods.MethodRedirector@2f66f0d0 to Target : cpw.mods.modlauncher.api.TargetType@6b9267b {Lnet/minecraft/world/entity/monster/ZombieVillager;} {} {V}
+[16:16:54] [main/DEBUG] [cpw.mods.modlauncher.TransformStore]: Adding transformer net.neoforged.neoforge.coremods.MethodRedirector@2f66f0d0 to Target : cpw.mods.modlauncher.api.TargetType@6b9267b {Lnet/minecraft/world/level/levelgen/structure/structures/OceanMonumentPieces$OceanMonumentPiece;} {} {V}
+[16:16:54] [main/DEBUG] [cpw.mods.modlauncher.TransformationServiceDecorator]: Initialized transformers for transformation service fml
+[16:16:54] [main/DEBUG] [mixin]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:ModLauncher Root Container(ModLauncher:4f56a0a2)]
+[16:16:54] [main/DEBUG] [mixin]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:net.neoforged.fml.loading.mixin.FMLMixinContainerHandle@42714a7]
+[16:16:54] [main/DEBUG] [mixin]: Processing prepare() for PlatformAgent[FMLMixinPlatformAgent:null]
+[16:16:54] [main/DEBUG] [mixin]: Compatibility level JAVA_21 specified by create_roads.mixins.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[16:16:54] [main/INFO] [mixin]: Compatibility level set to JAVA_21
+[16:16:54] [main/DEBUG] [mixin]: Processing launch tasks for PlatformAgent[MixinPlatformAgentDefault:ModLauncher Root Container(ModLauncher:4f56a0a2)]
+[16:16:54] [main/DEBUG] [mixin]: Adding mixin platform agents for container SecureJarResource(mixin_synthetic)
+[16:16:54] [main/DEBUG] [mixin]: Instancing new MixinPlatformAgentMinecraftForge for SecureJarResource(mixin_synthetic)
+[16:16:54] [main/DEBUG] [mixin]: MixinPlatformAgentMinecraftForge rejected container SecureJarResource(mixin_synthetic)
+[16:16:54] [main/DEBUG] [mixin]: Instancing new MixinPlatformAgentDefault for SecureJarResource(mixin_synthetic)
+[16:16:54] [main/DEBUG] [mixin]: MixinPlatformAgentDefault accepted container SecureJarResource(mixin_synthetic)
+[16:16:54] [main/DEBUG] [mixin]: Instancing new FMLMixinPlatformAgent for SecureJarResource(mixin_synthetic)
+[16:16:54] [main/DEBUG] [mixin]: FMLMixinPlatformAgent rejected container SecureJarResource(mixin_synthetic)
+[16:16:54] [main/DEBUG] [mixin]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(mixin_synthetic)]
+[16:16:54] [main/DEBUG] [mixin]: Adding mixin platform agents for container SecureJarResource(minecraft)
+[16:16:54] [main/DEBUG] [mixin]: Instancing new MixinPlatformAgentMinecraftForge for SecureJarResource(minecraft)
+[16:16:54] [main/DEBUG] [mixin]: MixinPlatformAgentMinecraftForge rejected container SecureJarResource(minecraft)
+[16:16:54] [main/DEBUG] [mixin]: Instancing new MixinPlatformAgentDefault for SecureJarResource(minecraft)
+[16:16:54] [main/DEBUG] [mixin]: MixinPlatformAgentDefault accepted container SecureJarResource(minecraft)
+[16:16:54] [main/DEBUG] [mixin]: Instancing new FMLMixinPlatformAgent for SecureJarResource(minecraft)
+[16:16:54] [main/DEBUG] [mixin]: FMLMixinPlatformAgent rejected container SecureJarResource(minecraft)
+[16:16:54] [main/DEBUG] [mixin]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(minecraft)]
+[16:16:54] [main/DEBUG] [mixin]: Adding mixin platform agents for container SecureJarResource(create_roads)
+[16:16:54] [main/DEBUG] [mixin]: Instancing new MixinPlatformAgentMinecraftForge for SecureJarResource(create_roads)
+[16:16:54] [main/DEBUG] [mixin]: MixinPlatformAgentMinecraftForge rejected container SecureJarResource(create_roads)
+[16:16:54] [main/DEBUG] [mixin]: Instancing new MixinPlatformAgentDefault for SecureJarResource(create_roads)
+[16:16:54] [main/DEBUG] [mixin]: MixinPlatformAgentDefault accepted container SecureJarResource(create_roads)
+[16:16:54] [main/DEBUG] [mixin]: Instancing new FMLMixinPlatformAgent for SecureJarResource(create_roads)
+[16:16:54] [main/DEBUG] [mixin]: FMLMixinPlatformAgent rejected container SecureJarResource(create_roads)
+[16:16:54] [main/DEBUG] [mixin]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(create_roads)]
+[16:16:54] [main/DEBUG] [mixin]: Adding mixin platform agents for container SecureJarResource(neoforge)
+[16:16:54] [main/DEBUG] [mixin]: Instancing new MixinPlatformAgentMinecraftForge for SecureJarResource(neoforge)
+[16:16:54] [main/DEBUG] [mixin]: MixinPlatformAgentMinecraftForge rejected container SecureJarResource(neoforge)
+[16:16:54] [main/DEBUG] [mixin]: Instancing new MixinPlatformAgentDefault for SecureJarResource(neoforge)
+[16:16:54] [main/DEBUG] [mixin]: MixinPlatformAgentDefault accepted container SecureJarResource(neoforge)
+[16:16:54] [main/DEBUG] [mixin]: Instancing new FMLMixinPlatformAgent for SecureJarResource(neoforge)
+[16:16:54] [main/DEBUG] [mixin]: FMLMixinPlatformAgent rejected container SecureJarResource(neoforge)
+[16:16:54] [main/DEBUG] [mixin]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(neoforge)]
+[16:16:54] [main/DEBUG] [mixin]: Adding mixin platform agents for container SecureJarResource(mixinextras.neoforge)
+[16:16:54] [main/DEBUG] [mixin]: Instancing new MixinPlatformAgentMinecraftForge for SecureJarResource(mixinextras.neoforge)
+[16:16:54] [main/DEBUG] [mixin]: MixinPlatformAgentMinecraftForge rejected container SecureJarResource(mixinextras.neoforge)
+[16:16:54] [main/DEBUG] [mixin]: Instancing new MixinPlatformAgentDefault for SecureJarResource(mixinextras.neoforge)
+[16:16:54] [main/DEBUG] [mixin]: MixinPlatformAgentDefault accepted container SecureJarResource(mixinextras.neoforge)
+[16:16:54] [main/DEBUG] [mixin]: Instancing new FMLMixinPlatformAgent for SecureJarResource(mixinextras.neoforge)
+[16:16:54] [main/DEBUG] [mixin]: FMLMixinPlatformAgent rejected container SecureJarResource(mixinextras.neoforge)
+[16:16:54] [main/DEBUG] [mixin]: Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(mixinextras.neoforge)]
+[16:16:54] [main/DEBUG] [mixin]: Registering mixin config: mixinextras.init.mixins.json source=SecureJarResource(mixinextras.neoforge)
+[16:16:54] [main/DEBUG] [mixin]: inject() running with 7 agents
+[16:16:54] [main/DEBUG] [mixin]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:ModLauncher Root Container(ModLauncher:4f56a0a2)]
+[16:16:54] [main/DEBUG] [mixin]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:net.neoforged.fml.loading.mixin.FMLMixinContainerHandle@42714a7]
+[16:16:54] [main/DEBUG] [mixin]: Processing inject() for PlatformAgent[FMLMixinPlatformAgent:null]
+[16:16:54] [main/DEBUG] [mixin]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(mixin_synthetic)]
+[16:16:54] [main/DEBUG] [mixin]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(minecraft)]
+[16:16:54] [main/DEBUG] [mixin]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(create_roads)]
+[16:16:54] [main/DEBUG] [mixin]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(neoforge)]
+[16:16:54] [main/DEBUG] [mixin]: Processing inject() for PlatformAgent[MixinPlatformAgentDefault:SecureJarResource(mixinextras.neoforge)]
+[16:16:54] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler]: Launching target 'forgeserver' with arguments []
+[16:16:54] [main/DEBUG] [mixin]: Preparing mixins for MixinEnvironment[DEFAULT]
+[16:16:54] [main/DEBUG] [mixin]: Selecting config create_roads.mixins.json
+[16:16:54] [main/DEBUG] [mixin]: Selecting config neoforge.mixins.json
+[16:16:54] [main/DEBUG] [mixin]: Selecting config youer.mixins.json
+[16:16:54] [main/DEBUG] [mixin]: Selecting config mixinextras.init.mixins.json
+[16:16:54] [main/DEBUG] [MixinExtras|Service]: com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.3) is taking over from null
+[16:16:54] [main/DEBUG] [mixin]: Registering new injector for @Inject with org.spongepowered.asm.mixin.injection.struct.CallbackInjectionInfo
+[16:16:54] [main/DEBUG] [mixin]: Registering new injector for @ModifyArg with org.spongepowered.asm.mixin.injection.struct.ModifyArgInjectionInfo
+[16:16:54] [main/DEBUG] [mixin]: Registering new injector for @ModifyArgs with org.spongepowered.asm.mixin.injection.struct.ModifyArgsInjectionInfo
+[16:16:54] [main/DEBUG] [mixin]: Registering new injector for @Redirect with org.spongepowered.asm.mixin.injection.struct.RedirectInjectionInfo
+[16:16:54] [main/DEBUG] [mixin]: Registering new injector for @ModifyVariable with org.spongepowered.asm.mixin.injection.struct.ModifyVariableInjectionInfo
+[16:16:54] [main/DEBUG] [mixin]: Registering new injector for @ModifyConstant with org.spongepowered.asm.mixin.injection.struct.ModifyConstantInjectionInfo
+[16:16:54] [main/DEBUG] [mixin]: Preparing create_roads.mixins.json (6)
+[16:16:54] [main/DEBUG] [mixin]: Preparing neoforge.mixins.json (3)
+[16:16:54] [main/DEBUG] [mixin]: Preparing youer.mixins.json (2)
+[16:16:54] [main/WARN] [mixin]: Error loading class: com/simibubi/create/content/kinetics/base/BlockBreakingKineticBlockEntity (java.lang.ClassNotFoundException: com.simibubi.create.content.kinetics.base.BlockBreakingKineticBlockEntity)
+[16:16:54] [main/WARN] [mixin]: @Mixin target com.simibubi.create.content.kinetics.base.BlockBreakingKineticBlockEntity was not found youer.mixins.json:compat.create.MixinBlockBreakingKineticBlockEntity from mod neoforge
+[16:16:54] [main/WARN] [mixin]: Error loading class: com/simibubi/create/content/fluids/transfer/GenericItemEmptying (java.lang.ClassNotFoundException: com.simibubi.create.content.fluids.transfer.GenericItemEmptying)
+[16:16:54] [main/WARN] [mixin]: @Mixin target com.simibubi.create.content.fluids.transfer.GenericItemEmptying was not found youer.mixins.json:compat.create.MixinGenericItemEmptying from mod neoforge
+[16:16:54] [main/DEBUG] [mixin]: Preparing mixinextras.init.mixins.json (0)
+[16:16:54] [main/DEBUG] [io.netty.util.internal.logging.InternalLoggerFactory]: Using SLF4J as the default logging framework
+[16:16:54] [main/DEBUG] [io.netty.util.ResourceLeakDetector]: -Dio.netty.leakDetection.level: simple
+[16:16:54] [main/DEBUG] [io.netty.util.ResourceLeakDetector]: -Dio.netty.leakDetection.targetRecords: 4
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: No oshi.properties file found from ClassLoader cpw.mods.modlauncher.TransformingClassLoader@29f85fe1
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: No oshi.properties file found from ClassLoader jdk.internal.loader.ClassLoaders$AppClassLoader@639fee48
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /proc/self/auxv
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /proc/self/auxv
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /proc/stat
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/topology/core_id
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/topology/core_id
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/topology/physical_package_id
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/topology/physical_package_id
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cpu_capacity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cpu_capacity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cache/index2/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cache/index2/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cache/index2/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cache/index2/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cache/index2/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cache/index2/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cache/index2/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cache/index2/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cache/index2/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cache/index2/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cache/index0/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cache/index0/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cache/index0/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cache/index0/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cache/index0/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cache/index0/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cache/index0/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cache/index0/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cache/index0/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cache/index0/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cache/index3/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cache/index3/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cache/index3/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cache/index3/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cache/index3/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cache/index3/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cache/index3/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cache/index3/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cache/index3/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cache/index3/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cache/index1/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cache/index1/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cache/index1/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cache/index1/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cache/index1/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cache/index1/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cache/index1/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cache/index1/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cache/index1/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu0/cache/index1/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/topology/core_id
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/topology/core_id
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/topology/physical_package_id
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/topology/physical_package_id
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cpu_capacity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cpu_capacity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cache/index2/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cache/index2/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cache/index2/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cache/index2/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cache/index2/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cache/index2/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cache/index2/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cache/index2/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cache/index2/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cache/index2/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cache/index0/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cache/index0/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cache/index0/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cache/index0/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cache/index0/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cache/index0/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cache/index0/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cache/index0/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cache/index0/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cache/index0/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cache/index3/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cache/index3/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cache/index3/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cache/index3/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cache/index3/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cache/index3/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cache/index3/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cache/index3/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cache/index3/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cache/index3/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cache/index1/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cache/index1/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cache/index1/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cache/index1/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cache/index1/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cache/index1/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cache/index1/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cache/index1/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cache/index1/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu1/cache/index1/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/topology/core_id
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/topology/core_id
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/topology/physical_package_id
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/topology/physical_package_id
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cpu_capacity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cpu_capacity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cache/index2/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cache/index2/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cache/index2/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cache/index2/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cache/index2/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cache/index2/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cache/index2/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cache/index2/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cache/index2/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cache/index2/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cache/index0/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cache/index0/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cache/index0/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cache/index0/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cache/index0/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cache/index0/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cache/index0/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cache/index0/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cache/index0/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cache/index0/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cache/index3/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cache/index3/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cache/index3/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cache/index3/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cache/index3/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cache/index3/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cache/index3/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cache/index3/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cache/index3/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cache/index3/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cache/index1/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cache/index1/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cache/index1/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cache/index1/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cache/index1/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cache/index1/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cache/index1/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cache/index1/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cache/index1/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu2/cache/index1/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/topology/core_id
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/topology/core_id
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/topology/physical_package_id
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/topology/physical_package_id
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cpu_capacity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cpu_capacity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cache/index2/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cache/index2/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cache/index2/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cache/index2/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cache/index2/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cache/index2/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cache/index2/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cache/index2/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cache/index2/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cache/index2/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cache/index0/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cache/index0/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cache/index0/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cache/index0/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cache/index0/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cache/index0/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cache/index0/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cache/index0/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cache/index0/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cache/index0/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cache/index3/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cache/index3/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cache/index3/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cache/index3/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cache/index3/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cache/index3/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cache/index3/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cache/index3/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cache/index3/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cache/index3/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cache/index1/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cache/index1/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cache/index1/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cache/index1/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cache/index1/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cache/index1/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cache/index1/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cache/index1/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cache/index1/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu3/cache/index1/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/topology/core_id
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/topology/core_id
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/topology/physical_package_id
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/topology/physical_package_id
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cpu_capacity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cpu_capacity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cache/index2/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cache/index2/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cache/index2/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cache/index2/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cache/index2/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cache/index2/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cache/index2/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cache/index2/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cache/index2/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cache/index2/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cache/index0/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cache/index0/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cache/index0/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cache/index0/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cache/index0/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cache/index0/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cache/index0/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cache/index0/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cache/index0/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cache/index0/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cache/index3/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cache/index3/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cache/index3/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cache/index3/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cache/index3/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cache/index3/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cache/index3/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cache/index3/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cache/index3/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cache/index3/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cache/index1/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cache/index1/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cache/index1/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cache/index1/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cache/index1/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cache/index1/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cache/index1/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cache/index1/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cache/index1/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu4/cache/index1/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/topology/core_id
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/topology/core_id
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/topology/physical_package_id
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/topology/physical_package_id
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cpu_capacity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cpu_capacity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cache/index2/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cache/index2/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cache/index2/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cache/index2/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cache/index2/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cache/index2/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cache/index2/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cache/index2/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cache/index2/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cache/index2/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cache/index0/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cache/index0/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cache/index0/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cache/index0/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cache/index0/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cache/index0/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cache/index0/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cache/index0/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cache/index0/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cache/index0/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cache/index3/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cache/index3/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cache/index3/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cache/index3/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cache/index3/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cache/index3/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cache/index3/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cache/index3/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cache/index3/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cache/index3/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cache/index1/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cache/index1/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cache/index1/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cache/index1/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cache/index1/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cache/index1/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cache/index1/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cache/index1/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cache/index1/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu5/cache/index1/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/topology/core_id
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/topology/core_id
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/topology/physical_package_id
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/topology/physical_package_id
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cpu_capacity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cpu_capacity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cache/index2/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cache/index2/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cache/index2/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cache/index2/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cache/index2/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cache/index2/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cache/index2/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cache/index2/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cache/index2/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cache/index2/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cache/index0/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cache/index0/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cache/index0/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cache/index0/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cache/index0/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cache/index0/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cache/index0/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cache/index0/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cache/index0/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cache/index0/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cache/index3/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cache/index3/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cache/index3/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cache/index3/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cache/index3/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cache/index3/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cache/index3/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cache/index3/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cache/index3/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cache/index3/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cache/index1/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cache/index1/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cache/index1/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cache/index1/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cache/index1/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cache/index1/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cache/index1/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cache/index1/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cache/index1/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu6/cache/index1/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/topology/core_id
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/topology/core_id
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/topology/physical_package_id
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/topology/physical_package_id
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cpu_capacity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cpu_capacity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cache/index2/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cache/index2/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cache/index2/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cache/index2/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cache/index2/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cache/index2/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cache/index2/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cache/index2/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cache/index2/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cache/index2/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cache/index0/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cache/index0/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cache/index0/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cache/index0/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cache/index0/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cache/index0/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cache/index0/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cache/index0/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cache/index0/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cache/index0/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cache/index3/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cache/index3/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cache/index3/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cache/index3/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cache/index3/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cache/index3/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cache/index3/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cache/index3/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cache/index3/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cache/index3/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cache/index1/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cache/index1/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cache/index1/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cache/index1/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cache/index1/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cache/index1/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cache/index1/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cache/index1/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cache/index1/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu7/cache/index1/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/topology/core_id
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/topology/core_id
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/topology/physical_package_id
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/topology/physical_package_id
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cpu_capacity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cpu_capacity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cache/index2/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cache/index2/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cache/index2/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cache/index2/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cache/index2/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cache/index2/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cache/index2/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cache/index2/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cache/index2/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cache/index2/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cache/index0/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cache/index0/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cache/index0/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cache/index0/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cache/index0/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cache/index0/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cache/index0/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cache/index0/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cache/index0/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cache/index0/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cache/index3/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cache/index3/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cache/index3/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cache/index3/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cache/index3/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cache/index3/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cache/index3/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cache/index3/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cache/index3/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cache/index3/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cache/index1/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cache/index1/level
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cache/index1/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cache/index1/type
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cache/index1/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cache/index1/ways_of_associativity
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cache/index1/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cache/index1/coherency_line_size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cache/index1/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /sys/devices/system/cpu/cpu8/cache/index1/size
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /proc/cpuinfo
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /proc/self/auxv
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: No oshi.architecture.properties file found from ClassLoader cpw.mods.modlauncher.TransformingClassLoader@29f85fe1
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: No oshi.architecture.properties file found from ClassLoader jdk.internal.loader.ClassLoaders$AppClassLoader@639fee48
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /proc/meminfo
+[16:16:54] [main/DEBUG] [oshi.util.FileUtil]: Reading file /proc/meminfo
+[16:16:54] [main/INFO] [io.papermc.paper.plugin.PluginInitializerManager]: Initializing plugins...
+[16:16:55] [main/INFO] [io.papermc.paper.plugin.PluginInitializerManager]: Initialized 0 plugins
+[16:16:55] [main/INFO] [MixinExtras|Service]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.3).
+[16:16:55] [main/DEBUG] [mixin]: Registering new injector for @SugarWrapper with com.llamalad7.mixinextras.sugar.impl.SugarWrapperInjectionInfo
+[16:16:55] [main/DEBUG] [mixin]: Registering new injector for @FactoryRedirectWrapper with com.llamalad7.mixinextras.wrapper.factory.FactoryRedirectWrapperInjectionInfo
+[16:16:55] [main/DEBUG] [mixin]: Registering new injector for @ExpressionInjectorWrapper with com.llamalad7.mixinextras.expression.impl.wrapper.ExpressionInjectorWrapperInjectionInfo
+[16:16:55] [main/DEBUG] [mixin]: Mixing MappedRegistryAccessor from neoforge.mixins.json into net.minecraft.core.MappedRegistry
+[16:16:55] [main/DEBUG] [mixin]: Mixing WorldCollisionMixin from create_roads.mixins.json into net.minecraft.world.level.CollisionGetter
+[16:16:55] [main/DEBUG] [mixin]: create_roads.mixins.json:WorldCollisionMixin from mod create_roads->@Inject::createRoads$worldCollision(Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/phys/AABB;Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfoReturnable;)V does use it's CallbackInfoReturnable
+[16:16:56] [main/DEBUG] [mixin]: Mixing BlockEntityTypeAccessor from neoforge.mixins.json into net.minecraft.world.level.block.entity.BlockEntityType
+[16:16:57] [main/DEBUG] [io.netty.util.internal.PlatformDependent0]: -Dio.netty.noUnsafe: false
+[16:16:57] [main/DEBUG] [io.netty.util.internal.PlatformDependent0]: Java version: 21
+[16:16:57] [main/DEBUG] [io.netty.util.internal.PlatformDependent0]: sun.misc.Unsafe.theUnsafe: available
+[16:16:57] [main/DEBUG] [io.netty.util.internal.PlatformDependent0]: sun.misc.Unsafe.copyMemory: available
+[16:16:57] [main/DEBUG] [io.netty.util.internal.PlatformDependent0]: sun.misc.Unsafe.storeFence: available
+[16:16:57] [main/DEBUG] [io.netty.util.internal.PlatformDependent0]: java.nio.Buffer.address: available
+[16:16:57] [main/DEBUG] [io.netty.util.internal.PlatformDependent0]: direct buffer constructor: unavailable: Reflective setAccessible(true) disabled
+[16:16:57] [main/DEBUG] [io.netty.util.internal.PlatformDependent0]: java.nio.Bits.unaligned: available, true
+[16:16:57] [main/DEBUG] [io.netty.util.internal.PlatformDependent0]: jdk.internal.misc.Unsafe.allocateUninitializedArray(int): unavailable: class io.netty.util.internal.PlatformDependent0$7 (in module io.netty.common) cannot access class jdk.internal.misc.Unsafe (in module java.base) because module java.base does not export jdk.internal.misc to module io.netty.common
+[16:16:57] [main/DEBUG] [io.netty.util.internal.PlatformDependent0]: java.nio.DirectByteBuffer.<init>(long, {int,long}): unavailable
+[16:16:57] [main/DEBUG] [io.netty.util.internal.PlatformDependent]: sun.misc.Unsafe: available
+[16:16:57] [main/DEBUG] [io.netty.util.internal.PlatformDependent]: maxDirectMemory: 2147483648 bytes (maybe)
+[16:16:57] [main/DEBUG] [io.netty.util.internal.PlatformDependent]: -Dio.netty.tmpdir: /tmp (java.io.tmpdir)
+[16:16:57] [main/DEBUG] [io.netty.util.internal.PlatformDependent]: -Dio.netty.bitMode: 64 (sun.arch.data.model)
+[16:16:57] [main/DEBUG] [io.netty.util.internal.PlatformDependent]: -Dio.netty.maxDirectMemory: -1 bytes
+[16:16:57] [main/DEBUG] [io.netty.util.internal.PlatformDependent]: -Dio.netty.uninitializedArrayAllocationThreshold: -1
+[16:16:57] [main/DEBUG] [io.netty.util.internal.CleanerJava9]: java.nio.ByteBuffer.cleaner(): available
+[16:16:57] [main/DEBUG] [io.netty.util.internal.PlatformDependent]: -Dio.netty.noPreferDirect: false
+[16:16:59] [main/DEBUG] [net.neoforged.fml.ModWorkManager]: Using 9 threads for parallel mod-loading
+[16:16:59] [main/DEBUG] [net.neoforged.fml.javafmlmod.FMLModContainer]: Creating FMLModContainer instance for [dev.jonny.createroads.CreateRoads]
+[16:16:59] [main/DEBUG] [net.neoforged.fml.javafmlmod.FMLModContainer]: Creating FMLModContainer instance for [net.neoforged.neoforge.common.NeoForgeMod]
+[16:16:59] [main/DEBUG] [net.neoforged.fml.javafmlmod.FMLModContainer]: Creating FMLModContainer instance for [com.mohistmc.youer.Youer]
+[16:16:59] [modloading-worker-0/DEBUG] [net.neoforged.neoforge.internal.versions.neoforge.NeoForgeVersion]: Found NeoForge version 21.1.252
+[16:16:59] [modloading-worker-0/DEBUG] [net.neoforged.neoforge.internal.versions.neoforge.NeoForgeVersion]: Found FML version 4.0.45
+[16:16:59] [modloading-worker-0/INFO] [net.neoforged.neoforge.common.NeoForgeMod]: NeoForge mod loading, version 21.1.252, for MC 1.21.1
+[16:16:59] [modloading-worker-0/DEBUG] [net.neoforged.fml.javafmlmod.AutomaticEventSubscriber]: Attempting to inject @EventBusSubscriber classes into the eventbus for create_roads
+[16:16:59] [modloading-worker-0/DEBUG] [net.neoforged.fml.javafmlmod.AutomaticEventSubscriber]: Scanning class dev.jonny.createroads.network.RoadEditQueue for @SubscribeEvent-annotated methods
+[16:16:59] [modloading-worker-0/INFO] [com.mohistmc.youer.Youer]: EventDispatcherRegistry initialized
+[16:16:59] [modloading-worker-0/DEBUG] [net.neoforged.fml.javafmlmod.AutomaticEventSubscriber]: Subscribing @EventBusSubscriber class Ldev/jonny/createroads/network/RoadEditQueue; to the game event bus
+[16:16:59] [modloading-worker-0/DEBUG] [net.neoforged.fml.javafmlmod.AutomaticEventSubscriber]: Scanning class dev.jonny.createroads.module.RoadLightManager for @SubscribeEvent-annotated methods
+[16:16:59] [modloading-worker-0/DEBUG] [net.neoforged.fml.javafmlmod.AutomaticEventSubscriber]: Attempting to inject @EventBusSubscriber classes into the eventbus for youer
+[16:16:59] [modloading-worker-0/DEBUG] [net.neoforged.fml.javafmlmod.AutomaticEventSubscriber]: Subscribing @EventBusSubscriber class Ldev/jonny/createroads/module/RoadLightManager; to the game event bus
+[16:16:59] [modloading-worker-0/DEBUG] [net.neoforged.fml.javafmlmod.AutomaticEventSubscriber]: Scanning class dev.jonny.createroads.crossing.AutomaticCrossings for @SubscribeEvent-annotated methods
+[16:16:59] [modloading-worker-0/DEBUG] [net.neoforged.fml.config.ConfigTracker]: Config file neoforge-client.toml for neoforge tracking
+[16:16:59] [modloading-worker-0/DEBUG] [net.neoforged.fml.config.ConfigTracker]: Config file neoforge-server.toml for neoforge tracking
+[16:16:59] [modloading-worker-0/DEBUG] [net.neoforged.fml.config.ConfigTracker]: Config file neoforge-common.toml for neoforge tracking
+[16:16:59] [modloading-worker-0/DEBUG] [net.neoforged.fml.javafmlmod.AutomaticEventSubscriber]: Subscribing @EventBusSubscriber class Ldev/jonny/createroads/crossing/AutomaticCrossings; to the game event bus
+[16:16:59] [modloading-worker-0/DEBUG] [net.neoforged.fml.javafmlmod.AutomaticEventSubscriber]: Scanning class dev.jonny.createroads.collision.CollisionDiagnostics for @SubscribeEvent-annotated methods
+[16:16:59] [modloading-worker-0/DEBUG] [net.neoforged.fml.javafmlmod.AutomaticEventSubscriber]: Subscribing @EventBusSubscriber class Ldev/jonny/createroads/collision/CollisionDiagnostics; to the game event bus
+[16:16:59] [modloading-worker-0/DEBUG] [net.neoforged.fml.javafmlmod.AutomaticEventSubscriber]: Scanning class dev.jonny.createroads.anchor.RoadVegetation for @SubscribeEvent-annotated methods
+[16:16:59] [modloading-worker-0/DEBUG] [net.neoforged.fml.javafmlmod.AutomaticEventSubscriber]: Subscribing @EventBusSubscriber class Ldev/jonny/createroads/anchor/RoadVegetation; to the game event bus
+[16:16:59] [modloading-worker-0/DEBUG] [net.neoforged.fml.javafmlmod.AutomaticEventSubscriber]: Scanning class dev.jonny.createroads.anchor.AnchorBreaks for @SubscribeEvent-annotated methods
+[16:16:59] [modloading-worker-0/DEBUG] [net.neoforged.fml.javafmlmod.AutomaticEventSubscriber]: Subscribing @EventBusSubscriber class Ldev/jonny/createroads/anchor/AnchorBreaks; to the game event bus
+[16:16:59] [modloading-worker-0/DEBUG] [net.neoforged.fml.javafmlmod.AutomaticEventSubscriber]: Scanning class dev.jonny.createroads.RetiredRoller for @SubscribeEvent-annotated methods
+[16:16:59] [modloading-worker-0/DEBUG] [net.neoforged.fml.javafmlmod.AutomaticEventSubscriber]: Subscribing @EventBusSubscriber class Ldev/jonny/createroads/RetiredRoller; to the game event bus
+[16:16:59] [modloading-worker-0/DEBUG] [net.neoforged.fml.javafmlmod.AutomaticEventSubscriber]: Attempting to inject @EventBusSubscriber classes into the eventbus for neoforge
+[16:16:59] [modloading-worker-0/DEBUG] [net.neoforged.fml.javafmlmod.AutomaticEventSubscriber]: Scanning class net.neoforged.neoforge.network.filters.GenericPacketSplitter for @SubscribeEvent-annotated methods
+[16:16:59] [modloading-worker-0/DEBUG] [io.netty.buffer.AbstractByteBuf]: -Dio.netty.buffer.checkAccessible: true
+[16:16:59] [modloading-worker-0/DEBUG] [io.netty.buffer.AbstractByteBuf]: -Dio.netty.buffer.checkBounds: true
+[16:16:59] [modloading-worker-0/DEBUG] [io.netty.util.ResourceLeakDetectorFactory]: Loaded default ResourceLeakDetector: io.netty.util.ResourceLeakDetector@246d89ed
+[16:16:59] [modloading-worker-0/DEBUG] [io.netty.util.internal.InternalThreadLocalMap]: -Dio.netty.threadLocalMap.stringBuilder.initialSize: 1024
+[16:16:59] [modloading-worker-0/DEBUG] [io.netty.util.internal.InternalThreadLocalMap]: -Dio.netty.threadLocalMap.stringBuilder.maxSize: 4096
+[16:16:59] [modloading-worker-0/DEBUG] [io.netty.buffer.PooledByteBufAllocator]: -Dio.netty.allocator.numHeapArenas: 18
+[16:16:59] [modloading-worker-0/DEBUG] [io.netty.buffer.PooledByteBufAllocator]: -Dio.netty.allocator.numDirectArenas: 18
+[16:16:59] [modloading-worker-0/DEBUG] [io.netty.buffer.PooledByteBufAllocator]: -Dio.netty.allocator.pageSize: 8192
+[16:16:59] [modloading-worker-0/DEBUG] [io.netty.buffer.PooledByteBufAllocator]: -Dio.netty.allocator.maxOrder: 9
+[16:16:59] [modloading-worker-0/DEBUG] [io.netty.buffer.PooledByteBufAllocator]: -Dio.netty.allocator.chunkSize: 4194304
+[16:16:59] [modloading-worker-0/DEBUG] [io.netty.buffer.PooledByteBufAllocator]: -Dio.netty.allocator.smallCacheSize: 256
+[16:16:59] [modloading-worker-0/DEBUG] [io.netty.buffer.PooledByteBufAllocator]: -Dio.netty.allocator.normalCacheSize: 64
+[16:16:59] [modloading-worker-0/DEBUG] [io.netty.buffer.PooledByteBufAllocator]: -Dio.netty.allocator.maxCachedBufferCapacity: 32768
+[16:16:59] [modloading-worker-0/DEBUG] [io.netty.buffer.PooledByteBufAllocator]: -Dio.netty.allocator.cacheTrimInterval: 8192
+[16:16:59] [modloading-worker-0/DEBUG] [io.netty.buffer.PooledByteBufAllocator]: -Dio.netty.allocator.cacheTrimIntervalMillis: 0
+[16:16:59] [modloading-worker-0/DEBUG] [io.netty.buffer.PooledByteBufAllocator]: -Dio.netty.allocator.useCacheForAllThreads: false
+[16:16:59] [modloading-worker-0/DEBUG] [io.netty.buffer.PooledByteBufAllocator]: -Dio.netty.allocator.maxCachedByteBuffersPerChunk: 1023
+[16:16:59] [modloading-worker-0/DEBUG] [io.netty.buffer.ByteBufUtil]: -Dio.netty.allocator.type: pooled
+[16:16:59] [modloading-worker-0/DEBUG] [io.netty.buffer.ByteBufUtil]: -Dio.netty.threadLocalDirectBufferSize: 0
+[16:16:59] [modloading-worker-0/DEBUG] [io.netty.buffer.ByteBufUtil]: -Dio.netty.maxThreadLocalCharBufferSize: 16384
+[16:16:59] [modloading-worker-0/DEBUG] [net.neoforged.fml.javafmlmod.AutomaticEventSubscriber]: Subscribing @EventBusSubscriber class Lnet/neoforged/neoforge/network/filters/GenericPacketSplitter; to the mod event bus of mod neoforge
+[16:16:59] [modloading-worker-0/DEBUG] [net.neoforged.fml.javafmlmod.AutomaticEventSubscriber]: Scanning class net.neoforged.neoforge.network.NetworkInitialization for @SubscribeEvent-annotated methods
+[16:16:59] [modloading-worker-0/DEBUG] [net.neoforged.fml.javafmlmod.AutomaticEventSubscriber]: Subscribing @EventBusSubscriber class Lnet/neoforged/neoforge/network/NetworkInitialization; to the mod event bus of mod neoforge
+[16:16:59] [modloading-worker-0/DEBUG] [net.neoforged.fml.javafmlmod.AutomaticEventSubscriber]: Scanning class net.neoforged.neoforge.network.ConfigurationInitialization for @SubscribeEvent-annotated methods
+[16:16:59] [modloading-worker-0/DEBUG] [net.neoforged.fml.javafmlmod.AutomaticEventSubscriber]: Subscribing @EventBusSubscriber class Lnet/neoforged/neoforge/network/ConfigurationInitialization; to the mod event bus of mod neoforge
+[16:16:59] [modloading-worker-0/DEBUG] [net.neoforged.fml.javafmlmod.AutomaticEventSubscriber]: Scanning class net.neoforged.neoforge.common.MonsterRoomHooks for @SubscribeEvent-annotated methods
+[16:16:59] [modloading-worker-0/DEBUG] [net.neoforged.fml.javafmlmod.AutomaticEventSubscriber]: Subscribing @EventBusSubscriber class Lnet/neoforged/neoforge/common/MonsterRoomHooks; to the game event bus
+[16:16:59] [modloading-worker-0/DEBUG] [net.neoforged.fml.javafmlmod.AutomaticEventSubscriber]: Scanning class net.neoforged.neoforge.common.DeferredSpawnEggItem$CommonHandler for @SubscribeEvent-annotated methods
+[16:16:59] [modloading-worker-0/DEBUG] [net.neoforged.fml.javafmlmod.AutomaticEventSubscriber]: Subscribing @EventBusSubscriber class Lnet/neoforged/neoforge/common/DeferredSpawnEggItem$CommonHandler; to the mod event bus of mod neoforge
+[16:16:59] [modloading-worker-0/DEBUG] [net.neoforged.fml.javafmlmod.AutomaticEventSubscriber]: Scanning class net.neoforged.neoforge.attachment.AttachmentSync for @SubscribeEvent-annotated methods
+[16:16:59] [modloading-worker-0/DEBUG] [net.neoforged.fml.javafmlmod.AutomaticEventSubscriber]: Subscribing @EventBusSubscriber class Lnet/neoforged/neoforge/attachment/AttachmentSync; to the game event bus
+[16:16:59] [modloading-worker-0/DEBUG] [net.neoforged.fml.javafmlmod.AutomaticEventSubscriber]: Scanning class net.neoforged.neoforge.attachment.AttachmentInternals for @SubscribeEvent-annotated methods
+[16:16:59] [modloading-worker-0/DEBUG] [net.neoforged.fml.javafmlmod.AutomaticEventSubscriber]: Subscribing @EventBusSubscriber class Lnet/neoforged/neoforge/attachment/AttachmentInternals; to the game event bus
+[16:16:59] [modloading-sync-worker/DEBUG] [net.neoforged.fml.config.ConfigTracker]: Loading configs type COMMON
+[16:16:59] [modloading-sync-worker/DEBUG] [net.neoforged.neoforge.common.NeoForgeConfig]: Loaded NeoForge config file neoforge-common.toml
+[16:16:59] [modloading-sync-worker/DEBUG] [net.neoforged.fml.config.ConfigTracker]: Loaded TOML config file /workspace/scratch/8c43096b0ca4/crossing-tools/youer-qa/server/config/neoforge-common.toml
+[16:16:59] [modloading-sync-worker/DEBUG] [net.neoforged.fml.config.ConfigTracker]: Watching TOML config file /workspace/scratch/8c43096b0ca4/crossing-tools/youer-qa/server/config/neoforge-common.toml for changes
+[16:16:59] [modloading-sync-worker/DEBUG] [net.neoforged.fml.DeferredWorkQueue]: Dispatching synchronous work for work queue Common setup: 1 jobs
+[16:16:59] [modloading-sync-worker/DEBUG] [net.neoforged.fml.DeferredWorkQueue]: Synchronous work queue completed in 806.4 μs
+[16:16:59] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[16:16:59] [Yggdrasil Key Fetcher/ERROR]: Failed to request yggdrasil public key
+com.mojang.authlib.exceptions.MinecraftClientException: Failed to read from https://api.minecraftservices.com/publickeys due to api.minecraftservices.com
+	at MC-BOOTSTRAP/authlib@6.0.54/com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:108) ~[authlib-6.0.54.jar%23228!/:?]
+	at MC-BOOTSTRAP/authlib@6.0.54/com.mojang.authlib.minecraft.client.MinecraftClient.get(MinecraftClient.java:57) ~[authlib-6.0.54.jar%23228!/:?]
+	at MC-BOOTSTRAP/authlib@6.0.54/com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo.fetch(YggdrasilServicesKeyInfo.java:114) ~[authlib-6.0.54.jar%23228!/:?]
+	at MC-BOOTSTRAP/authlib@6.0.54/com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo$1.run(YggdrasilServicesKeyInfo.java:89) ~[authlib-6.0.54.jar%23228!/:?]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572) ~[?:?]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[?:?]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: java.net.UnknownHostException: api.minecraftservices.com
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:567) ~[?:?]
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327) ~[?:?]
+	at java.base/java.net.Socket.connect(Socket.java:757) ~[?:?]
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(SSLSocketImpl.java:304) ~[?:?]
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:178) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:531) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:636) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(HttpsClient.java:264) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(HttpsClient.java:377) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(AbstractDelegateHttpsURLConnection.java:193) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1305) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1146) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:179) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1708) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1632) ~[?:?]
+	at java.base/java.net.HttpURLConnection.getResponseCode(HttpURLConnection.java:531) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getResponseCode(HttpsURLConnectionImpl.java:307) ~[?:?]
+	at MC-BOOTSTRAP/authlib@6.0.54/com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:84) ~[authlib-6.0.54.jar%23228!/:?]
+	... 9 more
+[16:17:01] [main/INFO]: Loaded 1290 recipes
+[16:17:01] [main/INFO]: Loaded 1399 advancements
+[16:17:01] [main/DEBUG] [net.neoforged.neoforge.common.CommonHooks]: Gathered mod list to write to world save crossings-absent-tests-1792473260
+[16:17:01] [Server thread/INFO]: Starting minecraft server version 1.21.1
+[16:17:01] [Server thread/WARN]: ****************************
+[16:17:01] [Server thread/WARN]: YOU ARE RUNNING THIS SERVER AS AN ADMINISTRATIVE OR ROOT USER. THIS IS NOT ADVISED.
+[16:17:01] [Server thread/WARN]: YOU ARE OPENING YOURSELF UP TO POTENTIAL RISKS WHEN DOING THIS.
+[16:17:01] [Server thread/WARN]: FOR MORE INFORMATION, SEE https://madelinemiller.dev/blog/root-minecraft-server/
+[16:17:01] [Server thread/WARN]: ****************************
+[16:17:01] [Server thread/INFO]: Loading properties
+[16:17:01] [Server thread/INFO]: This server is running Youer version 1.21.1-e3158632 (2026-09-28T08:27:33Z) (Implementing API version 1.21.1-R0.1-SNAPSHOT, NeoForge version 21.1.252)
+[16:17:02] [Server thread/INFO] [Bukkit]: Server Ping Player Sample Count: 12
+[16:17:02] [Server thread/INFO] [Bukkit]: Using 4 threads for Netty based IO
+[16:17:03] [Server thread/WARN] [Pufferfish]: SIMD operations are available for your server, but are not configured!
+[16:17:03] [Server thread/WARN] [Pufferfish]: To enable additional optimizations, add "--add-modules=jdk.incubator.vector" to your startup flags, BEFORE the "-jar".
+[16:17:03] [Server thread/WARN] [Pufferfish]: If you have already added this flag, then SIMD operations are not supported on your JVM or CPU.
+[16:17:03] [Server thread/WARN] [Pufferfish]: Debug: Java: 21.0.9, test run: true
+[16:17:03] [Server thread/INFO]: Default game type: SURVIVAL
+[16:17:03] [Server thread/INFO]: Generating keypair
+[16:17:03] [Server thread/INFO]: Starting Minecraft server on 127.0.0.1:25577
+[16:17:03] [Server thread/DEBUG] [net.neoforged.neoforge.network.DualStackUtils]: Detected IPv4 address: "127.0.0.1"
+[16:17:03] [Server thread/DEBUG] [io.netty.util.internal.NativeLibraryLoader]: -Dio.netty.native.workdir: /tmp (io.netty.tmpdir)
+[16:17:03] [Server thread/DEBUG] [io.netty.util.internal.NativeLibraryLoader]: -Dio.netty.native.deleteLibAfterLoading: true
+[16:17:03] [Server thread/DEBUG] [io.netty.util.internal.NativeLibraryLoader]: -Dio.netty.native.tryPatchShadedId: true
+[16:17:03] [Server thread/DEBUG] [io.netty.util.internal.NativeLibraryLoader]: -Dio.netty.native.detectNativeLibraryDuplicates: true
+[16:17:03] [Server thread/DEBUG] [io.netty.util.internal.NativeLibraryLoader]: Successfully loaded the library /tmp/libnetty_transport_native_epoll_x86_6415959053794010711999.so
+[16:17:03] [Server thread/DEBUG] [io.netty.util.NetUtil]: -Djava.net.preferIPv4Stack: true
+[16:17:03] [Server thread/DEBUG] [io.netty.util.NetUtil]: -Djava.net.preferIPv6Addresses: false
+[16:17:03] [Server thread/DEBUG] [io.netty.util.NetUtilInitializations]: Loopback interface: lo (lo, 0:0:0:0:0:0:0:1%lo)
+[16:17:03] [Server thread/DEBUG] [io.netty.util.NetUtil]: /proc/sys/net/core/somaxconn: 4096
+[16:17:03] [Server thread/DEBUG] [io.netty.channel.MultithreadEventLoopGroup]: -Dio.netty.eventLoopThreads: 4
+[16:17:03] [Server thread/DEBUG] [io.netty.util.concurrent.GlobalEventExecutor]: -Dio.netty.globalEventExecutor.quietPeriodSeconds: 1
+[16:17:03] [Server thread/DEBUG] [io.netty.util.internal.PlatformDependent]: org.jctools-core.MpscChunkedArrayQueue: available
+[16:17:03] [Server thread/INFO]: Using epoll channel type
+[16:17:03] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+[16:17:03] [Server thread/INFO]: Paper: Using OpenSSL 3.x.x (Linux x86_64) cipher from Velocity.
+[16:17:03] [Server thread/DEBUG] [io.netty.channel.DefaultChannelId]: -Dio.netty.processId: 6 (auto-detected)
+[16:17:03] [Server thread/WARN] [io.netty.util.internal.MacAddressUtil]: Failed to find a usable hardware address from the network interfaces; using random bytes: b8:72:e2:7d:d0:ff:75:7c
+[16:17:03] [Server thread/DEBUG] [io.netty.channel.DefaultChannelId]: -Dio.netty.machineId: b8:72:e2:7d:d0:ff:75:7c (auto-detected)
+[16:17:03] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[16:17:03] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[16:17:03] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[16:17:03] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[16:17:03] [Server thread/DEBUG] [net.neoforged.fml.config.ConfigTracker]: Loading configs type SERVER
+[16:17:03] [Server thread/DEBUG] [net.neoforged.neoforge.common.NeoForgeConfig]: Loaded NeoForge config file neoforge-server.toml
+[16:17:03] [Server thread/DEBUG] [net.neoforged.fml.config.ConfigTracker]: Loaded TOML config file /workspace/scratch/8c43096b0ca4/crossing-tools/youer-qa/server/config/neoforge-server.toml
+[16:17:03] [Server thread/DEBUG] [net.neoforged.fml.config.ConfigTracker]: Watching TOML config file /workspace/scratch/8c43096b0ca4/crossing-tools/youer-qa/server/config/neoforge-server.toml for changes
+[16:17:03] [Server thread/INFO]: Preparing level "crossings-absent-tests-1792473260"
+[16:17:04] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[16:17:04] [Server thread/INFO]: Time elapsed: 241 ms
+[16:17:04] [Server thread/INFO]: Done preparing level "crossings-absent-tests-1792473260" (0.622s)
+[16:17:04] [Server thread/DEBUG] [net.neoforged.neoforge.network.DualStackUtils]: Detected IPv4 address: "0.0.0.0"
+[16:17:04] [LanServerPinger #1/WARN]: LanServerPinger: Network is unreachable
+[16:17:04] [Server thread/DEBUG] [net.neoforged.neoforge.server.LanguageHook]: Loaded 5 language files for en
+[16:17:04] [Server thread/INFO] [net.neoforged.neoforge.server.permission.PermissionAPI]: Successfully initialized permission handler neoforge:default_handler
+[16:17:04] [Server thread/INFO] [net.neoforged.neoforge.server.permission.PermissionAPI]: Forwarding neoforge permission[neoforge:default_handler] to bukkit[youer:permission]
+[16:17:04] [Server thread/INFO] [dev.jonny.createroads.CreateRoads]: Create: Roads 2.3.1-dev1: overlay world collision enabled; server=Youer, Youer=1.21.1
+[16:17:04] [Server thread/INFO]: Running delayed init tasks
+[16:17:04] [Server thread/INFO]: Done (9.878s)! For help, type "help"
+[16:17:04] [Server thread/INFO]: Saving the game (this may take a moment!)
+[16:17:04] [Server thread/DEBUG] [net.neoforged.neoforge.common.CommonHooks]: Gathered mod list to write to world save crossings-absent-tests-1792473260/DIM-1
+[16:17:04] [Server thread/DEBUG] [net.neoforged.neoforge.common.CommonHooks]: Gathered mod list to write to world save crossings-absent-tests-1792473260/DIM1
+[16:17:04] [Server thread/DEBUG] [net.neoforged.neoforge.common.CommonHooks]: Gathered mod list to write to world save crossings-absent-tests-1792473260
+[16:17:04] [Server thread/INFO]: ThreadedAnvilChunkStorage (crossings-absent-tests-1792473260): All chunks are saved
+[16:17:04] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[16:17:04] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[16:17:04] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[16:17:04] [Server thread/INFO]: Saved the game
+[16:17:04] [Server thread/INFO]: Stopping the server
+[16:17:04] [Server thread/INFO]: Stopping server
+[16:17:04] [Server thread/INFO]: Saving players
+[16:17:05] [Server thread/INFO]: Saving worlds
+[16:17:05] [Server thread/INFO]: Saving chunks for level 'ServerLevel[crossings-absent-tests-1792473260]'/minecraft:overworld
+[16:17:05] [Server thread/INFO]: Saving chunks for level 'ServerLevel[crossings-absent-tests-1792473260/DIM-1]'/minecraft:the_nether
+[16:17:05] [Server thread/DEBUG] [net.neoforged.neoforge.common.CommonHooks]: Gathered mod list to write to world save crossings-absent-tests-1792473260/DIM-1
+[16:17:05] [Server thread/INFO]: Saving chunks for level 'ServerLevel[crossings-absent-tests-1792473260/DIM1]'/minecraft:the_end
+[16:17:05] [Server thread/DEBUG] [net.neoforged.neoforge.common.CommonHooks]: Gathered mod list to write to world save crossings-absent-tests-1792473260/DIM1
+[16:17:05] [Server thread/DEBUG] [net.neoforged.neoforge.common.CommonHooks]: Gathered mod list to write to world save crossings-absent-tests-1792473260
+[16:17:05] [Server thread/INFO]: ThreadedAnvilChunkStorage (crossings-absent-tests-1792473260): All chunks are saved
+[16:17:05] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[16:17:05] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[16:17:05] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved

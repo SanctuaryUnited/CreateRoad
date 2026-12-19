@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.GeometryTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-10-20T13:07:29.187Z" hostname="d52ed9ab91d2" time="0.009">
+  <properties/>
+  <testcase name="slopeCollisionTracksRenderedSurfaceWithinQuarterBlock()" classname="dev.jonny.createroads.GeometryTest" time="0.001"/>
+  <testcase name="curvedHeadingsRemainSmoothBetweenSnappedPoints()" classname="dev.jonny.createroads.GeometryTest" time="0.0"/>
+  <testcase name="collisionSupportsElevatedFlatRoadAndDoesNotFillSpaceBelow()" classname="dev.jonny.createroads.GeometryTest" time="0.002"/>
+  <testcase name="laneMetadataHasDistinctCentersAndOppositeDirections()" classname="dev.jonny.createroads.GeometryTest" time="0.0"/>
+  <testcase name="worldGridIsConsistentAcrossNegativeCoordinates()" classname="dev.jonny.createroads.GeometryTest" time="0.001"/>
+  <testcase name="yawWrapsAndNeverMovesTheAnchor()" classname="dev.jonny.createroads.GeometryTest" time="0.001"/>
+  <testcase name="malformedSettingsAreRejected()" classname="dev.jonny.createroads.GeometryTest" time="0.0"/>
+  <testcase name="nearestBranchAttachmentDoesNotMutateParent()" classname="dev.jonny.createroads.GeometryTest" time="0.0"/>
+  <testcase name="meshesSpanChunkBoundariesOnceWithExactWidth()" classname="dev.jonny.createroads.GeometryTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

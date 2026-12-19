@@ -1,0 +1,9 @@
+allprojects { afterEvaluate {
+  sourceSets.main.java.srcDir(file('tools/paint-qa/client-src'))
+  neoForge.runs.client {
+    systemProperty 'create_roads.qa.output',file('tools/paint-qa/output').absolutePath
+    systemProperty 'create_roads.qa.pavement','true'
+    if (providers.gradleProperty('qaReopen').isPresent()) systemProperty 'create_roads.qa.reopen','true'
+    programArguments.addAll '--width','1280','--height','800','--username','PavementQA'
+  }
+}}

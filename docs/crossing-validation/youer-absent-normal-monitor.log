@@ -1,0 +1,8 @@
+absent-normal: ready; stopping normally
+absent-normal: exit 0
+[[36;1m16:17:01[39;0m [32;22mINFO[39;0m]: This server is running Youer version 1.21.1-e3158632 (2026-09-28T08:27:33Z) (Implementing API version 1.21.1-R0.1-SNAPSHOT, NeoForge version 21.1.252)
+[[36;1m16:17:04[39;0m [32;22mINFO[39;0m]: Done (9.878s)! For help, type "help"
+[16:17:01] [Server thread/INFO]: This server is running Youer version 1.21.1-e3158632 (2026-09-28T08:27:33Z) (Implementing API version 1.21.1-R0.1-SNAPSHOT, NeoForge version 21.1.252)
+[16:17:04] [Server thread/INFO]: Done (9.878s)! For help, type "help"
+[16:17:01] [Server thread/INFO]: This server is running Youer version 1.21.1-e3158632 (2026-09-28T08:27:33Z) (Implementing API version 1.21.1-R0.1-SNAPSHOT, NeoForge version 21.1.252)
+[16:17:04] [Server thread/INFO]: Done (9.878s)! For help, type "help"

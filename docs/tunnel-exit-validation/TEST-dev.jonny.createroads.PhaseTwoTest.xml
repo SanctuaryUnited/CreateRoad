@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.PhaseTwoTest" tests="18" skipped="0" failures="0" errors="0" timestamp="2026-10-16T22:22:27.635Z" hostname="1b2e616efe3f" time="0.169">
+  <properties/>
+  <testcase name="oldOverpassRailsMigrateOnceToManualSections()" classname="dev.jonny.createroads.PhaseTwoTest" time="0.006"/>
+  <testcase name="dashEndsAreCutAtExactArcLengths()" classname="dev.jonny.createroads.PhaseTwoTest" time="0.001"/>
+  <testcase name="transformsSpacingAndUnicodePersistExactly()" classname="dev.jonny.createroads.PhaseTwoTest" time="0.025"/>
+  <testcase name="japaneseCoverageIncludesKanjiPunctuationAndSupplementaryCharacters()" classname="dev.jonny.createroads.PhaseTwoTest" time="0.001"/>
+  <testcase name="manualDecorationEditsDoNotInvalidateRoadAsphalt()" classname="dev.jonny.createroads.PhaseTwoTest" time="0.009"/>
+  <testcase name="migrationDoesNotDuplicateAnExistingFullSpanSolidBarrier()" classname="dev.jonny.createroads.PhaseTwoTest" time="0.003"/>
+  <testcase name="decorationGapsHaveNoInvisibleCollision()" classname="dev.jonny.createroads.PhaseTwoTest" time="0.0"/>
+  <testcase name="overpassesNeverGenerateRailsAbovePavement()" classname="dev.jonny.createroads.PhaseTwoTest" time="0.001"/>
+  <testcase name="manualModulesLeaveJunctionCenterClear()" classname="dev.jonny.createroads.PhaseTwoTest" time="0.104"/>
+  <testcase name="boundariesRoundTripWithoutMirroring()" classname="dev.jonny.createroads.PhaseTwoTest" time="0.002"/>
+  <testcase name="mixedPatternReversalSwapsTheDashedSide()" classname="dev.jonny.createroads.PhaseTwoTest" time="0.001"/>
+  <testcase name="completeNumbersAndCombinedArrowsAreDistinctStencils()" classname="dev.jonny.createroads.PhaseTwoTest" time="0.004"/>
+  <testcase name="malformedDimensionsAreRejectedBeforeGeometry()" classname="dev.jonny.createroads.PhaseTwoTest" time="0.001"/>
+  <testcase name="outOfRoadStencilsAreInvalidAndDoNotCollapseOntoEndpoint()" classname="dev.jonny.createroads.PhaseTwoTest" time="0.001"/>
+  <testcase name="deletingOneSetDoesNotDeleteOtherBoundaries()" classname="dev.jonny.createroads.PhaseTwoTest" time="0.001"/>
+  <testcase name="oldPaintWithoutBoundariesRetainsAutomaticDefaults()" classname="dev.jonny.createroads.PhaseTwoTest" time="0.0"/>
+  <testcase name="decorationsPersistAsIndependentSectionsAndStyles()" classname="dev.jonny.createroads.PhaseTwoTest" time="0.002"/>
+  <testcase name="paintLayerChangesDoNotChangeTheSurfaceSignature()" classname="dev.jonny.createroads.PhaseTwoTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

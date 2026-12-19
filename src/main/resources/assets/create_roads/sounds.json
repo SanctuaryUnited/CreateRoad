@@ -1,0 +1,65 @@
+{
+  "vehicle.magnet": {
+    "sounds": [
+      "create_roads:vehicle/magnet"
+    ]
+  },
+  "coupe.electric": {
+    "sounds": [
+      "create_roads:coupe/electric"
+    ]
+  },
+  "coupe.v8": {
+    "sounds": [
+      "create_roads:coupe/v8"
+    ]
+  },
+  "coupe.v10": {
+    "sounds": [
+      "create_roads:coupe/v10"
+    ]
+  },
+  "coupe.v12": {
+    "sounds": [
+      "create_roads:coupe/v12"
+    ]
+  },
+  "coupe.motor": {
+    "sounds": [
+      "create_roads:coupe/motor"
+    ]
+  },
+  "coupe.whine": {
+    "sounds": [
+      "create_roads:coupe/whine"
+    ]
+  },
+  "coupe.tires": {
+    "sounds": [
+      "create_roads:coupe/tires"
+    ]
+  },
+  "coupe.radio": {
+    "sounds": [
+      {
+        "name": "create_roads:coupe/radio_silence",
+        "stream": true
+      }
+    ]
+  },
+  "vehicle.semi_diesel": {
+    "sounds": [
+      "create_roads:vehicle/semi_diesel"
+    ]
+  },
+  "vehicle.semi_brake": {
+    "sounds": [
+      "create_roads:vehicle/semi_brake"
+    ]
+  },
+  "vehicle.semi_horn": {
+    "sounds": [
+      "create_roads:vehicle/semi_horn"
+    ]
+  }
+}

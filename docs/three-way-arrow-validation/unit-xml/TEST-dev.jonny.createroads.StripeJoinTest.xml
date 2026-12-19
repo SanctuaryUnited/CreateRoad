@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.StripeJoinTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-10-26T17:52:15.495Z" hostname="fefa5ce6ba24" time="0.978">
+  <properties/>
+  <testcase name="configuredDashesRetainTheirGapsInsteadOfReceivingASolidBridge()" classname="dev.jonny.createroads.StripeJoinTest" time="0.05"/>
+  <testcase name="doubleYellowConnectsAcrossStraightSharedAnchor()" classname="dev.jonny.createroads.StripeJoinTest" time="0.073"/>
+  <testcase name="explicitEdgeAndMedianColorsAndWidthsSurviveTheJoin()" classname="dev.jonny.createroads.StripeJoinTest" time="0.221"/>
+  <testcase name="curvedBankedSlopePreservesStripesAtSharedAnchor()" classname="dev.jonny.createroads.StripeJoinTest" time="0.117"/>
+  <testcase name="reversedSectionKeepsBothYellowStripes()" classname="dev.jonny.createroads.StripeJoinTest" time="0.082"/>
+  <testcase name="cosmeticRefreshReusesDeckAndKeepsTheStripeConnection()" classname="dev.jonny.createroads.StripeJoinTest" time="0.077"/>
+  <testcase name="continuationBesideRealIntersectionDoesNotLoseItsStripesInAClusteredPatch()" classname="dev.jonny.createroads.StripeJoinTest" time="0.347"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

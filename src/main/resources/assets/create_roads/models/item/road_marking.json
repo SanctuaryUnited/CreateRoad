@@ -1,0 +1,50 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "create_roads:block/mark_solid"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1
+      },
+      "model": "create_roads:item/arrow_head"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2
+      },
+      "model": "create_roads:item/arrow_neck"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3
+      },
+      "model": "create_roads:item/arrow_corner"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4
+      },
+      "model": "create_roads:item/arrow_branch_left"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5
+      },
+      "model": "create_roads:item/arrow_branch_right"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6
+      },
+      "model": "create_roads:item/arrow_fork"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7
+      },
+      "model": "create_roads:item/arrow_branch_three"
+    }
+  ]
+}

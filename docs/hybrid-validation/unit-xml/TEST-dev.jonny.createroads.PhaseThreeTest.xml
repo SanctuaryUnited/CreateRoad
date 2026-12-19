@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.PhaseThreeTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-10-26T17:24:04.533Z" hostname="fefa5ce6ba24" time="2.333">
+  <properties/>
+  <testcase name="woodPostsAndSteelRailRemainSeparateMaterials()" classname="dev.jonny.createroads.PhaseThreeTest" time="0.003"/>
+  <testcase name="changingDeckWidthRebuildsItsFixturesButNotUnrelatedLights()" classname="dev.jonny.createroads.PhaseThreeTest" time="0.004"/>
+  <testcase name="splitGapMoveAndResizePreserveUnrelatedSectionData()" classname="dev.jonny.createroads.PhaseThreeTest" time="0.001"/>
+  <testcase name="newSettingsAndTallSupportsRoundTripWithoutChangingLegacyDecks()" classname="dev.jonny.createroads.PhaseThreeTest" time="0.002"/>
+  <testcase name="decorationEditDoesNotInvalidateAsphaltPatches()" classname="dev.jonny.createroads.PhaseThreeTest" time="0.102"/>
+  <testcase name="nearlyCollinearParkingBranchesRemainStableAcrossJunctionOrderings()" classname="dev.jonny.createroads.PhaseThreeTest" time="1.588"/>
+  <testcase name="widenedJunctionHasFiniteWingsAndClearDrivableInterior()" classname="dev.jonny.createroads.PhaseThreeTest" time="0.505"/>
+  <testcase name="expandedDeckHasWalkableWingsWithoutAnExtraAsphaltSurface()" classname="dev.jonny.createroads.PhaseThreeTest" time="0.003"/>
+  <testcase name="routeFollowsActualJunctionsAndPreservesSideWhenRoadDirectionReverses()" classname="dev.jonny.createroads.PhaseThreeTest" time="0.106"/>
+  <testcase name="oneBlockAndTallLightsHaveThreeDistinctStylesAndRealCollision()" classname="dev.jonny.createroads.PhaseThreeTest" time="0.004"/>
+  <testcase name="worldHeightRatherThanTwelveBlocksLimitsLampAndManualPier()" classname="dev.jonny.createroads.PhaseThreeTest" time="0.001"/>
+  <testcase name="lampBasesFitBothNarrowAndWideBridgeDecks()" classname="dev.jonny.createroads.PhaseThreeTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

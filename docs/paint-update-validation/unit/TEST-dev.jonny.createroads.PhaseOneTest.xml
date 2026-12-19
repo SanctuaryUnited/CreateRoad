@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.PhaseOneTest" tests="14" skipped="0" failures="0" errors="0" timestamp="2026-10-19T10:51:02.974Z" hostname="4efd656599b0" time="1.214">
+  <properties/>
+  <testcase name="laneTransitionsHaveCorrectSmoothWidthsAndSurviveSettingsCopies()" classname="dev.jonny.createroads.PhaseOneTest" time="0.001"/>
+  <testcase name="foldedRibbonFallbackKeepsJunctionFootprintValid()" classname="dev.jonny.createroads.PhaseOneTest" time="0.108"/>
+  <testcase name="rampAnglesSurviveCoarserYawGridAndSupportLongerMerges()" classname="dev.jonny.createroads.PhaseOneTest" time="0.0"/>
+  <testcase name="splineSamplingMatchesDirectBezierEvaluation()" classname="dev.jonny.createroads.PhaseOneTest" time="0.0"/>
+  <testcase name="cachedTrafficPatchMatchesFreshBuildAndReusesDeckFaces()" classname="dev.jonny.createroads.PhaseOneTest" time="0.2"/>
+  <testcase name="oneWayVariantsPersistDirectionsForEveryLane()" classname="dev.jonny.createroads.PhaseOneTest" time="0.009"/>
+  <testcase name="indexedHeightsMatchLinearNearestSpanOracleOnBankedCurves()" classname="dev.jonny.createroads.PhaseOneTest" time="0.116"/>
+  <testcase name="legacyRoadsKeepTwoWaySettingsAndSingleLaneDirection()" classname="dev.jonny.createroads.PhaseOneTest" time="0.001"/>
+  <testcase name="sectionOriginsKeepVerticesLocalNearWorldBorder()" classname="dev.jonny.createroads.PhaseOneTest" time="0.002"/>
+  <testcase name="partialTunnelSpanStillOpensAtBranchAwayFromPatchOrigin()" classname="dev.jonny.createroads.PhaseOneTest" time="0.113"/>
+  <testcase name="curvedSlopedRampSeedFollowsParentElevationAndHasAuxiliaryLane()" classname="dev.jonny.createroads.PhaseOneTest" time="0.001"/>
+  <testcase name="transitionCollisionMatchesNarrowAndWideSections()" classname="dev.jonny.createroads.PhaseOneTest" time="0.003"/>
+  <testcase name="straightHighwayDeckAndShouldersHaveNoOverlappingBaseFaces()" classname="dev.jonny.createroads.PhaseOneTest" time="0.016"/>
+  <testcase name="paintAndTrafficChangesReuseStructuralMeshesAtJunctions()" classname="dev.jonny.createroads.PhaseOneTest" time="0.642"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

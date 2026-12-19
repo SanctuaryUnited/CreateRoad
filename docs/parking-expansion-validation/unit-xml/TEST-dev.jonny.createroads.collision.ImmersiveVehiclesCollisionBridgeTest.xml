@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.collision.ImmersiveVehiclesCollisionBridgeTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-10-19T19:46:51.629Z" hostname="52e8ca930a57" time="0.008">
+  <properties/>
+  <testcase name="clampedCorrectionCannotExceedRequestedMotion()" classname="dev.jonny.createroads.collision.ImmersiveVehiclesCollisionBridgeTest" time="0.006"/>
+  <testcase name="deeperNativeBlockContactIsPreserved()" classname="dev.jonny.createroads.collision.ImmersiveVehiclesCollisionBridgeTest" time="0.0"/>
+  <testcase name="undersideContactUsesPositiveCorrection()" classname="dev.jonny.createroads.collision.ImmersiveVehiclesCollisionBridgeTest" time="0.0"/>
+  <testcase name="fallingWheelGetsSignedDepthAndGroundContact()" classname="dev.jonny.createroads.collision.ImmersiveVehiclesCollisionBridgeTest" time="0.001"/>
+  <testcase name="stackedRoadsUseHighestIntersectingDeck()" classname="dev.jonny.createroads.collision.ImmersiveVehiclesCollisionBridgeTest" time="0.0"/>
+  <testcase name="touchingSurfaceAndZeroMotionDoNotInventContacts()" classname="dev.jonny.createroads.collision.ImmersiveVehiclesCollisionBridgeTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

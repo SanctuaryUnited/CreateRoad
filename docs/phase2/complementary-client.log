@@ -1,0 +1,23 @@
+[12:21:00] [Render thread/INFO] [Iris/]: Using shaderpack: ComplementaryReimagined_r5.9.3.zip
+[12:21:09] [Render thread/INFO] [de.jo.cr.CreateRoads/]: Native paint QA stage 1
+[12:21:23] [Render thread/INFO] [de.jo.cr.CreateRoads/]: Native paint QA stage 2
+[12:21:31] [Render thread/INFO] [de.jo.cr.CreateRoads/]: Native paint QA stage 3
+[12:21:32] [Render thread/INFO] [de.jo.cr.CreateRoads/]: Native paint QA stage 4
+[12:21:34] [Render thread/INFO] [de.jo.cr.CreateRoads/]: Native paint QA stage 5
+[12:21:35] [Render thread/INFO] [de.jo.cr.CreateRoads/]: Native paint QA stage 6
+[12:21:35] [CreateRoads-ServerGeometry-1/DEBUG] [de.jo.cr.CreateRoads/]: Prepared PAINT road edit in 3.17225 ms on CreateRoads-ServerGeometry-1
+[12:21:35] [Server thread/DEBUG] [de.jo.cr.CreateRoads/]: Committed road edit in 1.154754 ms
+[12:21:36] [Render thread/INFO] [de.jo.cr.CreateRoads/]: Native paint QA stage 7
+[12:21:38] [Render thread/INFO] [de.jo.cr.CreateRoads/]: Native paint QA stage 8
+[12:21:39] [Render thread/INFO] [de.jo.cr.CreateRoads/]: Native paint QA stage 9
+[12:21:40] [Render thread/INFO] [de.jo.cr.CreateRoads/]: Native paint QA stage 10
+[12:21:40] [CreateRoads-ServerGeometry-1/DEBUG] [de.jo.cr.CreateRoads/]: Prepared PAINT road edit in 0.875492 ms on CreateRoads-ServerGeometry-1
+[12:21:40] [Server thread/DEBUG] [de.jo.cr.CreateRoads/]: Committed road edit in 0.130687 ms
+[12:21:42] [Render thread/INFO] [de.jo.cr.CreateRoads/]: Native paint QA stage 11
+[12:21:43] [Render thread/INFO] [de.jo.cr.CreateRoads/]: Native paint QA stage 12
+[12:21:43] [CreateRoads-ServerGeometry-1/DEBUG] [de.jo.cr.CreateRoads/]: Prepared DECOR road edit in 6.334854 ms on CreateRoads-ServerGeometry-1
+[12:21:43] [Server thread/DEBUG] [de.jo.cr.CreateRoads/]: Committed road edit in 0.215385 ms
+[12:21:44] [Render thread/INFO] [de.jo.cr.CreateRoads/]: Native paint QA stage 13
+[12:21:46] [Render thread/INFO] [de.jo.cr.CreateRoads/]: Native paint QA stage 14
+[12:21:46] [CreateRoads-ServerGeometry-1/DEBUG] [de.jo.cr.CreateRoads/]: Prepared PAINT road edit in 0.642389 ms on CreateRoads-ServerGeometry-1
+[12:21:46] [Server thread/DEBUG] [de.jo.cr.CreateRoads/]: Committed road edit in 0.171309 ms

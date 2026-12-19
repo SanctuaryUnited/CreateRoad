@@ -1,0 +1,40 @@
+Youer ready; starting GameTests
+GameTest summary detected
+Youer exit 0 log /workspace/scratch/8c43096b0ca4/phase3-tools/youer-qa/youer-tests.log
+[[36;1m00:14:31[39;0m [33;1mWARN[39;0m]: [33;1mError loading class: com/simibubi/create/content/kinetics/base/BlockBreakingKineticBlockEntity (java.lang.ClassNotFoundException: com.simibubi.create.content.kinetics.base.BlockBreakingKineticBlockEntity)
+[m[[36;1m00:14:31[39;0m [33;1mWARN[39;0m]: [33;1mError loading class: com/simibubi/create/content/fluids/transfer/GenericItemEmptying (java.lang.ClassNotFoundException: com.simibubi.create.content.fluids.transfer.GenericItemEmptying)
+[[36;1m00:14:36[39;0m [31;1mERROR[39;0m]: [31;1mFailed to request yggdrasil public key
+com.mojang.authlib.exceptions.MinecraftClientException: Failed to read from https://api.minecraftservices.com/publickeys due to api.minecraftservices.com
+Caused by: java.net.UnknownHostException: api.minecraftservices.com
+[[36;1m00:14:37[39;0m [31;1mERROR[39;0m]: [31;1mNo key layers in MapLike[{}]
+[[36;1m00:14:38[39;0m [32;22mINFO[39;0m]: This server is running Youer version 1.21.1-e3158632 (2026-09-28T08:27:33Z) (Implementing API version 1.21.1-R0.1-SNAPSHOT, NeoForge version 21.1.252)
+[[36;1m00:14:41[39;0m [32;22mINFO[39;0m]: Create: Roads 2.3.0-dev1: overlay world collision enabled; server=Youer, Youer=1.21.1
+[[36;1m00:14:41[39;0m [32;22mINFO[39;0m]: Done (9.070s)! For help, type "help"
+[[36;1m00:15:17[39;0m [32;22mINFO[39;0m]: Collision diagnostic for CosmeticQA: Create: Roads 2.3.0-dev1 | server=Youer | Youer=1.21.1 | dimension=minecraft:overworld | roads=1 modules=6 | position=0.50,-54.99,75.50 | overlay body=2 nearby=4 world=4 | noPhysics=false flying=false mode=CREATIVE
+[[36;1m00:15:49[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] GameTest done! 65 tests were run
+[[36;1m00:15:49[39;0m [32;22mINFO[39;0m]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] All required tests passed :)
+[00:14:31] [main/WARN] [mixin]: Error loading class: com/simibubi/create/content/kinetics/base/BlockBreakingKineticBlockEntity (java.lang.ClassNotFoundException: com.simibubi.create.content.kinetics.base.BlockBreakingKineticBlockEntity)
+[00:14:31] [main/WARN] [mixin]: Error loading class: com/simibubi/create/content/fluids/transfer/GenericItemEmptying (java.lang.ClassNotFoundException: com.simibubi.create.content.fluids.transfer.GenericItemEmptying)
+[00:14:36] [Yggdrasil Key Fetcher/ERROR]: Failed to request yggdrasil public key
+com.mojang.authlib.exceptions.MinecraftClientException: Failed to read from https://api.minecraftservices.com/publickeys due to api.minecraftservices.com
+Caused by: java.net.UnknownHostException: api.minecraftservices.com
+[00:14:37] [main/ERROR]: No key layers in MapLike[{}]
+[00:14:38] [Server thread/INFO]: This server is running Youer version 1.21.1-e3158632 (2026-09-28T08:27:33Z) (Implementing API version 1.21.1-R0.1-SNAPSHOT, NeoForge version 21.1.252)
+[00:14:41] [Server thread/INFO] [dev.jonny.createroads.CreateRoads]: Create: Roads 2.3.0-dev1: overlay world collision enabled; server=Youer, Youer=1.21.1
+[00:14:41] [Server thread/INFO]: Done (9.070s)! For help, type "help"
+[00:15:17] [Server thread/INFO] [dev.jonny.createroads.CreateRoads]: Collision diagnostic for CosmeticQA: Create: Roads 2.3.0-dev1 | server=Youer | Youer=1.21.1 | dimension=minecraft:overworld | roads=1 modules=6 | position=0.50,-54.99,75.50 | overlay body=2 nearby=4 world=4 | noPhysics=false flying
+[00:15:49] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] GameTest done! 65 tests were run
+[00:15:49] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] All required tests passed :)
+		Create: Roads 2.3.0-dev1 (create_roads)
+[00:14:31] [main/WARN] [mixin]: Error loading class: com/simibubi/create/content/kinetics/base/BlockBreakingKineticBlockEntity (java.lang.ClassNotFoundException: com.simibubi.create.content.kinetics.base.BlockBreakingKineticBlockEntity)
+[00:14:31] [main/WARN] [mixin]: Error loading class: com/simibubi/create/content/fluids/transfer/GenericItemEmptying (java.lang.ClassNotFoundException: com.simibubi.create.content.fluids.transfer.GenericItemEmptying)
+[00:14:36] [Yggdrasil Key Fetcher/ERROR]: Failed to request yggdrasil public key
+com.mojang.authlib.exceptions.MinecraftClientException: Failed to read from https://api.minecraftservices.com/publickeys due to api.minecraftservices.com
+Caused by: java.net.UnknownHostException: api.minecraftservices.com
+[00:14:37] [main/ERROR]: No key layers in MapLike[{}]
+[00:14:38] [Server thread/INFO]: This server is running Youer version 1.21.1-e3158632 (2026-09-28T08:27:33Z) (Implementing API version 1.21.1-R0.1-SNAPSHOT, NeoForge version 21.1.252)
+[00:14:41] [Server thread/INFO] [dev.jonny.createroads.CreateRoads]: Create: Roads 2.3.0-dev1: overlay world collision enabled; server=Youer, Youer=1.21.1
+[00:14:41] [Server thread/INFO]: Done (9.070s)! For help, type "help"
+[00:15:17] [Server thread/INFO] [dev.jonny.createroads.CreateRoads]: Collision diagnostic for CosmeticQA: Create: Roads 2.3.0-dev1 | server=Youer | Youer=1.21.1 | dimension=minecraft:overworld | roads=1 modules=6 | position=0.50,-54.99,75.50 | overlay body=2 nearby=4 world=4 | noPhysics=false flying
+[00:15:49] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] GameTest done! 65 tests were run
+[00:15:49] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] All required tests passed :)

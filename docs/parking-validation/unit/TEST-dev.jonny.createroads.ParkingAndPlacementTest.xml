@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.ParkingAndPlacementTest" tests="14" skipped="0" failures="0" errors="0" timestamp="2026-10-19T15:27:03.064Z" hostname="50f6201b4ae7" time="0.129">
+  <properties/>
+  <testcase name="verticalNumberFootprintAndClipping()" classname="dev.jonny.createroads.ParkingAndPlacementTest" time="0.068"/>
+  <testcase name="rejectInvalidParkingDimensions()" classname="dev.jonny.createroads.ParkingAndPlacementTest" time="0.003"/>
+  <testcase name="parkingSurvivesCodecAndNetworkSave()" classname="dev.jonny.createroads.ParkingAndPlacementTest" time="0.01"/>
+  <testcase name="verticalNumbersKeepIndividualGlyphCells()" classname="dev.jonny.createroads.ParkingAndPlacementTest" time="0.036"/>
+  <testcase name="parkingHasNoDuplicateAsphaltAndHasPhysicalSurface()" classname="dev.jonny.createroads.ParkingAndPlacementTest" time="0.001"/>
+  <testcase name="intermediateParkingParentHasConnectionRequest()" classname="dev.jonny.createroads.ParkingAndPlacementTest" time="0.0"/>
+  <testcase name="oldPaintDefaultsHorizontalAndClipped()" classname="dev.jonny.createroads.ParkingAndPlacementTest" time="0.001"/>
+  <testcase name="rotatedOversizeAndEndpointPlacementsAreRejected()" classname="dev.jonny.createroads.ParkingAndPlacementTest" time="0.001"/>
+  <testcase name="frontageDeterminesWidthAndBack()" classname="dev.jonny.createroads.ParkingAndPlacementTest" time="0.001"/>
+  <testcase name="paintLayoutAndClippingRoundTrip()" classname="dev.jonny.createroads.ParkingAndPlacementTest" time="0.001"/>
+  <testcase name="japaneseVerticalSupportsGlyphs()" classname="dev.jonny.createroads.ParkingAndPlacementTest" time="0.002"/>
+  <testcase name="arcDistanceSnapModes()" classname="dev.jonny.createroads.ParkingAndPlacementTest" time="0.0"/>
+  <testcase name="automaticAislePortsStableAndSpaced()" classname="dev.jonny.createroads.ParkingAndPlacementTest" time="0.001"/>
+  <testcase name="pickingVerticalTextUsesItsWholeFootprint()" classname="dev.jonny.createroads.ParkingAndPlacementTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

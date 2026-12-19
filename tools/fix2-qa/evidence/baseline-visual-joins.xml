@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.VisualJoinRegressionTest" tests="3" skipped="0" failures="2" errors="0" timestamp="2026-10-19T02:45:07.706Z" hostname="20aa0d488979" time="1.414">
+  <properties/>
+  <testcase name="stackedCrossingConnectedByARampElsewhereKeepsTwoDecks()" classname="dev.jonny.createroads.VisualJoinRegressionTest" time="1.116">
+    <failure message="org.opentest4j.AssertionFailedError: Different-height junctions cannot become one planar patch ==&gt; expected: &lt;2&gt; but was: &lt;1&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: Different-height junctions cannot become one planar patch ==&gt; expected: &lt;2&gt; but was: &lt;1&gt;
+	at app//org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at app//org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at app//org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at app//org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+	at app//org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+	at TRANSFORMER/create_roads@2.0.2-phase1-fix1/dev.jonny.createroads.VisualJoinRegressionTest.stackedCrossingConnectedByARampElsewhereKeepsTwoDecks(VisualJoinRegressionTest.java:41)
+	at java.base@21.0.9/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base@21.0.9/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base@21.0.9/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="acuteForkShoulderDoesNotBecomeAWideBulb()" classname="dev.jonny.createroads.VisualJoinRegressionTest" time="0.217"/>
+  <testcase name="shortBranchDoesNotReceiveATransverseWhiteEndCap()" classname="dev.jonny.createroads.VisualJoinRegressionTest" time="0.078">
+    <failure message="org.opentest4j.AssertionFailedError: An open road end must not receive an automatic white cap ==&gt; expected: &lt;0.0&gt; but was: &lt;0.04800000000000005&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: An open road end must not receive an automatic white cap ==&gt; expected: &lt;0.0&gt; but was: &lt;0.04800000000000005&gt;
+	at app//org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at app//org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at app//org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at app//org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:86)
+	at app//org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1024)
+	at TRANSFORMER/create_roads@2.0.2-phase1-fix1/dev.jonny.createroads.VisualJoinRegressionTest.shortBranchDoesNotReceiveATransverseWhiteEndCap(VisualJoinRegressionTest.java:24)
+	at java.base@21.0.9/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base@21.0.9/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base@21.0.9/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

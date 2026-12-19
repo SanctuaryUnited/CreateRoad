@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.PaintStabilizationTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-10-20T12:18:00.703Z" hostname="d52ed9ab91d2" time="0.024">
+  <properties/>
+  <testcase name="[1] 2, 3, 1, RIGHT" classname="dev.jonny.createroads.PaintStabilizationTest" time="0.015"/>
+  <testcase name="[2] 2, 3, -1, RIGHT" classname="dev.jonny.createroads.PaintStabilizationTest" time="0.001"/>
+  <testcase name="[3] 3, 2, 1, RIGHT" classname="dev.jonny.createroads.PaintStabilizationTest" time="0.0"/>
+  <testcase name="[4] 3, 2, -1, RIGHT" classname="dev.jonny.createroads.PaintStabilizationTest" time="0.0"/>
+  <testcase name="[5] 2, 4, 1, RIGHT" classname="dev.jonny.createroads.PaintStabilizationTest" time="0.001"/>
+  <testcase name="[6] 4, 2, -1, RIGHT" classname="dev.jonny.createroads.PaintStabilizationTest" time="0.0"/>
+  <testcase name="[7] 2, 3, 1, LEFT" classname="dev.jonny.createroads.PaintStabilizationTest" time="0.0"/>
+  <testcase name="[8] 2, 3, -1, LEFT" classname="dev.jonny.createroads.PaintStabilizationTest" time="0.001"/>
+  <testcase name="[9] 3, 2, 1, LEFT" classname="dev.jonny.createroads.PaintStabilizationTest" time="0.0"/>
+  <testcase name="[10] 3, 2, -1, LEFT" classname="dev.jonny.createroads.PaintStabilizationTest" time="0.0"/>
+  <testcase name="[11] 2, 4, -1, LEFT" classname="dev.jonny.createroads.PaintStabilizationTest" time="0.001"/>
+  <testcase name="[12] 4, 2, 1, LEFT" classname="dev.jonny.createroads.PaintStabilizationTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

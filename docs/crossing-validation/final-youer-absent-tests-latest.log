@@ -1,0 +1,270 @@
+[16:14:22] [main/INFO] [cpw.mods.modlauncher.Launcher]: ModLauncher running: args [--launchTarget, forgeserver, --fml.neoForgeVersion, 21.1.252, --fml.fmlVersion, 4.0.45, --fml.mcVersion, 1.21.1, --fml.neoFormVersion, 20240808.144430]
+[16:14:22] [main/INFO] [cpw.mods.modlauncher.Launcher]: JVM identified as Azul Systems, Inc. OpenJDK 64-Bit Server VM 21.0.9+10-LTS
+[16:14:22] [main/INFO] [cpw.mods.modlauncher.Launcher]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.9 by Azul Systems, Inc.; OS Linux arch amd64 version 6.18.55
+[16:14:22] [main/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler]: ImmediateWindowProvider not loading because launch target is forgeserver
+[16:14:22] [main/INFO] [mixin]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/workspace/scratch/8c43096b0ca4/crossing-tools/youer-qa/server/libraries/net/fabricmc/sponge-mixin/0.15.2+mixin.0.8.7/sponge-mixin-0.15.2+mixin.0.8.7.jar%23139!/ Service=ModLauncher Env=SERVER
+[16:14:22] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator]: Found 4 dependencies adding them to mods collection
+[16:14:23] [main/INFO] [mixin]: Compatibility level set to JAVA_21
+[16:14:23] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler]: Launching target 'forgeserver' with arguments []
+[16:14:23] [main/WARN] [mixin]: Error loading class: com/simibubi/create/content/kinetics/base/BlockBreakingKineticBlockEntity (java.lang.ClassNotFoundException: com.simibubi.create.content.kinetics.base.BlockBreakingKineticBlockEntity)
+[16:14:23] [main/WARN] [mixin]: @Mixin target com.simibubi.create.content.kinetics.base.BlockBreakingKineticBlockEntity was not found youer.mixins.json:compat.create.MixinBlockBreakingKineticBlockEntity from mod neoforge
+[16:14:23] [main/WARN] [mixin]: Error loading class: com/simibubi/create/content/fluids/transfer/GenericItemEmptying (java.lang.ClassNotFoundException: com.simibubi.create.content.fluids.transfer.GenericItemEmptying)
+[16:14:23] [main/WARN] [mixin]: @Mixin target com.simibubi.create.content.fluids.transfer.GenericItemEmptying was not found youer.mixins.json:compat.create.MixinGenericItemEmptying from mod neoforge
+[16:14:23] [main/INFO] [io.papermc.paper.plugin.PluginInitializerManager]: Initializing plugins...
+[16:14:24] [main/INFO] [io.papermc.paper.plugin.PluginInitializerManager]: Initialized 0 plugins
+[16:14:24] [main/INFO] [MixinExtras|Service]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.3).
+[16:14:28] [modloading-worker-0/INFO] [net.neoforged.neoforge.common.NeoForgeMod]: NeoForge mod loading, version 21.1.252, for MC 1.21.1
+[16:14:28] [modloading-worker-0/INFO] [com.mohistmc.youer.Youer]: EventDispatcherRegistry initialized
+[16:14:28] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[16:14:28] [Yggdrasil Key Fetcher/ERROR]: Failed to request yggdrasil public key
+com.mojang.authlib.exceptions.MinecraftClientException: Failed to read from https://api.minecraftservices.com/publickeys due to api.minecraftservices.com
+	at MC-BOOTSTRAP/authlib@6.0.54/com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:108) ~[authlib-6.0.54.jar%23228!/:?]
+	at MC-BOOTSTRAP/authlib@6.0.54/com.mojang.authlib.minecraft.client.MinecraftClient.get(MinecraftClient.java:57) ~[authlib-6.0.54.jar%23228!/:?]
+	at MC-BOOTSTRAP/authlib@6.0.54/com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo.fetch(YggdrasilServicesKeyInfo.java:114) ~[authlib-6.0.54.jar%23228!/:?]
+	at MC-BOOTSTRAP/authlib@6.0.54/com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo$1.run(YggdrasilServicesKeyInfo.java:89) ~[authlib-6.0.54.jar%23228!/:?]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572) ~[?:?]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[?:?]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: java.net.UnknownHostException: api.minecraftservices.com
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:567) ~[?:?]
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327) ~[?:?]
+	at java.base/java.net.Socket.connect(Socket.java:757) ~[?:?]
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(SSLSocketImpl.java:304) ~[?:?]
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:178) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:531) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:636) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(HttpsClient.java:264) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(HttpsClient.java:377) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(AbstractDelegateHttpsURLConnection.java:193) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1305) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1146) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:179) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1708) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1632) ~[?:?]
+	at java.base/java.net.HttpURLConnection.getResponseCode(HttpURLConnection.java:531) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getResponseCode(HttpsURLConnectionImpl.java:307) ~[?:?]
+	at MC-BOOTSTRAP/authlib@6.0.54/com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:84) ~[authlib-6.0.54.jar%23228!/:?]
+	... 9 more
+[16:14:28] [main/INFO]: Found new data pack file/bukkit, loading it automatically
+[16:14:29] [main/INFO]: No existing world data, creating new world
+[16:14:29] [main/ERROR]: No key layers in MapLike[{}]
+[16:14:29] [main/INFO]: Loaded 1290 recipes
+[16:14:29] [main/INFO]: Loaded 1399 advancements
+[16:14:30] [Server thread/INFO]: Starting minecraft server version 1.21.1
+[16:14:30] [Server thread/WARN]: ****************************
+[16:14:30] [Server thread/WARN]: YOU ARE RUNNING THIS SERVER AS AN ADMINISTRATIVE OR ROOT USER. THIS IS NOT ADVISED.
+[16:14:30] [Server thread/WARN]: YOU ARE OPENING YOURSELF UP TO POTENTIAL RISKS WHEN DOING THIS.
+[16:14:30] [Server thread/WARN]: FOR MORE INFORMATION, SEE https://madelinemiller.dev/blog/root-minecraft-server/
+[16:14:30] [Server thread/WARN]: ****************************
+[16:14:30] [Server thread/INFO]: Loading properties
+[16:14:30] [Server thread/INFO]: This server is running Youer version 1.21.1-e3158632 (2026-09-28T08:27:33Z) (Implementing API version 1.21.1-R0.1-SNAPSHOT, NeoForge version 21.1.252)
+[16:14:31] [Server thread/INFO] [Bukkit]: Server Ping Player Sample Count: 12
+[16:14:31] [Server thread/INFO] [Bukkit]: Using 4 threads for Netty based IO
+[16:14:32] [Server thread/WARN] [Pufferfish]: SIMD operations are available for your server, but are not configured!
+[16:14:32] [Server thread/WARN] [Pufferfish]: To enable additional optimizations, add "--add-modules=jdk.incubator.vector" to your startup flags, BEFORE the "-jar".
+[16:14:32] [Server thread/WARN] [Pufferfish]: If you have already added this flag, then SIMD operations are not supported on your JVM or CPU.
+[16:14:32] [Server thread/WARN] [Pufferfish]: Debug: Java: 21.0.9, test run: true
+[16:14:32] [Server thread/INFO]: Default game type: SURVIVAL
+[16:14:32] [Server thread/INFO]: Generating keypair
+[16:14:32] [Server thread/INFO]: Starting Minecraft server on 127.0.0.1:25577
+[16:14:32] [Server thread/INFO]: Using epoll channel type
+[16:14:32] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+[16:14:32] [Server thread/INFO]: Paper: Using OpenSSL 3.x.x (Linux x86_64) cipher from Velocity.
+[16:14:32] [Server thread/WARN] [io.netty.util.internal.MacAddressUtil]: Failed to find a usable hardware address from the network interfaces; using random bytes: 50:46:14:bb:c7:7a:05:10
+[16:14:32] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[16:14:32] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[16:14:32] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[16:14:32] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[16:14:32] [Server thread/INFO]: Preparing level "crossings-absent-tests-1792473260"
+[16:14:32] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[16:14:32] [Worker-Main-5/INFO]: Preparing spawn area: 2%
+[16:14:32] [Server thread/INFO]: Time elapsed: 158 ms
+[16:14:32] [Server thread/INFO]: Done preparing level "crossings-absent-tests-1792473260" (0.773s)
+[16:14:32] [LanServerPinger #1/WARN]: LanServerPinger: Network is unreachable
+[16:14:32] [Server thread/INFO] [net.neoforged.neoforge.gametest.GameTestHooks]: Enabled Gametest Namespaces: [create_roads]
+[16:14:32] [Server thread/INFO] [net.neoforged.neoforge.server.permission.PermissionAPI]: Successfully initialized permission handler neoforge:default_handler
+[16:14:32] [Server thread/INFO] [net.neoforged.neoforge.server.permission.PermissionAPI]: Forwarding neoforge permission[neoforge:default_handler] to bukkit[youer:permission]
+[16:14:32] [Server thread/INFO] [dev.jonny.createroads.CreateRoads]: Create: Roads 2.3.1-dev1: overlay world collision enabled; server=Youer, Youer=1.21.1
+[16:14:33] [Server thread/INFO]: Running delayed init tasks
+[16:14:33] [Server thread/INFO]: Done (9.202s)! For help, type "help"
+[16:14:33] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Running 67 tests...
+[16:14:33] [Server thread/INFO]: Running 67 tests...
+[16:14:33] [Server thread/INFO]: Running test batch 'phase3_roller_transaction:0' (1 tests)...
+[16:14:33] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: phase3_roller_transaction:0
+[16:14:33] [Server thread/INFO]: Starting batch: phase3_roller_transaction:0
+[16:14:34] [Server thread/INFO]: Running test batch 'four_tools_anchor_delete:0' (1 tests)...
+[16:14:34] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: four_tools_anchor_delete:0
+[16:14:34] [Server thread/INFO]: Starting batch: four_tools_anchor_delete:0
+[16:14:35] [Server thread/INFO]: Running test batch 'pavement_two_way_taper:0' (1 tests)...
+[16:14:35] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: pavement_two_way_taper:0
+[16:14:35] [Server thread/INFO]: Starting batch: pavement_two_way_taper:0
+[16:14:37] [Server thread/INFO]: Running test batch 'parking_world_collision:0' (1 tests)...
+[16:14:37] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: parking_world_collision:0
+[16:14:37] [Server thread/INFO]: Starting batch: parking_world_collision:0
+[16:14:38] [Server thread/INFO]: Running test batch 'crossing_create_straight:0' (1 tests)...
+[16:14:38] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: crossing_create_straight:0
+[16:14:38] [Server thread/INFO]: Starting batch: crossing_create_straight:0
+[16:14:39] [Server thread/INFO]: Running test batch 'roads_async_rollercommitsindependentmarkingsandjapanesetext:0' (1 tests)...
+[16:14:39] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: roads_async_rollercommitsindependentmarkingsandjapanesetext:0
+[16:14:39] [Server thread/INFO]: Starting batch: roads_async_rollercommitsindependentmarkingsandjapanesetext:0
+[16:14:40] [Server thread/INFO]: Running test batch 'anchor_junction_markings:0' (1 tests)...
+[16:14:40] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: anchor_junction_markings:0
+[16:14:40] [Server thread/INFO]: Starting batch: anchor_junction_markings:0
+[16:14:42] [Server thread/INFO]: Running test batch 'roads_async_attachmentgallerylightscommit:0' (1 tests)...
+[16:14:42] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: roads_async_attachmentgallerylightscommit:0
+[16:14:42] [Server thread/INFO]: Starting batch: roads_async_attachmentgallerylightscommit:0
+[16:14:43] [Server thread/INFO]: Running test batch 'parking_expanded_cancel:0' (1 tests)...
+[16:14:43] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: parking_expanded_cancel:0
+[16:14:43] [Server thread/INFO]: Starting batch: parking_expanded_cancel:0
+[16:14:45] [Server thread/INFO]: Running test batch 'crossing_create_curve:0' (1 tests)...
+[16:14:45] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: crossing_create_curve:0
+[16:14:45] [Server thread/INFO]: Starting batch: crossing_create_curve:0
+[16:14:46] [Server thread/INFO]: Running test batch 'tunnelExitRegular:0' (1 tests)...
+[16:14:46] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: tunnelExitRegular:0
+[16:14:46] [Server thread/INFO]: Starting batch: tunnelExitRegular:0
+[16:14:47] [Server thread/INFO]: Running test batch 'roads_async_paintrollersavescolorandjapanesestencil:0' (1 tests)...
+[16:14:47] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: roads_async_paintrollersavescolorandjapanesestencil:0
+[16:14:47] [Server thread/INFO]: Starting batch: roads_async_paintrollersavescolorandjapanesestencil:0
+[16:14:48] [Server thread/INFO]: Running test batch 'parking_expanded:0' (1 tests)...
+[16:14:48] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: parking_expanded:0
+[16:14:48] [Server thread/INFO]: Starting batch: parking_expanded:0
+[16:14:50] [Server thread/INFO]: Running test batch 'roads_world_collision_deck:0' (1 tests)...
+[16:14:50] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: roads_world_collision_deck:0
+[16:14:50] [Server thread/INFO]: Starting batch: roads_world_collision_deck:0
+[16:14:51] [Server thread/INFO] [dev.jonny.createroads.CreateRoads]: Collision diagnostic for CosmeticQA: Create: Roads 2.3.1-dev1 | server=Youer | Youer=1.21.1 | dimension=minecraft:overworld | roads=1 modules=2 | position=105.50,-54.99,31.50 | overlay body=2 nearby=4 world=4 | noPhysics=false flying=false mode=CREATIVE
+[16:14:51] [Server thread/INFO]: Running test batch 'roads_async_nearbytrafficrunsinbatchesandskipsotherowners:0' (1 tests)...
+[16:14:51] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: roads_async_nearbytrafficrunsinbatchesandskipsotherowners:0
+[16:14:51] [Server thread/INFO]: Starting batch: roads_async_nearbytrafficrunsinbatchesandskipsotherowners:0
+[16:14:52] [Server thread/INFO]: Running test batch 'four_tools_roller:0' (1 tests)...
+[16:14:52] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: four_tools_roller:0
+[16:14:52] [Server thread/INFO]: Starting batch: four_tools_roller:0
+[16:14:53] [Server thread/INFO]: Running test batch 'roads_async_structuralsettingsapplypreservesmanualdecorations:0' (1 tests)...
+[16:14:53] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: roads_async_structuralsettingsapplypreservesmanualdecorations:0
+[16:14:53] [Server thread/INFO]: Starting batch: roads_async_structuralsettingsapplypreservesmanualdecorations:0
+[16:14:54] [Server thread/INFO]: Running test batch 'anchor_convert:0' (1 tests)...
+[16:14:54] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: anchor_convert:0
+[16:14:54] [Server thread/INFO]: Starting batch: anchor_convert:0
+[16:14:56] [Server thread/INFO]: Running test batch 'tunnelExitJoined:0' (1 tests)...
+[16:14:56] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: tunnelExitJoined:0
+[16:14:56] [Server thread/INFO]: Starting batch: tunnelExitJoined:0
+[16:14:57] [Server thread/INFO]: Running test batch 'roads_async_deletingmanualsectionsremovestheirservercollision:0' (1 tests)...
+[16:14:57] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: roads_async_deletingmanualsectionsremovestheirservercollision:0
+[16:14:57] [Server thread/INFO]: Starting batch: roads_async_deletingmanualsectionsremovestheirservercollision:0
+[16:14:58] [Server thread/INFO]: Running test batch 'phase1_placement:0' (1 tests)...
+[16:14:58] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: phase1_placement:0
+[16:14:58] [Server thread/INFO]: Starting batch: phase1_placement:0
+[16:14:59] [Server thread/INFO]: Running test batch 'parking_expanded_edit:0' (1 tests)...
+[16:14:59] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: parking_expanded_edit:0
+[16:14:59] [Server thread/INFO]: Starting batch: parking_expanded_edit:0
+[16:15:01] [Server thread/INFO]: Running test batch 'roads_async_lightsneverreplaceplayerblocks:0' (1 tests)...
+[16:15:01] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: roads_async_lightsneverreplaceplayerblocks:0
+[16:15:01] [Server thread/INFO]: Starting batch: roads_async_lightsneverreplaceplayerblocks:0
+[16:15:03] [Server thread/INFO]: Running test batch 'roads_async_cancelqueuedbulkandrejectinvalidradiuswithoutchanges:0' (1 tests)...
+[16:15:03] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: roads_async_cancelqueuedbulkandrejectinvalidradiuswithoutchanges:0
+[16:15:03] [Server thread/INFO]: Starting batch: roads_async_cancelqueuedbulkandrejectinvalidradiuswithoutchanges:0
+[16:15:04] [Server thread/INFO]: Running test batch 'phase3_water_foundation:0' (1 tests)...
+[16:15:04] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: phase3_water_foundation:0
+[16:15:04] [Server thread/INFO]: Starting batch: phase3_water_foundation:0
+[16:15:05] [Server thread/INFO]: Running test batch 'phase3_connected_route:0' (1 tests)...
+[16:15:05] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: phase3_connected_route:0
+[16:15:05] [Server thread/INFO]: Starting batch: phase3_connected_route:0
+[16:15:08] [Server thread/INFO]: Running test batch 'four_tools_wand:0' (1 tests)...
+[16:15:08] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: four_tools_wand:0
+[16:15:08] [Server thread/INFO]: Starting batch: four_tools_wand:0
+[16:15:09] [Server thread/INFO]: Running test batch 'roads_async_sharedlightnodecleanup:0' (1 tests)...
+[16:15:09] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: roads_async_sharedlightnodecleanup:0
+[16:15:09] [Server thread/INFO]: Starting batch: roads_async_sharedlightnodecleanup:0
+[16:15:12] [Server thread/INFO]: Running test batch 'anchor_vegetation:0' (1 tests)...
+[16:15:12] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: anchor_vegetation:0
+[16:15:12] [Server thread/INFO]: Starting batch: anchor_vegetation:0
+[16:15:13] [Server thread/INFO]: Running test batch 'phase3_invalid_height:0' (1 tests)...
+[16:15:13] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: phase3_invalid_height:0
+[16:15:13] [Server thread/INFO]: Starting batch: phase3_invalid_height:0
+[16:15:14] [Server thread/INFO]: Running test batch 'roads_async_conversioncontinuesafterswitchingitems:0' (1 tests)...
+[16:15:14] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: roads_async_conversioncontinuesafterswitchingitems:0
+[16:15:14] [Server thread/INFO]: Starting batch: roads_async_conversioncontinuesafterswitchingitems:0
+[16:15:15] [Server thread/INFO]: Running test batch 'parking_workflow:0' (1 tests)...
+[16:15:15] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: parking_workflow:0
+[16:15:15] [Server thread/INFO]: Starting batch: parking_workflow:0
+[16:15:17] [Server thread/INFO]: Running test batch 'roads_world_collision_packets:0' (1 tests)...
+[16:15:17] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: roads_world_collision_packets:0
+[16:15:17] [Server thread/INFO]: Starting batch: roads_world_collision_packets:0
+[16:15:18] [Server thread/INFO]: Running test batch 'roads_async_rollercannotpaintordecorateanotherplayersroad:0' (1 tests)...
+[16:15:18] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: roads_async_rollercannotpaintordecorateanotherplayersroad:0
+[16:15:18] [Server thread/INFO]: Starting batch: roads_async_rollercannotpaintordecorateanotherplayersroad:0
+[16:15:19] [Server thread/INFO]: Running test batch 'tunnelExitOn:0' (1 tests)...
+[16:15:19] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: tunnelExitOn:0
+[16:15:19] [Server thread/INFO]: Starting batch: tunnelExitOn:0
+[16:15:21] [Server thread/INFO]: Running test batch 'anchor_create_slope:0' (1 tests)...
+[16:15:21] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: anchor_create_slope:0
+[16:15:21] [Server thread/INFO]: Starting batch: anchor_create_slope:0
+[16:15:22] [Server thread/INFO]: Running test batch 'visual_join_decks:0' (1 tests)...
+[16:15:22] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: visual_join_decks:0
+[16:15:22] [Server thread/INFO]: Starting batch: visual_join_decks:0
+[16:15:24] [Server thread/INFO]: Running test batch 'tunnelExitOff:0' (1 tests)...
+[16:15:24] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: tunnelExitOff:0
+[16:15:24] [Server thread/INFO]: Starting batch: tunnelExitOff:0
+[16:15:24] [Server thread/INFO]: Running test batch 'roads_async_conversionsurvivessettingsapplyandqueuededit:0' (1 tests)...
+[16:15:24] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: roads_async_conversionsurvivessettingsapplyandqueuededit:0
+[16:15:24] [Server thread/INFO]: Starting batch: roads_async_conversionsurvivessettingsapplyandqueuededit:0
+[16:15:25] [Server thread/INFO]: Running test batch 'roads_world_collision_rail:0' (1 tests)...
+[16:15:25] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: roads_world_collision_rail:0
+[16:15:25] [Server thread/INFO]: Starting batch: roads_world_collision_rail:0
+[16:15:26] [Server thread/INFO]: Running test batch 'phase1_shared_parents:0' (1 tests)...
+[16:15:26] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: phase1_shared_parents:0
+[16:15:26] [Server thread/INFO]: Starting batch: phase1_shared_parents:0
+[16:15:29] [Server thread/INFO]: Running test batch 'defaultBatch:0' (17 tests)...
+[16:15:29] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: defaultBatch:0
+[16:15:29] [Server thread/INFO]: Starting batch: defaultBatch:0
+[16:15:30] [Server thread/INFO] [dev.jonny.createroads.CreateRoads]: IV-specific GameTest skipped: IV is absent.
+[16:15:30] [Server thread/INFO] [dev.jonny.createroads.CreateRoads]: IV-specific GameTest skipped: IV is absent.
+[16:15:30] [Server thread/INFO] [dev.jonny.createroads.CreateRoads]: IV-specific GameTest skipped: IV is absent.
+[16:15:30] [Server thread/INFO]: Running test batch 'roads_async_manualdecorationscommitandremainindependentofasphalt:0' (1 tests)...
+[16:15:30] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: roads_async_manualdecorationscommitandremainindependentofasphalt:0
+[16:15:30] [Server thread/INFO]: Starting batch: roads_async_manualdecorationscommitandremainindependentofasphalt:0
+[16:15:32] [Server thread/INFO]: Running test batch 'roads_async_staledecorationrevisionandforeignmoduleidentityarerejected:0' (1 tests)...
+[16:15:32] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: roads_async_staledecorationrevisionandforeignmoduleidentityarerejected:0
+[16:15:32] [Server thread/INFO]: Starting batch: roads_async_staledecorationrevisionandforeignmoduleidentityarerejected:0
+[16:15:33] [Server thread/INFO]: Running test batch 'phase1_child_ports:0' (1 tests)...
+[16:15:33] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: phase1_child_ports:0
+[16:15:33] [Server thread/INFO]: Starting batch: phase1_child_ports:0
+[16:15:34] [Server thread/INFO]: Running test batch 'roads_async_onrampbranchesfromchildandtravelstowardhighway:0' (1 tests)...
+[16:15:34] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: roads_async_onrampbranchesfromchildandtravelstowardhighway:0
+[16:15:34] [Server thread/INFO]: Starting batch: roads_async_onrampbranchesfromchildandtravelstowardhighway:0
+[16:15:36] [Server thread/INFO]: Running test batch 'four_tools_axe:0' (1 tests)...
+[16:15:36] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: four_tools_axe:0
+[16:15:36] [Server thread/INFO]: Starting batch: four_tools_axe:0
+[16:15:37] [Server thread/INFO]: Running test batch 'pavement_permissions:0' (1 tests)...
+[16:15:37] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: pavement_permissions:0
+[16:15:37] [Server thread/INFO]: Starting batch: pavement_permissions:0
+[16:15:38] [Server thread/INFO]: Running test batch 'roads_async_newroadattachmentswithtool:0' (1 tests)...
+[16:15:38] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: roads_async_newroadattachmentswithtool:0
+[16:15:38] [Server thread/INFO]: Starting batch: roads_async_newroadattachmentswithtool:0
+[16:15:39] [Server thread/INFO]: Running test batch 'pavement_queue:0' (1 tests)...
+[16:15:39] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: pavement_queue:0
+[16:15:39] [Server thread/INFO]: Starting batch: pavement_queue:0
+[16:15:40] [Server thread/INFO]: Running test batch 'roads_async_queuedintersectioncreationanddeletioncommitcollisiontogether:0' (1 tests)...
+[16:15:40] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] Starting batch: roads_async_queuedintersectioncreationanddeletioncommitcollisiontogether:0
+[16:15:40] [Server thread/INFO]: Starting batch: roads_async_queuedintersectioncreationanddeletioncommitcollisiontogether:0
+[16:15:42] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] GameTest done! 67 tests were run
+[16:15:42] [Server thread/INFO] [Bukkit]: [STDOUT] [net.minecraft.gametest.framework.TestCommand] All required tests passed :)
+[16:15:42] [Server thread/INFO]: Saving the game (this may take a moment!)
+[16:15:42] [Server thread/INFO]: ThreadedAnvilChunkStorage (crossings-absent-tests-1792473260): All chunks are saved
+[16:15:42] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[16:15:42] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[16:15:42] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[16:15:42] [Server thread/INFO]: Saved the game
+[16:15:42] [Server thread/INFO]: Stopping the server
+[16:15:42] [Server thread/INFO]: Stopping server
+[16:15:42] [Server thread/INFO]: Saving players
+[16:15:42] [Server thread/INFO]: Saving worlds
+[16:15:42] [Server thread/INFO]: Saving chunks for level 'ServerLevel[crossings-absent-tests-1792473260]'/minecraft:overworld
+[16:15:42] [Server thread/INFO]: Saving chunks for level 'ServerLevel[crossings-absent-tests-1792473260/DIM-1]'/minecraft:the_nether
+[16:15:42] [Server thread/INFO]: Saving chunks for level 'ServerLevel[crossings-absent-tests-1792473260/DIM1]'/minecraft:the_end
+[16:15:42] [Server thread/INFO]: ThreadedAnvilChunkStorage (crossings-absent-tests-1792473260): All chunks are saved
+[16:15:42] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[16:15:42] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[16:15:42] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved

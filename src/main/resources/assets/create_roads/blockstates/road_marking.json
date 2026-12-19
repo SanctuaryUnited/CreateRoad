@@ -1,0 +1,340 @@
+{
+  "variants": {
+    "facing=north,pattern=solid": {
+      "model": "create_roads:block/mark_solid",
+      "y": 0
+    },
+    "facing=east,pattern=solid": {
+      "model": "create_roads:block/mark_solid",
+      "y": 90
+    },
+    "facing=south,pattern=solid": {
+      "model": "create_roads:block/mark_solid",
+      "y": 180
+    },
+    "facing=west,pattern=solid": {
+      "model": "create_roads:block/mark_solid",
+      "y": 270
+    },
+    "facing=north,pattern=dashed": {
+      "model": "create_roads:block/mark_dashed",
+      "y": 0
+    },
+    "facing=east,pattern=dashed": {
+      "model": "create_roads:block/mark_dashed",
+      "y": 90
+    },
+    "facing=south,pattern=dashed": {
+      "model": "create_roads:block/mark_dashed",
+      "y": 180
+    },
+    "facing=west,pattern=dashed": {
+      "model": "create_roads:block/mark_dashed",
+      "y": 270
+    },
+    "facing=north,pattern=double": {
+      "model": "create_roads:block/mark_double",
+      "y": 0
+    },
+    "facing=east,pattern=double": {
+      "model": "create_roads:block/mark_double",
+      "y": 90
+    },
+    "facing=south,pattern=double": {
+      "model": "create_roads:block/mark_double",
+      "y": 180
+    },
+    "facing=west,pattern=double": {
+      "model": "create_roads:block/mark_double",
+      "y": 270
+    },
+    "facing=north,pattern=arrow": {
+      "model": "create_roads:block/mark_arrow",
+      "y": 0
+    },
+    "facing=east,pattern=arrow": {
+      "model": "create_roads:block/mark_arrow",
+      "y": 90
+    },
+    "facing=south,pattern=arrow": {
+      "model": "create_roads:block/mark_arrow",
+      "y": 180
+    },
+    "facing=west,pattern=arrow": {
+      "model": "create_roads:block/mark_arrow",
+      "y": 270
+    },
+    "facing=north,pattern=left": {
+      "model": "create_roads:block/mark_left",
+      "y": 0
+    },
+    "facing=east,pattern=left": {
+      "model": "create_roads:block/mark_left",
+      "y": 90
+    },
+    "facing=south,pattern=left": {
+      "model": "create_roads:block/mark_left",
+      "y": 180
+    },
+    "facing=west,pattern=left": {
+      "model": "create_roads:block/mark_left",
+      "y": 270
+    },
+    "facing=north,pattern=right": {
+      "model": "create_roads:block/mark_right",
+      "y": 0
+    },
+    "facing=east,pattern=right": {
+      "model": "create_roads:block/mark_right",
+      "y": 90
+    },
+    "facing=south,pattern=right": {
+      "model": "create_roads:block/mark_right",
+      "y": 180
+    },
+    "facing=west,pattern=right": {
+      "model": "create_roads:block/mark_right",
+      "y": 270
+    },
+    "facing=north,pattern=straight_left": {
+      "model": "create_roads:block/mark_straight_left",
+      "y": 0
+    },
+    "facing=east,pattern=straight_left": {
+      "model": "create_roads:block/mark_straight_left",
+      "y": 90
+    },
+    "facing=south,pattern=straight_left": {
+      "model": "create_roads:block/mark_straight_left",
+      "y": 180
+    },
+    "facing=west,pattern=straight_left": {
+      "model": "create_roads:block/mark_straight_left",
+      "y": 270
+    },
+    "facing=north,pattern=straight_right": {
+      "model": "create_roads:block/mark_straight_right",
+      "y": 0
+    },
+    "facing=east,pattern=straight_right": {
+      "model": "create_roads:block/mark_straight_right",
+      "y": 90
+    },
+    "facing=south,pattern=straight_right": {
+      "model": "create_roads:block/mark_straight_right",
+      "y": 180
+    },
+    "facing=west,pattern=straight_right": {
+      "model": "create_roads:block/mark_straight_right",
+      "y": 270
+    },
+    "facing=north,pattern=stop": {
+      "model": "create_roads:block/mark_stop",
+      "y": 0
+    },
+    "facing=east,pattern=stop": {
+      "model": "create_roads:block/mark_stop",
+      "y": 90
+    },
+    "facing=south,pattern=stop": {
+      "model": "create_roads:block/mark_stop",
+      "y": 180
+    },
+    "facing=west,pattern=stop": {
+      "model": "create_roads:block/mark_stop",
+      "y": 270
+    },
+    "facing=north,pattern=crosswalk": {
+      "model": "create_roads:block/mark_crosswalk",
+      "y": 0
+    },
+    "facing=east,pattern=crosswalk": {
+      "model": "create_roads:block/mark_crosswalk",
+      "y": 90
+    },
+    "facing=south,pattern=crosswalk": {
+      "model": "create_roads:block/mark_crosswalk",
+      "y": 180
+    },
+    "facing=west,pattern=crosswalk": {
+      "model": "create_roads:block/mark_crosswalk",
+      "y": 270
+    },
+    "facing=north,pattern=zebra": {
+      "model": "create_roads:block/mark_zebra",
+      "y": 0
+    },
+    "facing=east,pattern=zebra": {
+      "model": "create_roads:block/mark_zebra",
+      "y": 90
+    },
+    "facing=south,pattern=zebra": {
+      "model": "create_roads:block/mark_zebra",
+      "y": 180
+    },
+    "facing=west,pattern=zebra": {
+      "model": "create_roads:block/mark_zebra",
+      "y": 270
+    },
+    "facing=north,pattern=parking": {
+      "model": "create_roads:block/mark_parking",
+      "y": 0
+    },
+    "facing=east,pattern=parking": {
+      "model": "create_roads:block/mark_parking",
+      "y": 90
+    },
+    "facing=south,pattern=parking": {
+      "model": "create_roads:block/mark_parking",
+      "y": 180
+    },
+    "facing=west,pattern=parking": {
+      "model": "create_roads:block/mark_parking",
+      "y": 270
+    },
+    "facing=north,pattern=edge_left": {
+      "model": "create_roads:block/mark_edge_left",
+      "y": 0
+    },
+    "facing=east,pattern=edge_left": {
+      "model": "create_roads:block/mark_edge_left",
+      "y": 90
+    },
+    "facing=south,pattern=edge_left": {
+      "model": "create_roads:block/mark_edge_left",
+      "y": 180
+    },
+    "facing=west,pattern=edge_left": {
+      "model": "create_roads:block/mark_edge_left",
+      "y": 270
+    },
+    "facing=north,pattern=edge_right": {
+      "model": "create_roads:block/mark_edge_right",
+      "y": 0
+    },
+    "facing=east,pattern=edge_right": {
+      "model": "create_roads:block/mark_edge_right",
+      "y": 90
+    },
+    "facing=south,pattern=edge_right": {
+      "model": "create_roads:block/mark_edge_right",
+      "y": 180
+    },
+    "facing=west,pattern=edge_right": {
+      "model": "create_roads:block/mark_edge_right",
+      "y": 270
+    },
+    "facing=north,pattern=arrow_head": {
+      "model": "create_roads:block/mark_arrow_head",
+      "y": 0
+    },
+    "facing=east,pattern=arrow_head": {
+      "model": "create_roads:block/mark_arrow_head",
+      "y": 90
+    },
+    "facing=south,pattern=arrow_head": {
+      "model": "create_roads:block/mark_arrow_head",
+      "y": 180
+    },
+    "facing=west,pattern=arrow_head": {
+      "model": "create_roads:block/mark_arrow_head",
+      "y": 270
+    },
+    "facing=north,pattern=arrow_neck": {
+      "model": "create_roads:block/mark_arrow_neck",
+      "y": 0
+    },
+    "facing=east,pattern=arrow_neck": {
+      "model": "create_roads:block/mark_arrow_neck",
+      "y": 90
+    },
+    "facing=south,pattern=arrow_neck": {
+      "model": "create_roads:block/mark_arrow_neck",
+      "y": 180
+    },
+    "facing=west,pattern=arrow_neck": {
+      "model": "create_roads:block/mark_arrow_neck",
+      "y": 270
+    },
+    "facing=north,pattern=arrow_corner": {
+      "model": "create_roads:block/mark_arrow_corner",
+      "y": 0
+    },
+    "facing=east,pattern=arrow_corner": {
+      "model": "create_roads:block/mark_arrow_corner",
+      "y": 90
+    },
+    "facing=south,pattern=arrow_corner": {
+      "model": "create_roads:block/mark_arrow_corner",
+      "y": 180
+    },
+    "facing=west,pattern=arrow_corner": {
+      "model": "create_roads:block/mark_arrow_corner",
+      "y": 270
+    },
+    "facing=north,pattern=arrow_branch_left": {
+      "model": "create_roads:block/mark_arrow_branch_left",
+      "y": 0
+    },
+    "facing=east,pattern=arrow_branch_left": {
+      "model": "create_roads:block/mark_arrow_branch_left",
+      "y": 90
+    },
+    "facing=south,pattern=arrow_branch_left": {
+      "model": "create_roads:block/mark_arrow_branch_left",
+      "y": 180
+    },
+    "facing=west,pattern=arrow_branch_left": {
+      "model": "create_roads:block/mark_arrow_branch_left",
+      "y": 270
+    },
+    "facing=north,pattern=arrow_branch_right": {
+      "model": "create_roads:block/mark_arrow_branch_right",
+      "y": 0
+    },
+    "facing=east,pattern=arrow_branch_right": {
+      "model": "create_roads:block/mark_arrow_branch_right",
+      "y": 90
+    },
+    "facing=south,pattern=arrow_branch_right": {
+      "model": "create_roads:block/mark_arrow_branch_right",
+      "y": 180
+    },
+    "facing=west,pattern=arrow_branch_right": {
+      "model": "create_roads:block/mark_arrow_branch_right",
+      "y": 270
+    },
+    "facing=north,pattern=arrow_fork": {
+      "model": "create_roads:block/mark_arrow_fork",
+      "y": 0
+    },
+    "facing=east,pattern=arrow_fork": {
+      "model": "create_roads:block/mark_arrow_fork",
+      "y": 90
+    },
+    "facing=south,pattern=arrow_fork": {
+      "model": "create_roads:block/mark_arrow_fork",
+      "y": 180
+    },
+    "facing=west,pattern=arrow_fork": {
+      "model": "create_roads:block/mark_arrow_fork",
+      "y": 270
+    },
+    "facing=north,pattern=arrow_branch_three": {
+      "model": "create_roads:block/mark_arrow_branch_three",
+      "y": 0
+    },
+    "facing=east,pattern=arrow_branch_three": {
+      "model": "create_roads:block/mark_arrow_branch_three",
+      "y": 90
+    },
+    "facing=south,pattern=arrow_branch_three": {
+      "model": "create_roads:block/mark_arrow_branch_three",
+      "y": 180
+    },
+    "facing=west,pattern=arrow_branch_three": {
+      "model": "create_roads:block/mark_arrow_branch_three",
+      "y": 270
+    }
+  }
+}

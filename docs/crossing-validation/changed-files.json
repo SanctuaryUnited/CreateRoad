@@ -1,0 +1,172 @@
+[
+  {
+    "path": "AGENTS.md",
+    "change": "modified",
+    "sha256": "fcfd4de9ebeac7aafc6bc3aa248ad9ac646e4deb133d3afab8a25985e406ea31"
+  },
+  {
+    "path": "AUTOMATIC_CROSSINGS.md",
+    "change": "added",
+    "sha256": "373dc56b6876f66a3aa16335ea579a6cf9ddbcf9244c8ffda98228b05ef16f8e"
+  },
+  {
+    "path": "CHANGELOG.md",
+    "change": "modified",
+    "sha256": "b9cf8c65ea67cca086d96a26d10f442b4631818e16eedbf62722986fc7759be1"
+  },
+  {
+    "path": "CROSSING_TEST_RESULTS.md",
+    "change": "added",
+    "sha256": "94936f883f91f3dbccb627c4320483530e9dcbcff9d0ca7a819312a076bb4152"
+  },
+  {
+    "path": "FEATURES_AND_LIMITATIONS.md",
+    "change": "modified",
+    "sha256": "9f38d6a7f9e43a54cde362267ec09c4e37da5fa5a80bf2750ac62a239bad2787"
+  },
+  {
+    "path": "README.md",
+    "change": "modified",
+    "sha256": "6026078a0dedf15940f7a92a59a69d253191ff2765a657e1cec0f80b52b9a1dd"
+  },
+  {
+    "path": "SERVER_COMPATIBILITY.md",
+    "change": "modified",
+    "sha256": "f43a04ce2ce867f71d4af3dd8074fc4afacb7baa22fccc4cc53934719155fe28"
+  },
+  {
+    "path": "build.gradle",
+    "change": "modified",
+    "sha256": "0d317f83d93a04445a98da93a259cbd97496ff00ed0cda535e38b417b18cf064"
+  },
+  {
+    "path": "gradle.properties",
+    "change": "modified",
+    "sha256": "5f061b120cc51da7347b839db51b0cae4e177a224957df634ce97034821ead3c"
+  },
+  {
+    "path": "src/main/java/dev/jonny/createroads/client/RoadRenderer.java",
+    "change": "modified",
+    "sha256": "60eda627fc227acd74947653a2092aa1717244ed31a5f9559bbadf3fb812c06e"
+  },
+  {
+    "path": "src/main/java/dev/jonny/createroads/crossing/AutomaticCrossings.java",
+    "change": "added",
+    "sha256": "46ca5117516afbe915a00aeb9a2e2f439bdcbedae28cc2c9d3b639b7f39f583b"
+  },
+  {
+    "path": "src/main/java/dev/jonny/createroads/crossing/CreateTrackBridge.java",
+    "change": "added",
+    "sha256": "f3783c4478fa5d7d1a090943332d3202f3c276958cbfb9ede71d6bc4fa012e0e"
+  },
+  {
+    "path": "src/main/java/dev/jonny/createroads/crossing/CrossingBuilder.java",
+    "change": "added",
+    "sha256": "451850d3d0e215bcc00661ad0a86509175fac0bbb2e1b4f4980ad3e3cf2be726"
+  },
+  {
+    "path": "src/main/java/dev/jonny/createroads/crossing/CrossingData.java",
+    "change": "added",
+    "sha256": "66a2bd839e7acaa422b87d3eeba4e420f1d01f53b967d749f73624690a21e329"
+  },
+  {
+    "path": "src/main/java/dev/jonny/createroads/crossing/CrossingMesh.java",
+    "change": "added",
+    "sha256": "c04a9bdacb957cce70df0bf26350e108ff13f19a033514ab9e8d982b3b40a703"
+  },
+  {
+    "path": "src/main/java/dev/jonny/createroads/crossing/RailPath.java",
+    "change": "added",
+    "sha256": "026a0bd3ed95991d173a22a3fdff6acd82b4b770996fe33149ab7129bb4f422a"
+  },
+  {
+    "path": "src/main/java/dev/jonny/createroads/gametest/AutomaticCrossingGameTests.java",
+    "change": "added",
+    "sha256": "3e506906a008baf590f3ae5b0d3b6e340e005cd87cf2215fac433b59f392276b"
+  },
+  {
+    "path": "src/main/java/dev/jonny/createroads/mixin/CreateRailwayManagerMixin.java",
+    "change": "added",
+    "sha256": "c5bc42147a916695956d83ce0d14f97a7847d78cf490e4ded1144a272515e547"
+  },
+  {
+    "path": "src/main/java/dev/jonny/createroads/mixin/CreateRoadsMixinPlugin.java",
+    "change": "modified",
+    "sha256": "8916f8126a9a99228abae5dd1df85487a4b73bfcca1af650da35a2842d9466dd"
+  },
+  {
+    "path": "src/main/java/dev/jonny/createroads/mixin/CreateTrackGraphMixin.java",
+    "change": "added",
+    "sha256": "b4f52caee8bef359d0e0da06079d2d3ba63063bac71f688f9b97e85796931c3c"
+  },
+  {
+    "path": "src/main/java/dev/jonny/createroads/module/ModuleGeometryCache.java",
+    "change": "modified",
+    "sha256": "eb7febd7e0ecdc4164e0875afbfaf8c3274d2379bd35c6e188286b26c3382da5"
+  },
+  {
+    "path": "src/main/java/dev/jonny/createroads/module/ModuleMeshBuilder.java",
+    "change": "modified",
+    "sha256": "ebf0706a5c76c60331db8d226137e1901f207093210e84a7c1b5c29192412c87"
+  },
+  {
+    "path": "src/main/java/dev/jonny/createroads/module/RoadModule.java",
+    "change": "modified",
+    "sha256": "15d426656e1cd63695cf42e7e74c7b9a07af446a42328573a215e25a82cdc513"
+  },
+  {
+    "path": "src/main/java/dev/jonny/createroads/network/RoadEditQueue.java",
+    "change": "modified",
+    "sha256": "90c700b244a7bdd9ee589ad859f645712686dcd6fe7a1e735d513f06378ae40b"
+  },
+  {
+    "path": "src/main/java/dev/jonny/createroads/network/RoadPackets.java",
+    "change": "modified",
+    "sha256": "890cb47b541c5e99ef6651a82fc8886480ff93359839ea16c075f70876dbf5a3"
+  },
+  {
+    "path": "src/main/java/dev/jonny/createroads/network/ToolEdits.java",
+    "change": "modified",
+    "sha256": "9e11502276651f696af8d35bee4b7646ae13cffb891c3b32dee429f2afb74a85"
+  },
+  {
+    "path": "src/main/java/dev/jonny/createroads/road/JunctionMeshBuilder.java",
+    "change": "modified",
+    "sha256": "c45db6663f5902481b761a6fa2b777099fbe313002129ce142c6136e6743a914"
+  },
+  {
+    "path": "src/main/java/dev/jonny/createroads/road/NetworkHistory.java",
+    "change": "modified",
+    "sha256": "b751f6cb3cabde5aed8befdaf9bc31f7fadd6a113df13a92fce0e19df65ddeec"
+  },
+  {
+    "path": "src/main/java/dev/jonny/createroads/road/NetworkOperations.java",
+    "change": "modified",
+    "sha256": "1d181cce5fd9fd95f8a57fd94349bbc190f03821ceb5154b2c46275f7a77baf3"
+  },
+  {
+    "path": "src/main/java/dev/jonny/createroads/road/RoadNetwork.java",
+    "change": "modified",
+    "sha256": "a6b8ff76094fcfc720afc480ae7d7fad8b12a553c680a4b06e3e471235c5d185"
+  },
+  {
+    "path": "src/main/resources/create_roads.mixins.json",
+    "change": "modified",
+    "sha256": "97db7fa3cd15b62ddc27c9b4880aaa8f0033225d6bbb33be7f448b39a1bd4dff"
+  },
+  {
+    "path": "src/test/java/dev/jonny/createroads/AutomaticCrossingTest.java",
+    "change": "added",
+    "sha256": "d81e32e154eb93c91bb7e0fec8f4850d6259c82f68b61186b87053315e8f0e27"
+  },
+  {
+    "path": "src/test/java/dev/jonny/createroads/ConnectionTest.java",
+    "change": "modified",
+    "sha256": "0ecaea480ca5d370b1cfc5b62ebe56a1d457dba32dec2e043346e0dfb3ae8318"
+  },
+  {
+    "path": "src/test/java/dev/jonny/createroads/PhaseOneAnchorTest.java",
+    "change": "modified",
+    "sha256": "f96d145306c2eb81f6a415f8c4a8dac07d6f524fb058420272dfe188885e0f8c"
+  }
+]

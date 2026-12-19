@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.JunctionBoundaryPatchTest" tests="3" skipped="0" failures="1" errors="0" timestamp="2026-10-20T19:06:08.114Z" hostname="7b4e16de3c92" time="1.938">
+  <properties/>
+  <testcase name="junctionShoulderBandIsContinuousWhereThereAreNoOriginalDrivingLanes()" classname="dev.jonny.createroads.JunctionBoundaryPatchTest" time="0.874"/>
+  <testcase name="splitAndRejoinedRoadsDoNotLeaveShoulderWedgesInTheDrivingSurface()" classname="dev.jonny.createroads.JunctionBoundaryPatchTest" time="0.525"/>
+  <testcase name="explicitlySavingTheDefaultSolidEdgesDoesNotEraseJunctionCurves()" classname="dev.jonny.createroads.JunctionBoundaryPatchTest" time="0.532">
+    <failure message="org.opentest4j.AssertionFailedError: Saving identical solid edges must retain all curved junction boundary paint ==&gt; expected: &lt;0.0&gt; but was: &lt;1.1936801637419723&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: Saving identical solid edges must retain all curved junction boundary paint ==&gt; expected: &lt;0.0&gt; but was: &lt;1.1936801637419723&gt;
+	at app//org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at app//org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at app//org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at app//org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:86)
+	at app//org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1024)
+	at TRANSFORMER/create_roads@2.3.1-dev3/dev.jonny.createroads.JunctionBoundaryPatchTest.explicitlySavingTheDefaultSolidEdgesDoesNotEraseJunctionCurves(JunctionBoundaryPatchTest.java:73)
+	at java.base@21.0.9/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base@21.0.9/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base@21.0.9/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

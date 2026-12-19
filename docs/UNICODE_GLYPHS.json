@@ -1,0 +1,12 @@
+{
+  "source": "https://github.com/notofonts/noto-cjk/blob/main/Sans/OTF/Japanese/NotoSansCJKjp-Regular.otf",
+  "font_sha256": "68a3fc98800b2a27b371f2fb79991daf3633bd89309d4ffaa6946fd587f375b5",
+  "glyphs": 44810,
+  "license": "SIL Open Font License 1.1; META-INF/licenses/NotoCJK-OFL.txt",
+  "format": "CRG2 big-endian: magic, count; codepoint and 31 rows of 20-bit masks",
+  "size": [
+    20,
+    31
+  ],
+  "bitmap_sha256": "7ca6127a30260b0fdeae4c33ede985b329c19518291d3a661fdf5a353862aad5"
+}

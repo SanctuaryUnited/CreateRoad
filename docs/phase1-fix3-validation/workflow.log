@@ -1,0 +1,19 @@
+A to B PASSED d231d3f4-6813-4650-88ce-044963832e47
+A to C PASSED f19be9a1-e0b4-4688-9d62-7107568933f8
+A to D PASSED c88a4225-2976-4870-8bc8-7d7c59ed8728
+B to E continuation PASSED ec4868be-9adc-4a8a-9071-fbb7351ec1e9
+B to F branch PASSED f303accd-853e-46ae-b86e-8a962fc6aea6
+Lower highway 0 PASSED 3af08bf3-8383-4242-ada0-b898a4fb04b2
+Lower highway 1 PASSED 27f6be45-4fd3-427c-b8fd-0171b9281d72
+Lower highway 2 PASSED c4cdb118-803e-4c2a-a7a0-c0864f19822f
+Upper highway 0 PASSED db45604c-fecf-472a-8c64-52290a1c05d8
+Upper highway 1 PASSED 1e0bcc6c-3fb5-4226-95c7-067140fc451f
+Upper highway 2 PASSED da38c9e3-c486-4716-b2ce-cdaaff86f193
+NW exit: Child to Parent PASSED b5f63bc1-4530-4983-b28e-bde81d7a07cb
+NW entry: Parent to Child PASSED e65e7e83-950f-422f-8b29-0f8d420e901e
+NE exit PASSED 7fd0d47f-2cf3-45e3-a9c6-0ec2ba16bca7
+NE entry PASSED ec6999dd-9232-47c9-89bb-27cf4f37d930
+SE exit PASSED 6c741dea-9754-415b-aada-5cbca261eaa3
+SE entry PASSED a538a62f-a7bb-486b-9c7b-6c27e6a07103
+SW exit PASSED d4ed37d0-73e4-4712-aca5-92a8d235e17e
+SW entry PASSED 88e01e1d-c2cb-43f0-8e65-606942991058

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.PavementUpdateTest" tests="44" skipped="0" failures="0" errors="0" timestamp="2026-10-26T17:24:02.142Z" hostname="fefa5ce6ba24" time="0.366">
+  <properties/>
+  <testcase name="partialLaneColorsCutAtExactStationsAndNeverTouchTheNeighbour()" classname="dev.jonny.createroads.PavementUpdateTest" time="0.002"/>
+  <testcase name="copiedExactColorsRoundTripAndWholeRepaintsDiscardCoveredCoatsOnly()" classname="dev.jonny.createroads.PavementUpdateTest" time="0.001"/>
+  <testcase name="oddSideChoosesTheVanishingExteriorSlotAndEvenDifferencesAreSymmetric()" classname="dev.jonny.createroads.PavementUpdateTest" time="0.001"/>
+  <testcase name="stopBarsRespectTheSelectedApproachTrafficDirection()" classname="dev.jonny.createroads.PavementUpdateTest" time="0.002"/>
+  <testcase name="childPortsFollowActualOpenSlotsOnBothSidesOfTheTaper()" classname="dev.jonny.createroads.PavementUpdateTest" time="0.003"/>
+  <testcase name="oldSettingsKeepTheirLegacyTaperAndNewSideSurvivesClones()" classname="dev.jonny.createroads.PavementUpdateTest" time="0.001"/>
+  <testcase name="newArtworkSurvivesEveryPaintCloneButOldStickersStayRetired()" classname="dev.jonny.createroads.PavementUpdateTest" time="0.003"/>
+  <testcase name="[1] 2, 3, 1" classname="dev.jonny.createroads.PavementUpdateTest" time="0.009"/>
+  <testcase name="[2] 2, 3, -1" classname="dev.jonny.createroads.PavementUpdateTest" time="0.001"/>
+  <testcase name="[3] 3, 2, 1" classname="dev.jonny.createroads.PavementUpdateTest" time="0.001"/>
+  <testcase name="[4] 3, 2, -1" classname="dev.jonny.createroads.PavementUpdateTest" time="0.001"/>
+  <testcase name="[5] 2, 4, 1" classname="dev.jonny.createroads.PavementUpdateTest" time="0.0"/>
+  <testcase name="[6] 2, 4, -1" classname="dev.jonny.createroads.PavementUpdateTest" time="0.001"/>
+  <testcase name="[7] 4, 2, 1" classname="dev.jonny.createroads.PavementUpdateTest" time="0.0"/>
+  <testcase name="[8] 4, 6, 1" classname="dev.jonny.createroads.PavementUpdateTest" time="0.0"/>
+  <testcase name="[9] 6, 4, -1" classname="dev.jonny.createroads.PavementUpdateTest" time="0.0"/>
+  <testcase name="[10] 2, 5, 1" classname="dev.jonny.createroads.PavementUpdateTest" time="0.0"/>
+  <testcase name="[11] 2, 5, -1" classname="dev.jonny.createroads.PavementUpdateTest" time="0.001"/>
+  <testcase name="[12] 5, 2, 1" classname="dev.jonny.createroads.PavementUpdateTest" time="0.0"/>
+  <testcase name="[13] 3, 5, -1" classname="dev.jonny.createroads.PavementUpdateTest" time="0.0"/>
+  <testcase name="[14] 1, 10, 1" classname="dev.jonny.createroads.PavementUpdateTest" time="0.001"/>
+  <testcase name="crossingPaintClearsUnderlyingMedianWithoutRemovingAsphalt()" classname="dev.jonny.createroads.PavementUpdateTest" time="0.013"/>
+  <testcase name="[1] STRAIGHT" classname="dev.jonny.createroads.PavementUpdateTest" time="0.007"/>
+  <testcase name="[2] LEFT" classname="dev.jonny.createroads.PavementUpdateTest" time="0.007"/>
+  <testcase name="[3] RIGHT" classname="dev.jonny.createroads.PavementUpdateTest" time="0.004"/>
+  <testcase name="[4] STRAIGHT_LEFT" classname="dev.jonny.createroads.PavementUpdateTest" time="0.007"/>
+  <testcase name="[5] STRAIGHT_RIGHT" classname="dev.jonny.createroads.PavementUpdateTest" time="0.004"/>
+  <testcase name="[6] LEFT_RIGHT" classname="dev.jonny.createroads.PavementUpdateTest" time="0.003"/>
+  <testcase name="[7] MERGE_LEFT" classname="dev.jonny.createroads.PavementUpdateTest" time="0.003"/>
+  <testcase name="[8] MERGE_RIGHT" classname="dev.jonny.createroads.PavementUpdateTest" time="0.003"/>
+  <testcase name="[9] STOP" classname="dev.jonny.createroads.PavementUpdateTest" time="0.004"/>
+  <testcase name="[10] ONLY" classname="dev.jonny.createroads.PavementUpdateTest" time="0.003"/>
+  <testcase name="[11] NUMBER" classname="dev.jonny.createroads.PavementUpdateTest" time="0.002"/>
+  <testcase name="[12] TEXT" classname="dev.jonny.createroads.PavementUpdateTest" time="0.003"/>
+  <testcase name="[13] BICYCLE" classname="dev.jonny.createroads.PavementUpdateTest" time="0.004"/>
+  <testcase name="[14] PEDESTRIAN" classname="dev.jonny.createroads.PavementUpdateTest" time="0.004"/>
+  <testcase name="[15] PARKING" classname="dev.jonny.createroads.PavementUpdateTest" time="0.005"/>
+  <testcase name="[16] KEEP_CLEAR" classname="dev.jonny.createroads.PavementUpdateTest" time="0.02"/>
+  <testcase name="[1] CONTINENTAL" classname="dev.jonny.createroads.PavementUpdateTest" time="0.008"/>
+  <testcase name="[2] LADDER" classname="dev.jonny.createroads.PavementUpdateTest" time="0.001"/>
+  <testcase name="[3] TRANSVERSE" classname="dev.jonny.createroads.PavementUpdateTest" time="0.001"/>
+  <testcase name="[4] DIAGONAL_HATCH" classname="dev.jonny.createroads.PavementUpdateTest" time="0.002"/>
+  <testcase name="coloredJunctionsUseOnlyExactInputColorsAndNeutralAsphalt()" classname="dev.jonny.createroads.PavementUpdateTest" time="0.181"/>
+  <testcase name="transitionsCannotSilentlyMoveExistingChildBranches()" classname="dev.jonny.createroads.PavementUpdateTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,19 @@
+[12:17:14] [Render thread/INFO] [de.jo.cr.CreateRoads/]: Native paint QA stage 1
+[12:17:19] [Render thread/INFO] [de.jo.cr.CreateRoads/]: Native paint QA stage 2
+[12:17:23] [Render thread/INFO] [de.jo.cr.CreateRoads/]: Native paint QA stage 3
+[12:17:24] [Render thread/INFO] [de.jo.cr.CreateRoads/]: Native paint QA stage 4
+[12:17:26] [Render thread/INFO] [de.jo.cr.CreateRoads/]: Native paint QA stage 5
+[12:17:27] [Render thread/INFO] [de.jo.cr.CreateRoads/]: Native paint QA stage 6
+[12:17:27] [CreateRoads-ServerGeometry-1/DEBUG] [de.jo.cr.CreateRoads/]: Prepared PAINT road edit in 4.11226 ms on CreateRoads-ServerGeometry-1
+[12:17:27] [Server thread/DEBUG] [de.jo.cr.CreateRoads/]: Committed road edit in 2.870494 ms
+[12:17:28] [Render thread/INFO] [de.jo.cr.CreateRoads/]: Native paint QA stage 7
+[12:17:30] [Render thread/INFO] [de.jo.cr.CreateRoads/]: Native paint QA stage 8
+[12:17:31] [Render thread/INFO] [de.jo.cr.CreateRoads/]: Native paint QA stage 9
+[12:17:32] [Render thread/INFO] [de.jo.cr.CreateRoads/]: Native paint QA stage 10
+[12:17:32] [CreateRoads-ServerGeometry-1/DEBUG] [de.jo.cr.CreateRoads/]: Prepared PAINT road edit in 1.073601 ms on CreateRoads-ServerGeometry-1
+[12:17:32] [Server thread/DEBUG] [de.jo.cr.CreateRoads/]: Committed road edit in 0.280093 ms
+[12:17:34] [Render thread/INFO] [de.jo.cr.CreateRoads/]: Native paint QA stage 11
+[12:17:35] [Render thread/INFO] [de.jo.cr.CreateRoads/]: Native paint QA stage 12
+[12:17:35] [CreateRoads-ServerGeometry-1/DEBUG] [de.jo.cr.CreateRoads/]: Prepared DECOR road edit in 1.923534 ms on CreateRoads-ServerGeometry-1
+[12:17:35] [Server thread/DEBUG] [de.jo.cr.CreateRoads/]: Committed road edit in 0.17875 ms
+[12:17:37] [Render thread/INFO] [de.jo.cr.CreateRoads/]: Native paint QA stage 13

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.Update020Test" tests="17" skipped="0" failures="0" errors="0" timestamp="2026-10-19T14:48:22.229Z" hostname="50f6201b4ae7" time="0.26">
+  <properties/>
+  <testcase name="invalidModuleValuesAreRejectedBeforeMeshing()" classname="dev.jonny.createroads.Update020Test" time="0.004"/>
+  <testcase name="unchangedModuleMeshesAreCachedAndDeletionRemovesCollision()" classname="dev.jonny.createroads.Update020Test" time="0.003"/>
+  <testcase name="oneWayExitGetsCrosswalkButNoIncomingStopBar()" classname="dev.jonny.createroads.Update020Test" time="0.027"/>
+  <testcase name="overpassHasOpenUnderpassAndStoredPhysicalPiersWithoutAutomaticRails()" classname="dev.jonny.createroads.Update020Test" time="0.002"/>
+  <testcase name="arclengthLookupHandlesMultiSegmentSlopesAndEndpoints()" classname="dev.jonny.createroads.Update020Test" time="0.001"/>
+  <testcase name="parentMovementAndWidthEditsUpdateAllChildrenWithoutChangingIds()" classname="dev.jonny.createroads.Update020Test" time="0.001"/>
+  <testcase name="fourWayJunctionAddsZebraPaintAndIndependentSwitchesRemoveIt()" classname="dev.jonny.createroads.Update020Test" time="0.153"/>
+  <testcase name="endToEndConnectionDoesNotPaintAFakeIntersection()" classname="dev.jonny.createroads.Update020Test" time="0.029"/>
+  <testcase name="markingFlagsSurviveSettingsAndNetworkPersistence()" classname="dev.jonny.createroads.Update020Test" time="0.002"/>
+  <testcase name="approachLayoutUsesIncomingLanesAndStopBarIsBeforeCrosswalk()" classname="dev.jonny.createroads.Update020Test" time="0.019"/>
+  <testcase name="tunnelPartialSpanAndHeightActuallyChangeGeometry()" classname="dev.jonny.createroads.Update020Test" time="0.003"/>
+  <testcase name="allThreeTunnelProfilesAreHollowPhysicalAndFinite()" classname="dev.jonny.createroads.Update020Test" time="0.004"/>
+  <testcase name="legacySettingsLoadWithAutomaticPaintAndFutureModuleMetadataSurvives()" classname="dev.jonny.createroads.Update020Test" time="0.002"/>
+  <testcase name="largeCollisionShapesAreIndexedAcrossEveryTouchedSector()" classname="dev.jonny.createroads.Update020Test" time="0.0"/>
+  <testcase name="childCurvesFollowYawBankAndTravelOrdering()" classname="dev.jonny.createroads.Update020Test" time="0.001"/>
+  <testcase name="sixLaneGroupHasStableDistinctChildrenAndTravelDirections()" classname="dev.jonny.createroads.Update020Test" time="0.001"/>
+  <testcase name="shellAndSupportsRoundTripAndRebuildCollision()" classname="dev.jonny.createroads.Update020Test" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

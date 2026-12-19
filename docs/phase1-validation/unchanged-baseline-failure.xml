@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.PhaseOneAnchorTest" tests="1" skipped="0" failures="1" errors="0" timestamp="2026-10-18T15:15:04.677Z" hostname="fd0f0570b15c" time="0.02">
+  <properties/>
+  <testcase name="multipleRoadsAtOneParentAreOneValidConnectionPoint()" classname="dev.jonny.createroads.PhaseOneAnchorTest" time="0.02">
+    <failure message="org.opentest4j.AssertionFailedError: Unexpected exception thrown: java.lang.IllegalArgumentException: Invalid or duplicate connection control point." type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: Unexpected exception thrown: java.lang.IllegalArgumentException: Invalid or duplicate connection control point.
+	at app//org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:152)
+	at app//org.junit.jupiter.api.AssertDoesNotThrow.createAssertionFailedError(AssertDoesNotThrow.java:84)
+	at app//org.junit.jupiter.api.AssertDoesNotThrow.assertDoesNotThrow(AssertDoesNotThrow.java:75)
+	at app//org.junit.jupiter.api.AssertDoesNotThrow.assertDoesNotThrow(AssertDoesNotThrow.java:58)
+	at app//org.junit.jupiter.api.Assertions.assertDoesNotThrow(Assertions.java:3259)
+	at TRANSFORMER/create_roads@2.0.0-dev1/dev.jonny.createroads.PhaseOneAnchorTest.multipleRoadsAtOneParentAreOneValidConnectionPoint(PhaseOneAnchorTest.java:33)
+	at java.base@21.0.9/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base@21.0.9/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base@21.0.9/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: java.lang.IllegalArgumentException: Invalid or duplicate connection control point.
+	at TRANSFORMER/create_roads@2.0.0-dev1/dev.jonny.createroads.road.RoadConnections.plan(RoadConnections.java:256)
+	at TRANSFORMER/create_roads@2.0.0-dev1/dev.jonny.createroads.road.RoadConnections.plan(RoadConnections.java:239)
+	at TRANSFORMER/create_roads@2.0.0-dev1/dev.jonny.createroads.PhaseOneAnchorTest.lambda$multipleRoadsAtOneParentAreOneValidConnectionPoint$0(PhaseOneAnchorTest.java:33)
+	at org.junit.jupiter.api.AssertDoesNotThrow.assertDoesNotThrow(AssertDoesNotThrow.java:71)
+	... 6 more
+</failure>
+  </testcase>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

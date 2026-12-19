@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.ContinuousColorConnectionTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-10-20T12:17:53.764Z" hostname="d52ed9ab91d2" time="1.028">
+  <properties/>
+  <testcase name="yMergeHasOneNonoverlappingExactColorDeck()" classname="dev.jonny.createroads.ContinuousColorConnectionTest" time="0.376"/>
+  <testcase name="matchingPaintDoesNotSpillIntoNeighborLane()" classname="dev.jonny.createroads.ContinuousColorConnectionTest" time="0.226"/>
+  <testcase name="differentColorsRemainExactAndUnconnectedRoadsDoNotJoin()" classname="dev.jonny.createroads.ContinuousColorConnectionTest" time="0.19"/>
+  <testcase name="equalColorsContinueThroughFormerNeutralCore()" classname="dev.jonny.createroads.ContinuousColorConnectionTest" time="0.233"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

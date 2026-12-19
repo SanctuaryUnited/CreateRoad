@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "create_roads:block/railway_gate_lit",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "create_roads:block/railway_gate_lit",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "create_roads:block/railway_gate_lit",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "create_roads:block/railway_gate_lit",
+      "y": 270
+    }
+  }
+}

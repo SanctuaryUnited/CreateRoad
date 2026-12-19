@@ -1,0 +1,62 @@
+[
+  {
+    "path": "AGENTS.md",
+    "change": "modified",
+    "sha256": "cf32b6d282e8da17be0d51110ffe2c95a42fafc4d2befcf5f6e5179ee852fa34"
+  },
+  {
+    "path": "AUTOMATIC_CROSSINGS.md",
+    "change": "modified",
+    "sha256": "c2b28538a89639ce020061349db3810a8f0306ae3606b45bba7444cde32c314a"
+  },
+  {
+    "path": "CHANGELOG.md",
+    "change": "modified",
+    "sha256": "642e10b32549a2299cccdf8ecd90aa4d908a34c744777bb3ee7bb83deca61023"
+  },
+  {
+    "path": "CROSSING_WIDTH_FIX.md",
+    "change": "added",
+    "sha256": "145a957612c05c090b0345bf07b68c1bbc6ff1b1c1cec414a83072413acad6af"
+  },
+  {
+    "path": "README.md",
+    "change": "modified",
+    "sha256": "c250b202fe862bb53ce9d344b3aef5d8e9dc66083e083c6cffec4577c0adf3a0"
+  },
+  {
+    "path": "SERVER_COMPATIBILITY.md",
+    "change": "modified",
+    "sha256": "8cc9168007430c710cfa4300f290ccfb14cf3693ce5fa738cb859280e1389ed5"
+  },
+  {
+    "path": "gradle.properties",
+    "change": "modified",
+    "sha256": "32df10814bfaa3b7b2f4c364f8975e970f9c250fee852920f05927711a02708e"
+  },
+  {
+    "path": "src/main/java/dev/jonny/createroads/crossing/CreateTrackBridge.java",
+    "change": "modified",
+    "sha256": "028d989c9ae8ed1e5bb1ad1fdde0b542ff3f4cd56485eb051f3329bcb781dee4"
+  },
+  {
+    "path": "src/main/java/dev/jonny/createroads/crossing/CrossingBuilder.java",
+    "change": "modified",
+    "sha256": "2bacc65bf75f33e3bd567edcdb83638af2d36c28a0e1c2084447ec24839a807d"
+  },
+  {
+    "path": "src/main/java/dev/jonny/createroads/crossing/RailPath.java",
+    "change": "modified",
+    "sha256": "f12ee95b23dfc3cc668055489a0ec38f29dc7a6964e5510e3bc7945ec6129dd1"
+  },
+  {
+    "path": "src/main/java/dev/jonny/createroads/gametest/AutomaticCrossingGameTests.java",
+    "change": "modified",
+    "sha256": "e3ecfabd848dfa87805169a24fcfd8bdc8f951e6d73a060a6eccfcee9deee594"
+  },
+  {
+    "path": "src/test/java/dev/jonny/createroads/CrossingWidthTest.java",
+    "change": "added",
+    "sha256": "b3f8cc28d3fcfcab5df7c5285491fad88250a69b3a594893af8a0b83a9bec2ee"
+  }
+]

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.ArrowGeometryTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-10-19T19:46:32.226Z" hostname="52e8ca930a57" time="0.177">
+  <properties/>
+  <testcase name="outlinesAreConnectedAndHaveNoAccidentalHoles()" classname="dev.jonny.createroads.ArrowGeometryTest" time="0.028"/>
+  <testcase name="vectorMeshPreservesExactOutlineAreaAndExportsCloseUps()" classname="dev.jonny.createroads.ArrowGeometryTest" time="0.039"/>
+  <testcase name="[1] 1" classname="dev.jonny.createroads.ArrowGeometryTest" time="0.012"/>
+  <testcase name="[2] -1" classname="dev.jonny.createroads.ArrowGeometryTest" time="0.006"/>
+  <testcase name="arrowTrianglesFollowCurvesSlopesAndBanking()" classname="dev.jonny.createroads.ArrowGeometryTest" time="0.035"/>
+  <testcase name="[1] 0.0" classname="dev.jonny.createroads.ArrowGeometryTest" time="0.011"/>
+  <testcase name="[2] 30.0" classname="dev.jonny.createroads.ArrowGeometryTest" time="0.01"/>
+  <testcase name="[3] 90.0" classname="dev.jonny.createroads.ArrowGeometryTest" time="0.004"/>
+  <testcase name="[4] 150.0" classname="dev.jonny.createroads.ArrowGeometryTest" time="0.007"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

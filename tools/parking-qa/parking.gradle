@@ -1,0 +1,10 @@
+allprojects { afterEvaluate {
+  sourceSets.main.java.srcDir(file('tools/parking-qa/client-src'))
+  sourceSets.main.java.srcDir(file('tools/paint-qa/client-src'))
+  neoForge.runs.client {
+    systemProperty 'create_roads.qa.parking','true'
+    if (providers.gradleProperty('qaParkingReopen').isPresent()) systemProperty 'create_roads.qa.parking.reopen','true'
+    systemProperty 'create_roads.qa.parking.output',file('tools/parking-qa/output').absolutePath
+    programArguments.addAll '--width','1920','--height','1080','--username','ParkingQA'
+  }
+}}

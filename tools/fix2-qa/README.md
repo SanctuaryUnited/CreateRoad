@@ -1,0 +1,9 @@
+# Phase 1 Fix 2 QA
+
+The new VisualJoinRegressionTest covers open-end stripe caps, bounded acute-fork shoulders, both narrow child directions, separate stacked decks, neighbouring-ramp asphalt ownership, and partition cache invalidation. Two original regressions failed before the patch; see evidence/baseline-visual-joins.xml. The initial half-block-shoulder guard already passed. A stronger default-width fixture reproduced five failures at 45°, 90°, 225°, 270°, and 315°; see evidence/baseline-default-shoulders.xml. The final test uses lane width 3.5 and shoulder width 1.0.
+
+VisualJoinGameTests checks both deck world-collision queries, clearance between the decks, and road identities after serialized reload. Other existing server suites exercise real movement-packet handling and the real Immersive Vehicles wrapper.
+
+The opt-in native fixture under tools/native-qa uses the real Hammer workflows and server queue for 19 roads. It additionally seeds a disposable 5-road/3-node fixture directly on the integrated server for focused render captures, then removes it before saving the original 19-road fixture. That extra fixture is a renderer/mesh check, not proof of building those five roads through clicks. Its short steep ramp intentionally exposes a remaining 3D shoulder seam; the crossing itself must remain two separate decks. Native QA classes are excluded from the release JAR.
+
+SeamProbe.java is a diagnostic (not a passing regression). Compile against build/classes/java/main and the dependencies listed in build/moddev/clientLegacyClasspath.txt after running native QA. It prints the two patches' height fields at the shared ramp partition. The .375 fixture can differ by approximately 3.44 blocks at one outer shoulder. This known limitation must not be represented as a fully solved arbitrary 3D merge. The .25 fixture is longer and its centre/edge discrepancies are below .001 blocks. Height-field values are not exact rasterized triangle heights.

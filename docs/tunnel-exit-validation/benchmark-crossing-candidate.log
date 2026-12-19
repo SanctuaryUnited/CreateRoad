@@ -1,0 +1,32 @@
+Picked up JAVA_TOOL_OPTIONS: -javaagent:/workspace/scratch/8c43096b0ca4/lighting-update/toolchain/process-command-agent.jar
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.2.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+Invalid Java installation found at '/usr/lib/jvm/java-17-openjdk-amd64' (Common Linux Locations) auto-detected. It will be re-checked in the next build. This might have performance impact if it keeps failing. Run the 'javaToolchains' task for more details.
+> Task :createMinecraftArtifacts UP-TO-DATE
+> Task :compileJava UP-TO-DATE
+> Task :generateModMetadata UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+> Task :compileTestJava UP-TO-DATE
+> Task :processTestResources NO-SOURCE
+> Task :testClasses UP-TO-DATE
+
+> Task :meshBenchmark
+Picked up JAVA_TOOL_OPTIONS: -javaagent:/workspace/scratch/8c43096b0ca4/lighting-update/toolchain/process-command-agent.jar
+module_classes=file:/workspace/scratch/8c43096b0ca4/tunnel-exit-fix/Create-Roads-0.3.0-dev2-Tunnel-Exit-Fix/build/classes/java/main/
+tunnel_junction median_ms=262.302 min_ms=244.190 max_ms=321.881
+tunnel_road_mesh median_ms=38.233 min_ms=30.478 max_ms=56.930
+tunnel_modules median_ms=43.336 min_ms=35.826 max_ms=83.298
+tunnel_traffic_change median_ms=156.050 min_ms=143.243 max_ms=162.633
+checksum=317120
+
+[Incubating] Problems report is available at: file:///workspace/scratch/8c43096b0ca4/tunnel-exit-fix/Create-Roads-0.3.0-dev2-Tunnel-Exit-Fix/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.2.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 12s
+6 actionable tasks: 1 executed, 5 up-to-date

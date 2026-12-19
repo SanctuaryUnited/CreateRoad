@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.PhaseTwoTest" tests="14" skipped="0" failures="0" errors="0" timestamp="2026-10-19T01:59:10.595Z" hostname="20aa0d488979" time="0.125">
+  <properties/>
+  <testcase name="oldOverpassRailsMigrateOnceToManualSections()" classname="dev.jonny.createroads.PhaseTwoTest" time="0.007"/>
+  <testcase name="dashEndsAreCutAtExactArcLengths()" classname="dev.jonny.createroads.PhaseTwoTest" time="0.0"/>
+  <testcase name="manualDecorationEditsDoNotInvalidateRoadAsphalt()" classname="dev.jonny.createroads.PhaseTwoTest" time="0.001"/>
+  <testcase name="migrationDoesNotDuplicateAnExistingFullSpanSolidBarrier()" classname="dev.jonny.createroads.PhaseTwoTest" time="0.003"/>
+  <testcase name="decorationGapsHaveNoInvisibleCollision()" classname="dev.jonny.createroads.PhaseTwoTest" time="0.001"/>
+  <testcase name="overpassesNeverGenerateRailsAbovePavement()" classname="dev.jonny.createroads.PhaseTwoTest" time="0.002"/>
+  <testcase name="manualModulesLeaveJunctionCenterClear()" classname="dev.jonny.createroads.PhaseTwoTest" time="0.095"/>
+  <testcase name="boundariesRoundTripWithoutMirroring()" classname="dev.jonny.createroads.PhaseTwoTest" time="0.001"/>
+  <testcase name="mixedPatternReversalSwapsTheDashedSide()" classname="dev.jonny.createroads.PhaseTwoTest" time="0.001"/>
+  <testcase name="malformedDimensionsAreRejectedBeforeGeometry()" classname="dev.jonny.createroads.PhaseTwoTest" time="0.0"/>
+  <testcase name="deletingOneSetDoesNotDeleteOtherBoundaries()" classname="dev.jonny.createroads.PhaseTwoTest" time="0.006"/>
+  <testcase name="oldPaintWithoutBoundariesRetainsAutomaticDefaults()" classname="dev.jonny.createroads.PhaseTwoTest" time="0.001"/>
+  <testcase name="decorationsPersistAsIndependentSectionsAndStyles()" classname="dev.jonny.createroads.PhaseTwoTest" time="0.002"/>
+  <testcase name="paintLayerChangesDoNotChangeTheSurfaceSignature()" classname="dev.jonny.createroads.PhaseTwoTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.CrossingWidthTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-10-26T17:51:57.852Z" hostname="fefa5ce6ba24" time="0.539">
+  <properties/>
+  <testcase name="liveGraphIdentityConnectsEdgesWithoutJoiningCoincidentDisconnectedTracks()" classname="dev.jonny.createroads.CrossingWidthTest" time="0.017"/>
+  <testcase name="connectedGraphEdgesCoverEveryLaneAndBothShoulders()" classname="dev.jonny.createroads.CrossingWidthTest" time="0.04"/>
+  <testcase name="reversedAngledGraphEdgesContinueToBothRoadBoundaries()" classname="dev.jonny.createroads.CrossingWidthTest" time="0.038"/>
+  <testcase name="nearbyDisconnectedAndOtherHeightTracksAreNotPulledIntoCrossing()" classname="dev.jonny.createroads.CrossingWidthTest" time="0.007"/>
+  <testcase name="curvedSegmentsCoverBothEdgesWithoutFillingTheGrassMedian()" classname="dev.jonny.createroads.CrossingWidthTest" time="0.435"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

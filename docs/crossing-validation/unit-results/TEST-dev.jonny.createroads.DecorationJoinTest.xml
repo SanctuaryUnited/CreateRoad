@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.DecorationJoinTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-10-20T05:09:14.233Z" hostname="f7d13a31c2fa" time="1.071">
+  <properties/>
+  <testcase name="newRoadsideTypesGenerateBankedLeftEdgeMeshesAndCollision()" classname="dev.jonny.createroads.DecorationJoinTest" time="0.297"/>
+  <testcase name="fullOverpassCoverageReusesTheExactCachedJunctionFootprint()" classname="dev.jonny.createroads.DecorationJoinTest" time="0.12"/>
+  <testcase name="materialShortcutRetainsMixedJunctionColors()" classname="dev.jonny.createroads.DecorationJoinTest" time="0.301"/>
+  <testcase name="cachedJunctionHeightStaysCorrectAcrossConcurrentQueries()" classname="dev.jonny.createroads.DecorationJoinTest" time="0.113"/>
+  <testcase name="equalStartWidthsDoNotHideDifferentTaperedShoulders()" classname="dev.jonny.createroads.DecorationJoinTest" time="0.001"/>
+  <testcase name="overpassDoesNotGrowOntoAnUndecoratedRoad()" classname="dev.jonny.createroads.DecorationJoinTest" time="0.104"/>
+  <testcase name="legacyGalleryArrowsPreserveIndependentEdgeStyles()" classname="dev.jonny.createroads.DecorationJoinTest" time="0.006"/>
+  <testcase name="matchingMeansEffectiveStyleNotGallerySpanOrIdentity()" classname="dev.jonny.createroads.DecorationJoinTest" time="0.001"/>
+  <testcase name="onlyMatchingAuthoredStylesGenerateRoundedConnectors()" classname="dev.jonny.createroads.DecorationJoinTest" time="0.117"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

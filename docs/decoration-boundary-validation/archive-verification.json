@@ -1,0 +1,15 @@
+{
+  "version": "2.3.1-dev3",
+  "sha256": "04182b6ddee8daccd5c9451c40d1ace1e4afae02dd1b20af08d1e5f77d4065fc",
+  "bytes": 7945157,
+  "compiled_classes_byte_identical": 272,
+  "archive_crc": "pass",
+  "nested_archive_crc": "pass",
+  "minecraft": "1.21.1",
+  "java": 21,
+  "neoforge_target": "21.1.248",
+  "schema": 16,
+  "protocol": 19,
+  "create_not_bundled": true,
+  "qa_drivers_not_bundled": true
+}

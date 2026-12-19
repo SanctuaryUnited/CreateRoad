@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.MarkingSurfaceRegressionTest" tests="16" skipped="0" failures="0" errors="0" timestamp="2026-10-19T15:27:01.220Z" hostname="50f6201b4ae7" time="1.793">
+  <properties/>
+  <testcase name="[1] 0.0" classname="dev.jonny.createroads.MarkingSurfaceRegressionTest" time="0.087"/>
+  <testcase name="[2] 1000000.0" classname="dev.jonny.createroads.MarkingSurfaceRegressionTest" time="0.089"/>
+  <testcase name="[3] 2.9E7" classname="dev.jonny.createroads.MarkingSurfaceRegressionTest" time="0.1"/>
+  <testcase name="[1] SOLID" classname="dev.jonny.createroads.MarkingSurfaceRegressionTest" time="0.132"/>
+  <testcase name="[2] DASHED" classname="dev.jonny.createroads.MarkingSurfaceRegressionTest" time="0.098"/>
+  <testcase name="[3] DOUBLE_SOLID" classname="dev.jonny.createroads.MarkingSurfaceRegressionTest" time="0.184"/>
+  <testcase name="[4] DOUBLE_DASHED" classname="dev.jonny.createroads.MarkingSurfaceRegressionTest" time="0.122"/>
+  <testcase name="[5] SOLID_DASHED" classname="dev.jonny.createroads.MarkingSurfaceRegressionTest" time="0.157"/>
+  <testcase name="[6] DASHED_SOLID" classname="dev.jonny.createroads.MarkingSurfaceRegressionTest" time="0.18"/>
+  <testcase name="sliverTriangleHeightIsInterpolatedRatherThanFlattened()" classname="dev.jonny.createroads.MarkingSurfaceRegressionTest" time="0.004"/>
+  <testcase name="[1] 15" classname="dev.jonny.createroads.MarkingSurfaceRegressionTest" time="0.099"/>
+  <testcase name="[2] 45" classname="dev.jonny.createroads.MarkingSurfaceRegressionTest" time="0.096"/>
+  <testcase name="[3] 90" classname="dev.jonny.createroads.MarkingSurfaceRegressionTest" time="0.113"/>
+  <testcase name="[4] 225" classname="dev.jonny.createroads.MarkingSurfaceRegressionTest" time="0.091"/>
+  <testcase name="[5] 270" classname="dev.jonny.createroads.MarkingSurfaceRegressionTest" time="0.088"/>
+  <testcase name="[6] 315" classname="dev.jonny.createroads.MarkingSurfaceRegressionTest" time="0.116"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

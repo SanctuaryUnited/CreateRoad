@@ -1,0 +1,8 @@
+yaw=15 configured=1.0 tooDeep=0.0
+yaw=30 configured=1.0 tooDeep=0.0
+yaw=45 configured=1.0 tooDeep=0.0
+yaw=90 configured=1.0 tooDeep=0.0
+yaw=180 configured=1.0 tooDeep=0.0
+yaw=225 configured=1.0 tooDeep=0.0
+yaw=270 configured=1.0 tooDeep=0.0
+yaw=315 configured=1.0 tooDeep=0.0

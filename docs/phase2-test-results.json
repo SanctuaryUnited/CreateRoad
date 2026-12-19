@@ -1,0 +1,132 @@
+{
+  "build": "Create-Roads-0.3.0-dev2-Phase2",
+  "date_utc": "2026-10-16",
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.248",
+  "java": "21.0.12.1",
+  "gradle": "9.2.1",
+  "schema": 7,
+  "protocol": 10,
+  "junit": {
+    "tests": 134,
+    "failures": 0,
+    "errors": 0
+  },
+  "dedicated_gametest_with_immersive_vehicles": {
+    "passed": 31,
+    "required": 31,
+    "mod_version": "24.0.0",
+    "mod_sha256": "1d2f7512604636265703b29fdf13d7f8ef2323694b6435f4392973da6e78d251",
+    "vehicle_content_pack_driving_tested": false
+  },
+  "native": {
+    "vanilla": {
+      "status": "PASSED: native marking Cancel/Apply, independent edge colors, numeric gallery/search/preset, native Japanese clipboard paste, stencil Cancel/Apply, manual sections/gaps Cancel/Apply, unchanged asphalt GPU identity after paint and decoration edits. IME composition untested.",
+      "gpu": "Mesa llvmpipe software OpenGL, Xvfb 1280x800",
+      "screenshot_directory": "docs/phase2"
+    },
+    "complementary": {
+      "status": "PASSED: native marking Cancel/Apply, independent edge colors, numeric gallery/search/preset, native Japanese clipboard paste, stencil Cancel/Apply, manual sections/gaps Cancel/Apply, multi-set width edit preserving individual colors, unchanged asphalt GPU identity after paint and decoration edits. IME composition untested.",
+      "gpu": "Mesa llvmpipe software OpenGL, Xvfb 1280x800",
+      "screenshot_directory": "docs/phase2"
+    }
+  },
+  "shader_matrix": {
+    "Iris": "1.8.12+1.21.1-neoforge",
+    "Sodium": "0.6.13+mc1.21.1",
+    "Complementary Reimagined": "r5.9.3",
+    "active_shaderpack_log_verified": true
+  },
+  "ime_composition_tested": false,
+  "remote_multi_human_session_tested": false,
+  "benchmark": {
+    "warmups": 3,
+    "measured_runs": 7,
+    "scope": "pure Java CPU fixtures, not FPS/TPS; timings not directly compared across hosts",
+    "fixtures": {
+      "two_lane_junction": {
+        "median_ms": 127.767,
+        "min_ms": 117.229,
+        "max_ms": 153.39
+      },
+      "two_lane_road_mesh": {
+        "median_ms": 37.774,
+        "min_ms": 26.967,
+        "max_ms": 43.993
+      },
+      "two_lane_traffic_change": {
+        "median_ms": 77.232,
+        "min_ms": 68.098,
+        "max_ms": 94.369
+      },
+      "highway_junction": {
+        "median_ms": 511.454,
+        "min_ms": 495.536,
+        "max_ms": 595.225
+      },
+      "highway_road_mesh": {
+        "median_ms": 58.099,
+        "min_ms": 53.875,
+        "max_ms": 73.917
+      },
+      "highway_modules": {
+        "median_ms": 207.723,
+        "min_ms": 193.376,
+        "max_ms": 231.667
+      },
+      "highway_traffic_change": {
+        "median_ms": 315.856,
+        "min_ms": 305.186,
+        "max_ms": 330.809
+      },
+      "tunnel_junction": {
+        "median_ms": 250.234,
+        "min_ms": 229.248,
+        "max_ms": 265.286
+      },
+      "tunnel_road_mesh": {
+        "median_ms": 30.552,
+        "min_ms": 28.426,
+        "max_ms": 32.895
+      },
+      "tunnel_modules": {
+        "median_ms": 116.213,
+        "min_ms": 113.639,
+        "max_ms": 126.792
+      },
+      "tunnel_traffic_change": {
+        "median_ms": 142.13,
+        "min_ms": 136.122,
+        "max_ms": 158.269
+      },
+      "lettering_junction": {
+        "median_ms": 205.406,
+        "min_ms": 190.659,
+        "max_ms": 244.331
+      },
+      "lettering_road_mesh": {
+        "median_ms": 24.346,
+        "min_ms": 21.717,
+        "max_ms": 29.028
+      },
+      "lettering_traffic_change": {
+        "median_ms": 161.89,
+        "min_ms": 156.42,
+        "max_ms": 178.28
+      }
+    }
+  },
+  "dedicated_gametest_standalone": {
+    "passed": 31,
+    "required": 31,
+    "iv_specific_checks_skipped": 3
+  },
+  "asynchronous_fixture_isolation": "Each asynchronous network fixture has a separate GameTest batch; fixtures share a per-dimension authoritative network.",
+  "artifact_audit": {
+    "java_class_major": 65,
+    "native_qa_classes_in_jar": false,
+    "unexpected_mod_classes": [],
+    "external_mods_bundled": false,
+    "jar_sha256": "b09c2b05615e2afcad66fc6d652e4f3106e2565895ba7ca1791cf1edf1b17980"
+  }
+}

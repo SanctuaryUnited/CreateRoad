@@ -1,0 +1,7 @@
+{
+  "parent": "create_roads:block/road_anchor",
+  "textures": {
+    "side": "minecraft:block/blue_concrete",
+    "particle": "minecraft:block/blue_concrete"
+  }
+}

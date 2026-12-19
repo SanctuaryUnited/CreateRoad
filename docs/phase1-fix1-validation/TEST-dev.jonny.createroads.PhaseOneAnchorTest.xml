@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.PhaseOneAnchorTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-10-19T01:59:09.151Z" hostname="20aa0d488979" time="0.353">
+  <properties/>
+  <testcase name="stickerMigrationPreservesEverythingElseAndRunsOnce()" classname="dev.jonny.createroads.PhaseOneAnchorTest" time="0.004"/>
+  <testcase name="unrelatedRoadAtSamePositionIsNotSilentlyConnected()" classname="dev.jonny.createroads.PhaseOneAnchorTest" time="0.001"/>
+  <testcase name="oldPairNodesCollapseWithoutDanglingReferencesOrUnrelatedConnections()" classname="dev.jonny.createroads.PhaseOneAnchorTest" time="0.002"/>
+  <testcase name="parentCanBranchAndContinueRepeatedlyThenReload()" classname="dev.jonny.createroads.PhaseOneAnchorTest" time="0.328"/>
+  <testcase name="constructionPresetCopiesValuesWithoutShapeIdentityPaintOrModules()" classname="dev.jonny.createroads.PhaseOneAnchorTest" time="0.004"/>
+  <testcase name="identicalRequestsAreIdempotentButDifferentDestinationsAreRejected()" classname="dev.jonny.createroads.PhaseOneAnchorTest" time="0.001"/>
+  <testcase name="arrowTransformMatchesMinecraftPlacementInEveryFifteenDegreeStep()" classname="dev.jonny.createroads.PhaseOneAnchorTest" time="0.001"/>
+  <testcase name="oldBlueprintPaintCannotReintroduceStickersOrLoseLaneSettings()" classname="dev.jonny.createroads.PhaseOneAnchorTest" time="0.002"/>
+  <testcase name="parentToChildAndChildToParentUseTheCorrectEndpointAndLane()" classname="dev.jonny.createroads.PhaseOneAnchorTest" time="0.001"/>
+  <testcase name="multipleRoadsAtOneParentAreOneValidConnectionPoint()" classname="dev.jonny.createroads.PhaseOneAnchorTest" time="0.003"/>
+  <testcase name="invalidTargetsGiveSpecificFeedbackWithoutConsumingAValidStart()" classname="dev.jonny.createroads.PhaseOneAnchorTest" time="0.001"/>
+  <system-out><![CDATA[[08:59:09] [Test worker/INFO] [de.jo.cr.CreateRoads/]: Retired legacy lane stickers in this dimension; road geometry, lane markings and modules preserved.
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

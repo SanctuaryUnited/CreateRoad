@@ -1,0 +1,7 @@
+{
+  "parent": "create_roads:block/road_subanchor",
+  "textures": {
+    "side": "minecraft:block/cyan_concrete",
+    "particle": "minecraft:block/cyan_concrete"
+  }
+}

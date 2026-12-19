@@ -1,0 +1,7 @@
+allprojects { afterEvaluate {
+  sourceSets.main.java.srcDir(file('tools/hammer-qa/client-src'))
+  neoForge.runs.client {
+    systemProperty 'create_roads.qa.hammer.output',file('../magnetic-light-checks/screens').absolutePath
+    programArguments.addAll '--width','1280','--height','800','--username','HammerQA'
+  }
+}}

@@ -1,0 +1,11 @@
+allprojects { afterEvaluate {
+  sourceSets.main.java.srcDir(file('tools/native-qa/client-src'))
+  sourceSets.main.java.exclude('**/PhaseTwoClientQA.java','**/LightingClientQA.java','**/RampDecorationClientQA.java','**/TunnelExitClientQA.java','**/AnchorClientQA.java','**/StripeJoinClientQA.java','**/FourToolClientQA.java')
+  neoForge.runs.client {
+    systemProperty 'create_roads.qa.output',file('tools/native-qa/output').absolutePath
+    systemProperty 'create_roads.qa.phase1','true'
+    if (providers.gradleProperty('qaFocus').isPresent()) systemProperty 'create_roads.qa.focus','true'
+    if (providers.gradleProperty('qaReopen').isPresent()) systemProperty 'create_roads.qa.reopen','true'
+    programArguments.addAll '--width','1280','--height','800','--username','RoadPhaseOneQA'
+  }
+}}

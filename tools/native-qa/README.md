@@ -1,0 +1,9 @@
+# Phase 1 native workflow and saved-world fixture
+
+Run `./gradlew -I tools/native-qa/phase1.gradle runClient` with Java 21 and an OpenGL display. It creates a new disposable flat world, uses actual Hammer screens/controllers and synchronized server requests, builds the shared-parent proof area and four-ramp interchange, exercises the retained Wand/Axe, captures screenshots/video-ready camera poses and saves the world normally. Require `tools/native-qa/output/phase1.status` to start PASSED and a successful Gradle exit.
+
+Then run `./gradlew -I tools/native-qa/phase1.gradle runClient -PqaReopen=true` to reopen the same save, verify identities/topology and test creative inventory, copied presets, real long-range targeting and a canceled preview. Require reopen.status PASSED too. Native QA source is excluded from the distributed JAR. The 20-second X11 flyover capture is an optional host recording, not a runtime mod feature. Old Roller UI QA drivers were retired with those menus; earlier validation remains in the original source archive.
+
+## Focused Fix 3 renderer replay
+
+Run `./gradlew -I tools/native-qa/phase1.gradle runClient -PqaFocus=true` for a separate disposable seven-road fixture. It waits for actual cached GPU buffers for both crossing roads, their patches and the ramp before the first capture. This avoids interpreting CPU-ready state as proof that all cold GPU uploads have finished. It also captures a separate 45-degree two-lane merge in daylight and night after its GPU buffers are ready. Native rendering is vanilla/software OpenGL; shader compatibility is not tested. Require `focus.status` PASSED and exit code zero. It does not overwrite the 19-road fixture's world-id file. The tight ramp's known shoulder/height seam remains documented in docs/PHASE1_FIX3_TEST_RESULTS.md.

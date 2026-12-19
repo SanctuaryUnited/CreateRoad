@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.hybrid.CleanAsphaltAssetsTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-10-26T18:46:47.011Z" hostname="fefa5ce6ba24" time="0.034">
+  <properties/>
+  <testcase name="variantsHaveDifferentSpecklesButIdenticalNeutralPaletteAndBrightness()" classname="dev.jonny.createroads.hybrid.CleanAsphaltAssetsTest" time="0.016"/>
+  <testcase name="asphaltAndShoulderUseWeightedModelsWithAllFourRotationsAndIndependentTint()" classname="dev.jonny.createroads.hybrid.CleanAsphaltAssetsTest" time="0.012"/>
+  <testcase name="cleanSplineAtlasUsesApprovedAsphaltAndLeavesOtherSlotsUnchanged()" classname="dev.jonny.createroads.hybrid.CleanAsphaltAssetsTest" time="0.005"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

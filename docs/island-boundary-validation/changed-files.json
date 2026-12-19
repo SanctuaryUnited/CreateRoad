@@ -1,0 +1,8 @@
+{
+  "gradle.properties": "5863b22570cc0bb63c90d2e852c82154ea0f100d84e4fcfb20c248c255492fce",
+  "src/test/java/dev/jonny/createroads/VisualJoinRegressionTest.java": "bb3d902558f405398f43c838b1ffa574d7cf896d4980d39ca2a6e905f0d2783b",
+  "src/test/java/dev/jonny/createroads/JunctionBoundaryPatchTest.java": "43597745879d77f87e21ece5b134bc031a5e4fc42236c1361b1860cd45b984d2",
+  "src/test/java/dev/jonny/createroads/module/ClosedDecorationFrameTest.java": "31a071f6fcd9b66ad37d253364631ffc273431033154ff52e56351c4ea905b57",
+  "src/main/java/dev/jonny/createroads/road/JunctionMeshBuilder.java": "739db48f03c4f19bdcac4e511d79ad032aa2fd252a51ee9ebaa594ba18d5486f",
+  "src/main/java/dev/jonny/createroads/module/DecorationJunctionBuilder.java": "cc2435231d134df9401d8d5280832e49479f4ed2583c1e627ff3d44eeac6f49d"
+}

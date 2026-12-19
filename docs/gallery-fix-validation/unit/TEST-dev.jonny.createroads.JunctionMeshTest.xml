@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.JunctionMeshTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-10-19T14:48:08.602Z" hostname="50f6201b4ae7" time="1.525">
+  <properties/>
+  <testcase name="adjacentBranchesShareOnePatchInsteadOfOverlappingJunctionDiscs()" classname="dev.jonny.createroads.JunctionMeshTest" time="0.162"/>
+  <testcase name="acuteForkIncludesTheFullOverlapBeforeRoadsSeparate()" classname="dev.jonny.createroads.JunctionMeshTest" time="0.118"/>
+  <testcase name="cacheReusesUnaffectedPatchAndInvalidatesBothRoadsOnChangeAndDeletion()" classname="dev.jonny.createroads.JunctionMeshTest" time="0.093"/>
+  <testcase name="tJunctionIsOneNonOverlappingSurfaceWithRoundedCorner()" classname="dev.jonny.createroads.JunctionMeshTest" time="0.115"/>
+  <testcase name="junctionPaintFollowsTheActualTriangulatedDeckOnSlopes()" classname="dev.jonny.createroads.JunctionMeshTest" time="0.195"/>
+  <testcase name="visualCrossingsWithoutTopologyStaySeparateAndPartialSnapshotsWait()" classname="dev.jonny.createroads.JunctionMeshTest" time="0.002"/>
+  <testcase name="slopesUseFiniteInterpolatedHeightsAndKeepTheParentSplineUnchanged()" classname="dev.jonny.createroads.JunctionMeshTest" time="0.082"/>
+  <testcase name="wideningOneRoadRebuildsBothApproachesAndTheirSharedPatch()" classname="dev.jonny.createroads.JunctionMeshTest" time="0.14"/>
+  <testcase name="collisionIncludesTheNewCornerAndLeavesSpaceUnderTheDeck()" classname="dev.jonny.createroads.JunctionMeshTest" time="0.062"/>
+  <testcase name="steepBranchDoesNotLoseAsphaltWhereTheJunctionProfileEnds()" classname="dev.jonny.createroads.JunctionMeshTest" time="0.126"/>
+  <testcase name="edgeAndCenterMarkingsDoNotBlockTheBranchMouth()" classname="dev.jonny.createroads.JunctionMeshTest" time="0.08"/>
+  <testcase name="angledBranchesAndWorldBorderCoordinatesHaveNoDuplicateBaseArea()" classname="dev.jonny.createroads.JunctionMeshTest" time="0.19"/>
+  <testcase name="nearbyJunctionsOnTheSameHillShareOneSurface()" classname="dev.jonny.createroads.JunctionMeshTest" time="0.147"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.ChildJoinMeshTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-10-20T13:07:21.061Z" hostname="d52ed9ab91d2" time="1.219">
+  <properties/>
+  <testcase name="[1] true" classname="dev.jonny.createroads.ChildJoinMeshTest" time="0.512"/>
+  <testcase name="[2] false" classname="dev.jonny.createroads.ChildJoinMeshTest" time="0.443"/>
+  <testcase name="[1] true" classname="dev.jonny.createroads.ChildJoinMeshTest" time="0.108"/>
+  <testcase name="[2] false" classname="dev.jonny.createroads.ChildJoinMeshTest" time="0.149"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

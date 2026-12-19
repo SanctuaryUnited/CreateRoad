@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.jonny.createroads.CosmeticUpdateTest" tests="14" skipped="0" failures="0" errors="0" timestamp="2026-10-19T15:26:57.258Z" hostname="50f6201b4ae7" time="0.843">
+  <properties/>
+  <testcase name="physicalGuardrailSideUsesDriverCoordinates()" classname="dev.jonny.createroads.CosmeticUpdateTest" time="0.004"/>
+  <testcase name="coloredJunctionApproachesKeepTheirPaintLayer()" classname="dev.jonny.createroads.CosmeticUpdateTest" time="0.163"/>
+  <testcase name="childLaneBranchRetainsGridAndGraph()" classname="dev.jonny.createroads.CosmeticUpdateTest" time="0.002"/>
+  <testcase name="stackedAlignedRoadsKeepIndependentDecks()" classname="dev.jonny.createroads.CosmeticUpdateTest" time="0.006"/>
+  <testcase name="junctionBarrierCollisionLeavesCenterOpen()" classname="dev.jonny.createroads.CosmeticUpdateTest" time="0.144"/>
+  <testcase name="rebuildingAfterDisconnectRestoresStraightRoadBarriers()" classname="dev.jonny.createroads.CosmeticUpdateTest" time="0.157"/>
+  <testcase name="tintAndStripeSettingsChangeActualMesh()" classname="dev.jonny.createroads.CosmeticUpdateTest" time="0.003"/>
+  <testcase name="rampDepartureHandlePointsTowardChosenOutsideEdge()" classname="dev.jonny.createroads.CosmeticUpdateTest" time="0.004"/>
+  <testcase name="rampModesChangeSeedAndPreserveEntryTravelDirection()" classname="dev.jonny.createroads.CosmeticUpdateTest" time="0.001"/>
+  <testcase name="invalidPaintAndModuleSettingsAreRejected()" classname="dev.jonny.createroads.CosmeticUpdateTest" time="0.002"/>
+  <testcase name="openTunnelJunctionRemovesItsSharedRoof()" classname="dev.jonny.createroads.CosmeticUpdateTest" time="0.192"/>
+  <testcase name="paintAndLaneAttachmentsSurviveCodec()" classname="dev.jonny.createroads.CosmeticUpdateTest" time="0.002"/>
+  <testcase name="enclosedTunnelHasRoofAndClearBore()" classname="dev.jonny.createroads.CosmeticUpdateTest" time="0.151"/>
+  <testcase name="twoLaneRoadsHaveStableChildSplines()" classname="dev.jonny.createroads.CosmeticUpdateTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
