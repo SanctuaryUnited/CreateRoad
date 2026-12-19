@@ -1,0 +1,70 @@
+name: Release
+
+# Push a tag such as v3.0.1 to publish a GitHub release. The tag must match
+# mod_version in gradle.properties, and CHANGELOG.md must have a section for it.
+on:
+  push:
+    tags: ['v[0-9]+.[0-9]+.[0-9]+*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: gradle/actions/setup-gradle@v6
+        with:
+          cache-disabled: true
+
+      - name: Check the tag matches mod_version
+        id: version
+        run: |
+          version="$(sed -n 's/^mod_version=//p' gradle.properties | tr -d '\r')"
+          tag="${GITHUB_REF_NAME#v}"
+          if [ "$version" != "$tag" ]; then
+            echo "::error::Tag $GITHUB_REF_NAME does not match mod_version=$version in gradle.properties"
+            exit 1
+          fi
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+
+      - name: Extract release notes from CHANGELOG.md
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+        run: |
+          awk -v v="$VERSION" '
+            index($0, "## [" v "]") == 1 { found = 1; next }
+            found && /^## \[/ { exit }
+            found { print }
+          ' CHANGELOG.md > release-notes.md
+          if [ ! -s release-notes.md ]; then
+            echo "::error::CHANGELOG.md has no section for [$VERSION]"
+            exit 1
+          fi
+
+      - name: Build, unit tests and archive verification
+        run: ./gradlew build --stacktrace
+
+      - name: Run GameTests on a stock NeoForge dedicated server
+        run: ./gradlew runGameTestServer --stacktrace
+
+      - name: Publish GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.version.outputs.version }}
+        run: |
+          jar="build/libs/create_roads-$VERSION.jar"
+          test -f "$jar"
+          (cd build/libs && sha256sum "create_roads-$VERSION.jar" > "create_roads-$VERSION.jar.sha256")
+          prerelease=""
+          case "$VERSION" in *-*) prerelease="--prerelease" ;; esac
+          gh release create "$GITHUB_REF_NAME" "$jar" "$jar.sha256" \
+            --title "Create: Roads $VERSION" \
+            --notes-file release-notes.md \
+            --verify-tag $prerelease

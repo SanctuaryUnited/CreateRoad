@@ -1,0 +1,24 @@
+version: 2
+updates:
+  - package-ecosystem: gradle
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    groups:
+      junit:
+        patterns: ['org.junit*']
+    ignore:
+      # JTS is deliberately held to the 1.20.x line (see build.gradle).
+      - dependency-name: org.locationtech.jts:jts-core
+        update-types: ['version-update:semver-minor', 'version-update:semver-major']
+      # Minecraft and the NeoForge target are pinned on purpose; change them only by decision.
+      - dependency-name: net.neoforged:neoforge
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      actions:
+        patterns: ['*']
